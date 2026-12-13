@@ -1,0 +1,24 @@
+{
+  "name": "cameroon-regions-monorepo",
+  "private": true,
+  "description": "Cameroon administrative divisions (regions, divisions, subdivisions, localities) for developers. Home of cameroon-regions, react-cameroon-regions and express-cameroon-regions.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "demo"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "validate:data": "node data/scripts/validate.mjs",
+    "build": "npm run build -w cameroon-regions && npm run build -w react-cameroon-regions -w express-cameroon-regions",
+    "test": "npm run validate:data && npm test -w cameroon-regions -w react-cameroon-regions -w express-cameroon-regions",
+    "typecheck": "npm run typecheck -w cameroon-regions -w react-cameroon-regions -w express-cameroon-regions",
+    "demo": "npm run dev -w demo",
+    "demo:build": "npm run build -w demo"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8"
+  }
+}

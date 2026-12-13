@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/unique237/react-cameroon-regions/data/schema/divisions.schema.json",
+  "title": "Cameroon divisions / départements (58)",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "regionId",
+      "slug",
+      "name"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^CM\\d{6}$"
+      },
+      "regionId": {
+        "type": "string"
+      },
+      "slug": {
+        "type": "string"
+      },
+      "name": {
+        "$ref": "common.schema.json#/$defs/name"
+      },
+      "capital": {
+        "type": "string",
+        "description": "Chef-lieu (headquarters town)"
+      },
+      "coordinates": {
+        "$ref": "common.schema.json#/$defs/coordinates"
+      },
+      "aliases": {
+        "$ref": "common.schema.json#/$defs/aliases"
+      }
+    },
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/unique237/react-cameroon-regions/data/schema/subdivisions.schema.json",
+  "title": "Cameroon subdivisions / arrondissements (360)",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "divisionId",
+      "regionId",
+      "slug",
+      "name"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^CM\\d{9}$"
+      },
+      "divisionId": {
+        "type": "string"
+      },
+      "regionId": {
+        "type": "string"
+      },
+      "slug": {
+        "type": "string"
+      },
+      "name": {
+        "$ref": "common.schema.json#/$defs/name"
+      },
+      "coordinates": {
+        "$ref": "common.schema.json#/$defs/coordinates"
+      },
+      "aliases": {
+        "$ref": "common.schema.json#/$defs/aliases"
+      }
+    },
+    "additionalProperties": false
+  }
+}

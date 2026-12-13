@@ -1,0 +1,7 @@
+{
+  // Used by tsup's d.ts build: resolve `cameroon-regions` from its built package
+  // (node_modules), not from source, so its types are imported rather than inlined.
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "paths": {} },
+  "include": ["src"]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "./schema/meta.schema.json",
+  "dataVersion": "1.0.0",
+  "updated": "2026-12-11",
+  "country": {
+    "iso": "CM",
+    "name": {
+      "en": "Cameroon",
+      "fr": "Cameroun"
+    }
+  },
+  "idScheme": "Regions, divisions and subdivisions use OCHA COD-AB P-codes (CMrrr, CMrrrddd, CMrrrdddsss). Localities use <subdivisionId>-<nnn>. IDs are stable and never reused.",
+  "sources": [
+    {
+      "name": "OCHA COD-AB Cameroon (Institut National de Cartographie / OCHA)",
+      "use": "P-codes, region/division/subdivision names, centroids",
+      "license": "CC BY-IGO 3.0",
+      "url": "https://data.humdata.org/dataset/cod-ab-cmr"
+    },
+    {
+      "name": "BUCREP, 3e RGPH 2005, Répertoire actualisé des villages du Cameroun",
+      "use": "Localities (quarters and villages) of major-city subdivisions",
+      "license": "Government publication, facts republished with attribution",
+      "url": "https://ins-cameroun.cm/"
+    },
+    {
+      "name": "cameroon-locations (MIT), used as the machine-readable intermediate for both sources above",
+      "use": "Extraction",
+      "license": "MIT",
+      "url": "https://github.com/jeremyosih/cameroon-locations"
+    }
+  ],
+  "counts": {
+    "regions": 10,
+    "divisions": 58,
+    "subdivisions": 360,
+    "localities": 2118
+  }
+}

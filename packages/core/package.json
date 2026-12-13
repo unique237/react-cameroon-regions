@@ -1,0 +1,50 @@
+{
+  "name": "cameroon-regions",
+  "version": "0.1.0",
+  "description": "Cameroon's 10 regions, 58 divisions, 360 subdivisions and their localities, in English and French. Framework-free lookups, search and the raw JSON data.",
+  "license": "MIT",
+  "author": "mbame (https://github.com/unique237)",
+  "keywords": ["cameroon", "cameroun", "regions", "divisions", "subdivisions", "arrondissements", "departements", "address", "geography", "p-code"],
+  "homepage": "https://github.com/unique237/react-cameroon-regions/tree/main/packages/core#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unique237/react-cameroon-regions.git",
+    "directory": "packages/core"
+  },
+  "bugs": "https://github.com/unique237/react-cameroon-regions/issues",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./data/*.json": "./dist/data/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "generate": "node scripts/generate-data.mjs",
+    "prebuild": "npm run generate",
+    "build": "tsup && node scripts/copy-data.mjs",
+    "pretest": "npm run generate",
+    "test": "vitest run",
+    "pretypecheck": "npm run generate",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/unique237/react-cameroon-regions/data/schema/meta.schema.json",
+  "title": "Dataset metadata",
+  "type": "object",
+  "required": [
+    "dataVersion",
+    "updated",
+    "counts",
+    "sources"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "dataVersion": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "country": {
+      "type": "object",
+      "properties": {
+        "iso": {
+          "type": "string"
+        },
+        "name": {
+          "$ref": "common.schema.json#/$defs/name"
+        }
+      }
+    },
+    "idScheme": {
+      "type": "string"
+    },
+    "counts": {
+      "type": "object",
+      "description": "Number of records in each data file, keyed by file name without \".json\". Checked by scripts/validate.mjs.",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "use",
+          "license",
+          "url"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "use": {
+            "type": "string"
+          },
+          "license": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

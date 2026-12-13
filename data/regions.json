@@ -1,0 +1,182 @@
+[
+  {
+    "id": "CM001",
+    "iso": "CM-AD",
+    "slug": "adamawa",
+    "name": {
+      "en": "Adamawa",
+      "fr": "Adamaoua"
+    },
+    "capital": "Ngaoundéré",
+    "capitalCoordinates": {
+      "lat": 7.3277,
+      "lng": 13.5847
+    },
+    "coordinates": {
+      "lat": 7.0824,
+      "lng": 13.21838
+    }
+  },
+  {
+    "id": "CM002",
+    "iso": "CM-CE",
+    "slug": "centre",
+    "name": {
+      "en": "Centre",
+      "fr": "Centre"
+    },
+    "capital": "Yaoundé",
+    "capitalCoordinates": {
+      "lat": 3.848,
+      "lng": 11.5021
+    },
+    "coordinates": {
+      "lat": 4.68404,
+      "lng": 11.85242
+    }
+  },
+  {
+    "id": "CM003",
+    "iso": "CM-ES",
+    "slug": "east",
+    "name": {
+      "en": "East",
+      "fr": "Est"
+    },
+    "capital": "Bertoua",
+    "capitalCoordinates": {
+      "lat": 4.5774,
+      "lng": 13.6846
+    },
+    "coordinates": {
+      "lat": 3.89244,
+      "lng": 13.85996
+    }
+  },
+  {
+    "id": "CM004",
+    "iso": "CM-EN",
+    "slug": "far-north",
+    "name": {
+      "en": "Far North",
+      "fr": "Extrême-Nord"
+    },
+    "capital": "Maroua",
+    "capitalCoordinates": {
+      "lat": 10.591,
+      "lng": 14.3159
+    },
+    "coordinates": {
+      "lat": 11.50862,
+      "lng": 14.86728
+    }
+  },
+  {
+    "id": "CM005",
+    "iso": "CM-LT",
+    "slug": "littoral",
+    "name": {
+      "en": "Littoral",
+      "fr": "Littoral"
+    },
+    "capital": "Douala",
+    "capitalCoordinates": {
+      "lat": 4.0511,
+      "lng": 9.7679
+    },
+    "coordinates": {
+      "lat": 4.29549,
+      "lng": 10.22745
+    }
+  },
+  {
+    "id": "CM006",
+    "iso": "CM-NO",
+    "slug": "north",
+    "name": {
+      "en": "North",
+      "fr": "Nord"
+    },
+    "capital": "Garoua",
+    "capitalCoordinates": {
+      "lat": 9.3014,
+      "lng": 13.3977
+    },
+    "coordinates": {
+      "lat": 8.63708,
+      "lng": 13.87269
+    }
+  },
+  {
+    "id": "CM007",
+    "iso": "CM-NW",
+    "slug": "north-west",
+    "name": {
+      "en": "North-West",
+      "fr": "Nord-Ouest"
+    },
+    "capital": "Bamenda",
+    "capitalCoordinates": {
+      "lat": 5.9597,
+      "lng": 10.146
+    },
+    "coordinates": {
+      "lat": 6.43335,
+      "lng": 10.46959
+    }
+  },
+  {
+    "id": "CM008",
+    "iso": "CM-OU",
+    "slug": "west",
+    "name": {
+      "en": "West",
+      "fr": "Ouest"
+    },
+    "capital": "Bafoussam",
+    "capitalCoordinates": {
+      "lat": 5.4781,
+      "lng": 10.4176
+    },
+    "coordinates": {
+      "lat": 5.53513,
+      "lng": 10.58295
+    }
+  },
+  {
+    "id": "CM009",
+    "iso": "CM-SU",
+    "slug": "south",
+    "name": {
+      "en": "South",
+      "fr": "Sud"
+    },
+    "capital": "Ebolowa",
+    "capitalCoordinates": {
+      "lat": 2.9156,
+      "lng": 11.1544
+    },
+    "coordinates": {
+      "lat": 2.91979,
+      "lng": 11.34697
+    }
+  },
+  {
+    "id": "CM010",
+    "iso": "CM-SW",
+    "slug": "south-west",
+    "name": {
+      "en": "South-West",
+      "fr": "Sud-Ouest"
+    },
+    "capital": "Buea",
+    "capitalCoordinates": {
+      "lat": 4.1527,
+      "lng": 9.241
+    },
+    "coordinates": {
+      "lat": 5.21987,
+      "lng": 9.28585
+    }
+  }
+]

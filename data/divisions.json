@@ -1,0 +1,824 @@
+[
+  {
+    "id": "CM001001",
+    "regionId": "CM001",
+    "slug": "djerem",
+    "name": {
+      "en": "Djérem",
+      "fr": "Djérem"
+    },
+    "capital": "Tibati",
+    "coordinates": {
+      "lat": 6.529,
+      "lng": 12.73965
+    }
+  },
+  {
+    "id": "CM001002",
+    "regionId": "CM001",
+    "slug": "faro-et-deo",
+    "name": {
+      "en": "Faro and Déo",
+      "fr": "Faro-et-Déo"
+    },
+    "capital": "Tignère",
+    "coordinates": {
+      "lat": 7.53304,
+      "lng": 12.59792
+    },
+    "aliases": [
+      "Faro-Deo"
+    ]
+  },
+  {
+    "id": "CM001003",
+    "regionId": "CM001",
+    "slug": "mayo-banyo",
+    "name": {
+      "en": "Mayo-Banyo",
+      "fr": "Mayo-Banyo"
+    },
+    "capital": "Banyo",
+    "coordinates": {
+      "lat": 6.61404,
+      "lng": 11.78319
+    }
+  },
+  {
+    "id": "CM001004",
+    "regionId": "CM001",
+    "slug": "mbere",
+    "name": {
+      "en": "Mbéré",
+      "fr": "Mbéré"
+    },
+    "capital": "Meiganga",
+    "coordinates": {
+      "lat": 6.61206,
+      "lng": 14.38161
+    }
+  },
+  {
+    "id": "CM001005",
+    "regionId": "CM001",
+    "slug": "vina",
+    "name": {
+      "en": "Vina",
+      "fr": "Vina"
+    },
+    "capital": "Ngaoundéré",
+    "coordinates": {
+      "lat": 7.24603,
+      "lng": 13.64575
+    }
+  },
+  {
+    "id": "CM002001",
+    "regionId": "CM002",
+    "slug": "haute-sanaga",
+    "name": {
+      "en": "Upper Sanaga",
+      "fr": "Haute-Sanaga"
+    },
+    "capital": "Nanga-Eboko",
+    "coordinates": {
+      "lat": 4.65518,
+      "lng": 12.581
+    }
+  },
+  {
+    "id": "CM002002",
+    "regionId": "CM002",
+    "slug": "lekie",
+    "name": {
+      "en": "Lékié",
+      "fr": "Lékié"
+    },
+    "capital": "Monatélé",
+    "coordinates": {
+      "lat": 4.14876,
+      "lng": 11.36446
+    }
+  },
+  {
+    "id": "CM002003",
+    "regionId": "CM002",
+    "slug": "mbam-et-inoubou",
+    "name": {
+      "en": "Mbam and Inoubou",
+      "fr": "Mbam-et-Inoubou"
+    },
+    "capital": "Bafia",
+    "coordinates": {
+      "lat": 4.72447,
+      "lng": 10.94187
+    }
+  },
+  {
+    "id": "CM002004",
+    "regionId": "CM002",
+    "slug": "mbam-et-kim",
+    "name": {
+      "en": "Mbam and Kim",
+      "fr": "Mbam-et-Kim"
+    },
+    "capital": "Ntui",
+    "coordinates": {
+      "lat": 5.30471,
+      "lng": 11.95903
+    }
+  },
+  {
+    "id": "CM002005",
+    "regionId": "CM002",
+    "slug": "mefou-et-afamba",
+    "name": {
+      "en": "Mefou and Afamba",
+      "fr": "Mefou-et-Afamba"
+    },
+    "capital": "Mfou",
+    "coordinates": {
+      "lat": 3.93413,
+      "lng": 11.79118
+    }
+  },
+  {
+    "id": "CM002006",
+    "regionId": "CM002",
+    "slug": "mefou-et-akono",
+    "name": {
+      "en": "Mefou and Akono",
+      "fr": "Mefou-et-Akono"
+    },
+    "capital": "Ngoumou",
+    "coordinates": {
+      "lat": 3.61212,
+      "lng": 11.36726
+    }
+  },
+  {
+    "id": "CM002007",
+    "regionId": "CM002",
+    "slug": "mfoundi",
+    "name": {
+      "en": "Mfoundi",
+      "fr": "Mfoundi"
+    },
+    "capital": "Yaoundé",
+    "coordinates": {
+      "lat": 3.84197,
+      "lng": 11.50836
+    }
+  },
+  {
+    "id": "CM002008",
+    "regionId": "CM002",
+    "slug": "nyong-et-kelle",
+    "name": {
+      "en": "Nyong and Kellé",
+      "fr": "Nyong-et-Kellé"
+    },
+    "capital": "Éséka",
+    "coordinates": {
+      "lat": 3.77252,
+      "lng": 10.92476
+    }
+  },
+  {
+    "id": "CM002009",
+    "regionId": "CM002",
+    "slug": "nyong-et-mfoumou",
+    "name": {
+      "en": "Nyong and Mfoumou",
+      "fr": "Nyong-et-Mfoumou"
+    },
+    "capital": "Akonolinga",
+    "coordinates": {
+      "lat": 3.8391,
+      "lng": 12.26539
+    }
+  },
+  {
+    "id": "CM002010",
+    "regionId": "CM002",
+    "slug": "nyong-et-so-o",
+    "name": {
+      "en": "Nyong and So'o",
+      "fr": "Nyong-et-So'o"
+    },
+    "capital": "Mbalmayo",
+    "coordinates": {
+      "lat": 3.46661,
+      "lng": 11.67223
+    }
+  },
+  {
+    "id": "CM003001",
+    "regionId": "CM003",
+    "slug": "boumba-et-ngoko",
+    "name": {
+      "en": "Boumba and Ngoko",
+      "fr": "Boumba-et-Ngoko"
+    },
+    "capital": "Yokadouma",
+    "coordinates": {
+      "lat": 2.83662,
+      "lng": 15.1996
+    }
+  },
+  {
+    "id": "CM003002",
+    "regionId": "CM003",
+    "slug": "haut-nyong",
+    "name": {
+      "en": "Upper Nyong",
+      "fr": "Haut-Nyong"
+    },
+    "capital": "Abong-Mbang",
+    "coordinates": {
+      "lat": 3.36644,
+      "lng": 13.53771
+    }
+  },
+  {
+    "id": "CM003003",
+    "regionId": "CM003",
+    "slug": "kadey",
+    "name": {
+      "en": "Kadey",
+      "fr": "Kadey"
+    },
+    "capital": "Batouri",
+    "coordinates": {
+      "lat": 4.47801,
+      "lng": 14.41581
+    }
+  },
+  {
+    "id": "CM003004",
+    "regionId": "CM003",
+    "slug": "lom-et-djerem",
+    "name": {
+      "en": "Lom and Djérem",
+      "fr": "Lom-et-Djérem"
+    },
+    "capital": "Bertoua",
+    "coordinates": {
+      "lat": 5.23448,
+      "lng": 13.66998
+    }
+  },
+  {
+    "id": "CM004001",
+    "regionId": "CM004",
+    "slug": "diamare",
+    "name": {
+      "en": "Diamaré",
+      "fr": "Diamaré"
+    },
+    "capital": "Maroua",
+    "coordinates": {
+      "lat": 10.66287,
+      "lng": 14.41618
+    }
+  },
+  {
+    "id": "CM004002",
+    "regionId": "CM004",
+    "slug": "logone-et-chari",
+    "name": {
+      "en": "Logone and Chari",
+      "fr": "Logone-et-Chari"
+    },
+    "capital": "Kousséri",
+    "coordinates": {
+      "lat": 12.04074,
+      "lng": 14.83975
+    }
+  },
+  {
+    "id": "CM004003",
+    "regionId": "CM004",
+    "slug": "mayo-danay",
+    "name": {
+      "en": "Mayo-Danay",
+      "fr": "Mayo-Danay"
+    },
+    "capital": "Yagoua",
+    "coordinates": {
+      "lat": 10.51103,
+      "lng": 15.0408
+    }
+  },
+  {
+    "id": "CM004004",
+    "regionId": "CM004",
+    "slug": "mayo-kani",
+    "name": {
+      "en": "Mayo-Kani",
+      "fr": "Mayo-Kani"
+    },
+    "capital": "Kaélé",
+    "coordinates": {
+      "lat": 10.29065,
+      "lng": 14.45929
+    }
+  },
+  {
+    "id": "CM004005",
+    "regionId": "CM004",
+    "slug": "mayo-sava",
+    "name": {
+      "en": "Mayo-Sava",
+      "fr": "Mayo-Sava"
+    },
+    "capital": "Mora",
+    "coordinates": {
+      "lat": 11.10461,
+      "lng": 14.21454
+    }
+  },
+  {
+    "id": "CM004006",
+    "regionId": "CM004",
+    "slug": "mayo-tsanaga",
+    "name": {
+      "en": "Mayo-Tsanaga",
+      "fr": "Mayo-Tsanaga"
+    },
+    "capital": "Mokolo",
+    "coordinates": {
+      "lat": 10.60691,
+      "lng": 13.80339
+    }
+  },
+  {
+    "id": "CM005001",
+    "regionId": "CM005",
+    "slug": "moungo",
+    "name": {
+      "en": "Mungo",
+      "fr": "Moungo"
+    },
+    "capital": "Nkongsamba",
+    "coordinates": {
+      "lat": 4.70015,
+      "lng": 9.77356
+    }
+  },
+  {
+    "id": "CM005002",
+    "regionId": "CM005",
+    "slug": "nkam",
+    "name": {
+      "en": "Nkam",
+      "fr": "Nkam"
+    },
+    "capital": "Yabassi",
+    "coordinates": {
+      "lat": 4.58686,
+      "lng": 10.08483
+    }
+  },
+  {
+    "id": "CM005003",
+    "regionId": "CM005",
+    "slug": "sanaga-maritime",
+    "name": {
+      "en": "Sanaga-Maritime",
+      "fr": "Sanaga-Maritime"
+    },
+    "capital": "Édéa",
+    "coordinates": {
+      "lat": 3.93471,
+      "lng": 10.18244
+    }
+  },
+  {
+    "id": "CM005004",
+    "regionId": "CM005",
+    "slug": "wouri",
+    "name": {
+      "en": "Wouri",
+      "fr": "Wouri"
+    },
+    "capital": "Douala",
+    "coordinates": {
+      "lat": 4.05374,
+      "lng": 9.66444
+    }
+  },
+  {
+    "id": "CM006001",
+    "regionId": "CM006",
+    "slug": "benoue",
+    "name": {
+      "en": "Bénoué",
+      "fr": "Bénoué"
+    },
+    "capital": "Garoua",
+    "coordinates": {
+      "lat": 9.17787,
+      "lng": 13.43846
+    }
+  },
+  {
+    "id": "CM006002",
+    "regionId": "CM006",
+    "slug": "faro",
+    "name": {
+      "en": "Faro",
+      "fr": "Faro"
+    },
+    "capital": "Poli",
+    "coordinates": {
+      "lat": 8.42217,
+      "lng": 12.85069
+    }
+  },
+  {
+    "id": "CM006003",
+    "regionId": "CM006",
+    "slug": "mayo-louti",
+    "name": {
+      "en": "Mayo-Louti",
+      "fr": "Mayo-Louti"
+    },
+    "capital": "Guider",
+    "coordinates": {
+      "lat": 9.91283,
+      "lng": 13.88147
+    }
+  },
+  {
+    "id": "CM006004",
+    "regionId": "CM006",
+    "slug": "mayo-rey",
+    "name": {
+      "en": "Mayo-Rey",
+      "fr": "Mayo-Rey"
+    },
+    "capital": "Tcholliré",
+    "coordinates": {
+      "lat": 8.19524,
+      "lng": 14.34118
+    }
+  },
+  {
+    "id": "CM007001",
+    "regionId": "CM007",
+    "slug": "boyo",
+    "name": {
+      "en": "Boyo",
+      "fr": "Boyo"
+    },
+    "capital": "Fundong",
+    "coordinates": {
+      "lat": 6.40758,
+      "lng": 10.42324
+    }
+  },
+  {
+    "id": "CM007002",
+    "regionId": "CM007",
+    "slug": "bui",
+    "name": {
+      "en": "Bui",
+      "fr": "Bui"
+    },
+    "capital": "Kumbo",
+    "coordinates": {
+      "lat": 6.22803,
+      "lng": 10.71531
+    }
+  },
+  {
+    "id": "CM007003",
+    "regionId": "CM007",
+    "slug": "donga-mantung",
+    "name": {
+      "en": "Donga-Mantung",
+      "fr": "Donga-Mantung"
+    },
+    "capital": "Nkambe",
+    "coordinates": {
+      "lat": 6.68485,
+      "lng": 10.77208
+    }
+  },
+  {
+    "id": "CM007004",
+    "regionId": "CM007",
+    "slug": "menchum",
+    "name": {
+      "en": "Menchum",
+      "fr": "Menchum"
+    },
+    "capital": "Wum",
+    "coordinates": {
+      "lat": 6.62345,
+      "lng": 10.04333
+    }
+  },
+  {
+    "id": "CM007005",
+    "regionId": "CM007",
+    "slug": "mezam",
+    "name": {
+      "en": "Mezam",
+      "fr": "Mezam"
+    },
+    "capital": "Bamenda",
+    "coordinates": {
+      "lat": 6.00467,
+      "lng": 10.2139
+    }
+  },
+  {
+    "id": "CM007006",
+    "regionId": "CM007",
+    "slug": "momo",
+    "name": {
+      "en": "Momo",
+      "fr": "Momo"
+    },
+    "capital": "Mbengwi",
+    "coordinates": {
+      "lat": 5.99976,
+      "lng": 9.83313
+    }
+  },
+  {
+    "id": "CM007007",
+    "regionId": "CM007",
+    "slug": "ngo-ketunjia",
+    "name": {
+      "en": "Ngo-Ketunjia",
+      "fr": "Ngo-Ketunjia"
+    },
+    "capital": "Ndop",
+    "coordinates": {
+      "lat": 5.9656,
+      "lng": 10.51836
+    }
+  },
+  {
+    "id": "CM008001",
+    "regionId": "CM008",
+    "slug": "bamboutos",
+    "name": {
+      "en": "Bamboutos",
+      "fr": "Bamboutos"
+    },
+    "capital": "Mbouda",
+    "coordinates": {
+      "lat": 5.66778,
+      "lng": 10.29262
+    }
+  },
+  {
+    "id": "CM008002",
+    "regionId": "CM008",
+    "slug": "haut-nkam",
+    "name": {
+      "en": "Upper Nkam",
+      "fr": "Haut-Nkam"
+    },
+    "capital": "Bafang",
+    "coordinates": {
+      "lat": 5.14673,
+      "lng": 10.17626
+    }
+  },
+  {
+    "id": "CM008003",
+    "regionId": "CM008",
+    "slug": "hauts-plateaux",
+    "name": {
+      "en": "Upper Plateau",
+      "fr": "Hauts-Plateaux"
+    },
+    "capital": "Baham",
+    "coordinates": {
+      "lat": 5.30152,
+      "lng": 10.34237
+    }
+  },
+  {
+    "id": "CM008004",
+    "regionId": "CM008",
+    "slug": "koung-khi",
+    "name": {
+      "en": "Koung-Khi",
+      "fr": "Koung-Khi"
+    },
+    "capital": "Bandjoun",
+    "coordinates": {
+      "lat": 5.33121,
+      "lng": 10.49246
+    }
+  },
+  {
+    "id": "CM008005",
+    "regionId": "CM008",
+    "slug": "menoua",
+    "name": {
+      "en": "Menoua",
+      "fr": "Menoua"
+    },
+    "capital": "Dschang",
+    "coordinates": {
+      "lat": 5.40655,
+      "lng": 10.11436
+    }
+  },
+  {
+    "id": "CM008006",
+    "regionId": "CM008",
+    "slug": "mifi",
+    "name": {
+      "en": "Mifi",
+      "fr": "Mifi"
+    },
+    "capital": "Bafoussam",
+    "coordinates": {
+      "lat": 5.51206,
+      "lng": 10.45391
+    }
+  },
+  {
+    "id": "CM008007",
+    "regionId": "CM008",
+    "slug": "nde",
+    "name": {
+      "en": "Ndé",
+      "fr": "Ndé"
+    },
+    "capital": "Bangangté",
+    "coordinates": {
+      "lat": 5.04016,
+      "lng": 10.59799
+    }
+  },
+  {
+    "id": "CM008008",
+    "regionId": "CM008",
+    "slug": "noun",
+    "name": {
+      "en": "Noun",
+      "fr": "Noun"
+    },
+    "capital": "Foumban",
+    "coordinates": {
+      "lat": 5.59418,
+      "lng": 10.85687
+    }
+  },
+  {
+    "id": "CM009001",
+    "regionId": "CM009",
+    "slug": "dja-et-lobo",
+    "name": {
+      "en": "Dja and Lobo",
+      "fr": "Dja-et-Lobo"
+    },
+    "capital": "Sangmélima",
+    "coordinates": {
+      "lat": 2.9245,
+      "lng": 12.24198
+    }
+  },
+  {
+    "id": "CM009002",
+    "regionId": "CM009",
+    "slug": "mvila",
+    "name": {
+      "en": "Mvila",
+      "fr": "Mvila"
+    },
+    "capital": "Ebolowa",
+    "coordinates": {
+      "lat": 2.73197,
+      "lng": 11.43676
+    }
+  },
+  {
+    "id": "CM009003",
+    "regionId": "CM009",
+    "slug": "ocean",
+    "name": {
+      "en": "Ocean",
+      "fr": "Océan"
+    },
+    "capital": "Kribi",
+    "coordinates": {
+      "lat": 2.87524,
+      "lng": 10.28444
+    }
+  },
+  {
+    "id": "CM009004",
+    "regionId": "CM009",
+    "slug": "vallee-du-ntem",
+    "name": {
+      "en": "Ntem Valley",
+      "fr": "Vallée-du-Ntem"
+    },
+    "capital": "Ambam",
+    "coordinates": {
+      "lat": 2.48248,
+      "lng": 10.9703
+    },
+    "aliases": [
+      "Valle du Ntem"
+    ]
+  },
+  {
+    "id": "CM010001",
+    "regionId": "CM010",
+    "slug": "fako",
+    "name": {
+      "en": "Fako",
+      "fr": "Fako"
+    },
+    "capital": "Limbe",
+    "coordinates": {
+      "lat": 4.18414,
+      "lng": 9.26107
+    }
+  },
+  {
+    "id": "CM010002",
+    "regionId": "CM010",
+    "slug": "kupe-manenguba",
+    "name": {
+      "en": "Kupe-Manenguba",
+      "fr": "Kupe-Manenguba"
+    },
+    "capital": "Bangem",
+    "coordinates": {
+      "lat": 5.04794,
+      "lng": 9.64048
+    },
+    "aliases": [
+      "Kupe et Manenguba",
+      "Koupe-Manengouba"
+    ]
+  },
+  {
+    "id": "CM010003",
+    "regionId": "CM010",
+    "slug": "lebialem",
+    "name": {
+      "en": "Lebialem",
+      "fr": "Lebialem"
+    },
+    "capital": "Menji",
+    "coordinates": {
+      "lat": 5.55905,
+      "lng": 9.91309
+    }
+  },
+  {
+    "id": "CM010004",
+    "regionId": "CM010",
+    "slug": "manyu",
+    "name": {
+      "en": "Manyu",
+      "fr": "Manyu"
+    },
+    "capital": "Mamfe",
+    "coordinates": {
+      "lat": 5.9082,
+      "lng": 9.26218
+    }
+  },
+  {
+    "id": "CM010005",
+    "regionId": "CM010",
+    "slug": "meme",
+    "name": {
+      "en": "Meme",
+      "fr": "Meme"
+    },
+    "capital": "Kumba",
+    "coordinates": {
+      "lat": 4.66164,
+      "lng": 9.39356
+    }
+  },
+  {
+    "id": "CM010006",
+    "regionId": "CM010",
+    "slug": "ndian",
+    "name": {
+      "en": "Ndian",
+      "fr": "Ndian"
+    },
+    "capital": "Mundemba",
+    "coordinates": {
+      "lat": 4.84495,
+      "lng": 8.94805
+    }
+  }
+]

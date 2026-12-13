@@ -1,0 +1,209 @@
+import {
+  data,
+  formatAddress,
+  getAncestors,
+  getById,
+  getCascadeValue,
+  getDivision,
+  getDivisions,
+  getLevel,
+  getLocalities,
+  getName,
+  getRegion,
+  getRegions,
+  getSubdivision,
+  getSubdivisions,
+  getSubdivisionsOfRegion,
+  hasLocalities,
+  meta,
+  normalize,
+  search,
+  toOptions,
+} from '../src';
+
+describe('dataset', () => {
+  it('has the official totals', () => {
+    expect(data.regions).toHaveLength(10);
+    expect(data.divisions).toHaveLength(58);
+    expect(data.subdivisions).toHaveLength(360);
+    expect(data.localities.length).toBeGreaterThan(1000);
+    expect(meta.counts.subdivisions).toBe(360);
+  });
+
+  it('has the expected number of divisions per region', () => {
+    const perRegion = Object.fromEntries(getRegions().map((r) => [r.name.en, getDivisions(r.id).length]));
+    expect(perRegion).toEqual({
+      Adamawa: 5,
+      Centre: 10,
+      East: 4,
+      'Far North': 6,
+      Littoral: 4,
+      North: 4,
+      'North-West': 7,
+      West: 8,
+      South: 4,
+      'South-West': 6,
+    });
+  });
+
+  it('links every unit to an existing parent', () => {
+    for (const d of data.divisions) expect(getById(d.regionId)).toBeDefined();
+    for (const s of data.subdivisions) expect(getDivision(s.divisionId)?.regionId).toBe(s.regionId);
+    for (const l of data.localities) expect(getSubdivision(l.subdivisionId)).toBeDefined();
+  });
+
+  it('has unique ids across all levels', () => {
+    const all = [...data.regions, ...data.divisions, ...data.subdivisions, ...data.localities].map((u) => u.id);
+    expect(new Set(all).size).toBe(all.length);
+  });
+
+  it('names every unit in both languages', () => {
+    for (const u of [...data.regions, ...data.divisions, ...data.subdivisions, ...data.localities]) {
+      expect(u.name.en.trim()).not.toBe('');
+      expect(u.name.fr.trim()).not.toBe('');
+    }
+  });
+});
+
+describe('regions', () => {
+  it('sorts by the requested language', () => {
+    expect(getRegions('en')[0].name.en).toBe('Adamawa');
+    expect(getRegions('fr').map((r) => r.name.fr)).toContain('Extrême-Nord');
+    const fr = getRegions('fr').map((r) => r.name.fr);
+    expect(fr).toEqual([...fr].sort((a, b) => a.localeCompare(b, 'fr')));
+  });
+
+  it('finds a region by P-code, ISO, slug or name', () => {
+    expect(getRegion('CM002')?.capital).toBe('Yaoundé');
+    expect(getRegion('CM-LT')?.capital).toBe('Douala');
+    expect(getRegion('far-north')?.name.fr).toBe('Extrême-Nord');
+    expect(getRegion('extreme nord')?.iso).toBe('CM-EN');
+    expect(getRegion('Sud-Ouest')?.capital).toBe('Buea');
+    expect(getRegion('nowhere')).toBeUndefined();
+  });
+
+  it('has the ten regional capitals', () => {
+    expect(getRegions().map((r) => r.capital).sort()).toEqual(
+      ['Bafoussam', 'Bamenda', 'Bertoua', 'Buea', 'Douala', 'Ebolowa', 'Garoua', 'Maroua', 'Ngaoundéré', 'Yaoundé'].sort(),
+    );
+  });
+});
+
+describe('divisions and subdivisions', () => {
+  it('lists the divisions of a region', () => {
+    const littoral = getDivisions('CM005').map((d) => d.name.fr);
+    expect(littoral).toEqual(['Moungo', 'Nkam', 'Sanaga-Maritime', 'Wouri']);
+    expect(getDivisions(null)).toEqual([]);
+    expect(getDivisions()).toHaveLength(58);
+  });
+
+  it('lists the subdivisions of Mfoundi (Yaoundé I–VII)', () => {
+    expect(getSubdivisions('CM002007').map((s) => s.name.fr)).toEqual([
+      'Yaoundé I',
+      'Yaoundé II',
+      'Yaoundé III',
+      'Yaoundé IV',
+      'Yaoundé V',
+      'Yaoundé VI',
+      'Yaoundé VII',
+    ]);
+  });
+
+  it('lists the subdivisions of Wouri (Douala I–VI)', () => {
+    expect(getSubdivisions('CM005004')).toHaveLength(6);
+  });
+
+  it('lists subdivisions for a whole region', () => {
+    const total = getRegions().reduce((n, r) => n + getSubdivisionsOfRegion(r.id).length, 0);
+    expect(total).toBe(360);
+  });
+
+  it('gives English names to anglophone units', () => {
+    expect(getDivision('CM002001')?.name.en).toBe('Upper Sanaga');
+    expect(getSubdivisions('CM010001').map((s) => s.name.en)).toContain('Buea');
+  });
+});
+
+describe('localities', () => {
+  it('has quarters for Yaoundé and Douala', () => {
+    expect(getLocalities('CM002007001').map((l) => l.name.fr)).toContain('Bastos');
+    expect(getLocalities('CM005004001').length).toBeGreaterThan(10);
+    expect(hasLocalities('CM002007001')).toBe(true);
+  });
+
+  it('returns [] where none are listed yet', () => {
+    expect(hasLocalities('CM001001001')).toBe(false);
+    expect(getLocalities('CM001001001')).toEqual([]);
+    expect(getLocalities(null)).toEqual([]);
+  });
+});
+
+describe('hierarchy helpers', () => {
+  it('detects the level of an id', () => {
+    expect(getLevel('CM002')).toBe('region');
+    expect(getLevel('CM002007')).toBe('division');
+    expect(getLevel('CM002007001')).toBe('subdivision');
+    expect(getLevel('CM002007001-001')).toBe('locality');
+    expect(getLevel('foo')).toBeUndefined();
+  });
+
+  it('returns ancestors outermost first', () => {
+    expect(getAncestors('CM002007001').map((u) => u.name.fr)).toEqual(['Centre', 'Mfoundi']);
+    expect(getAncestors('CM002')).toEqual([]);
+  });
+
+  it('builds a cascade value from any id', () => {
+    expect(getCascadeValue('CM002007001-001')).toEqual({
+      regionId: 'CM002',
+      divisionId: 'CM002007',
+      subdivisionId: 'CM002007001',
+      localityId: 'CM002007001-001',
+    });
+    expect(getCascadeValue('CM005')).toEqual({ regionId: 'CM005', divisionId: null, subdivisionId: null, localityId: null });
+    expect(getCascadeValue('nope').regionId).toBeNull();
+  });
+
+  it('formats an address', () => {
+    expect(formatAddress('CM002007001', 'fr')).toBe('Yaoundé I, Mfoundi, Centre');
+    expect(formatAddress('CM004001', 'en')).toBe('Diamaré, Far North');
+  });
+
+  it('maps units to options', () => {
+    expect(toOptions(getRegions('fr'), 'fr')[0]).toEqual({ value: 'CM001', label: 'Adamaoua' });
+    expect(getName(getRegion('CM004')!, 'fr')).toBe('Extrême-Nord');
+  });
+});
+
+describe('search', () => {
+  it('normalizes accents and punctuation', () => {
+    expect(normalize("  Ngaoundéré-I  ")).toBe('ngaoundere i');
+    expect(normalize("Nyong-et-So'o")).toBe('nyong et so o');
+  });
+
+  it('finds subdivisions without accents', () => {
+    const r = search('yaounde i', { levels: ['subdivision'] });
+    expect(r[0].name).toBe('Yaoundé I');
+    expect(r[0].path).toEqual(['Centre', 'Mfoundi']);
+  });
+
+  it('matches aliases (old names and other spellings)', () => {
+    expect(search('pete-bandjoun', { levels: ['subdivision'] })[0].item.name.fr).toBe('Poumougne');
+    expect(search('Buea')[0].level).toBe('subdivision');
+  });
+
+  it('ranks higher levels first on ties and respects the limit', () => {
+    const r = search('centre', { limit: 5 });
+    expect(r[0].level).toBe('region');
+    expect(r.length).toBeLessThanOrEqual(5);
+  });
+
+  it('searches within a parent', () => {
+    const r = search('bastos', { within: 'CM002007' });
+    expect(r.every((x) => x.id.startsWith('CM002007'))).toBe(true);
+    expect(r[0].level).toBe('locality');
+  });
+
+  it('returns [] for an empty query', () => {
+    expect(search('   ')).toEqual([]);
+  });
+});

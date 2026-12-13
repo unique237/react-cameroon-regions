@@ -1,0 +1,305 @@
+/**
+ * cameroon-regions: framework-free helpers for Cameroon's administrative divisions.
+ * Everything here works in Node, browsers, workers and React Server Components.
+ * Re-exported by react-cameroon-regions (main entry and "react-cameroon-regions/core")
+ * and used by express-cameroon-regions.
+ */
+import { divisions, meta, regions, subdivisions } from './generated/admin';
+import { localities } from './generated/localities';
+import type {
+  AnyUnit,
+  Division,
+  Lang,
+  Level,
+  Locality,
+  Region,
+  SearchResult,
+  Subdivision,
+} from './types';
+
+export type * from './types';
+export { meta };
+
+// ---------------------------------------------------------------------------
+// Text utilities
+
+/** Lowercases, removes accents and collapses punctuation: "Yaoundé-I" → "yaounde i". */
+export function normalize(text: string): string {
+  return text
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+/** Display name of a unit in the given language (defaults to English). */
+export function getName(unit: { name: { en: string; fr: string } }, lang: Lang = 'en'): string {
+  return unit.name[lang] ?? unit.name.en;
+}
+
+const collators: Partial<Record<Lang, Intl.Collator>> = {};
+const collator = (lang: Lang) => (collators[lang] ??= new Intl.Collator(lang, { sensitivity: 'base', numeric: true }));
+
+/** Returns a new array sorted by display name in the given language. */
+export function sortByName<T extends { name: { en: string; fr: string } }>(list: readonly T[], lang: Lang = 'en'): T[] {
+  const c = collator(lang);
+  return [...list].sort((a, b) => c.compare(getName(a, lang), getName(b, lang)));
+}
+
+// ---------------------------------------------------------------------------
+// Indexes (built on first use)
+
+// One map per level, so looking up a division never pulls locality data into a bundle.
+const maps: Partial<Record<string, Map<string, AnyUnit>>> = {};
+function mapOf(key: string, list: readonly AnyUnit[]): Map<string, AnyUnit> {
+  let m = maps[key];
+  if (!m) {
+    m = new Map(list.map((u) => [u.id, u]));
+    maps[key] = m;
+  }
+  return m;
+}
+const regionMap = () => mapOf('r', regions);
+const divisionMap = () => mapOf('d', divisions);
+const subdivisionMap = () => mapOf('s', subdivisions);
+const localityMap = () => mapOf('l', localities);
+
+const groupCache = new Map<string, Map<string, unknown[]>>();
+function groupBy<T>(key: string, list: readonly T[], pick: (t: T) => string): Map<string, T[]> {
+  let g = groupCache.get(key) as Map<string, T[]> | undefined;
+  if (!g) {
+    g = new Map();
+    for (const item of list) {
+      const k = pick(item);
+      const arr = g.get(k);
+      if (arr) arr.push(item);
+      else g.set(k, [item]);
+    }
+    groupCache.set(key, g as Map<string, unknown[]>);
+  }
+  return g;
+}
+
+/** Level of an id: "CM002" → region, "CM002007" → division, "CM002007001" → subdivision, "CM002007001-004" → locality. */
+export function getLevel(id: string): Level | undefined {
+  if (/^CM\d{3}$/.test(id)) return 'region';
+  if (/^CM\d{6}$/.test(id)) return 'division';
+  if (/^CM\d{9}$/.test(id)) return 'subdivision';
+  if (/^CM\d{9}-\d+$/.test(id)) return 'locality';
+  return undefined;
+}
+
+/** Any unit by id, whatever its level. */
+export function getById(id: string): AnyUnit | undefined {
+  switch (getLevel(id)) {
+    case 'region':
+      return regionMap().get(id);
+    case 'division':
+      return divisionMap().get(id);
+    case 'subdivision':
+      return subdivisionMap().get(id);
+    case 'locality':
+      return localityMap().get(id);
+    default:
+      return undefined;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Regions
+
+/** All 10 regions, sorted by name in `lang`. */
+export function getRegions(lang: Lang = 'en'): Region[] {
+  return sortByName(regions, lang);
+}
+
+/** A region by P-code ("CM002"), ISO code ("CM-CE"), slug ("far-north") or name in either language ("Extrême-Nord"). */
+export function getRegion(key: string): Region | undefined {
+  const k = normalize(key);
+  return regions.find(
+    (r) =>
+      r.id === key ||
+      r.iso.toLowerCase() === key.toLowerCase() ||
+      normalize(r.slug) === k ||
+      normalize(r.name.en) === k ||
+      normalize(r.name.fr) === k,
+  );
+}
+
+// ---------------------------------------------------------------------------
+// Divisions
+
+/** Divisions of a region (or all 58 when `regionId` is omitted), sorted by name. */
+export function getDivisions(regionId?: string | null, lang: Lang = 'en'): Division[] {
+  if (regionId === undefined) return sortByName(divisions, lang);
+  if (!regionId) return [];
+  return sortByName(groupBy('div', divisions, (d) => d.regionId).get(regionId) ?? [], lang);
+}
+
+export function getDivision(id: string): Division | undefined {
+  return divisionMap().get(id) as Division | undefined;
+}
+
+// ---------------------------------------------------------------------------
+// Subdivisions
+
+/** Subdivisions of a division (or all 360 when `divisionId` is omitted), sorted by name. */
+export function getSubdivisions(divisionId?: string | null, lang: Lang = 'en'): Subdivision[] {
+  if (divisionId === undefined) return sortByName(subdivisions, lang);
+  if (!divisionId) return [];
+  return sortByName(groupBy('sub', subdivisions, (s) => s.divisionId).get(divisionId) ?? [], lang);
+}
+
+/** Every subdivision of a region, sorted by name. */
+export function getSubdivisionsOfRegion(regionId: string, lang: Lang = 'en'): Subdivision[] {
+  return sortByName(groupBy('subByRegion', subdivisions, (s) => s.regionId).get(regionId) ?? [], lang);
+}
+
+export function getSubdivision(id: string): Subdivision | undefined {
+  return subdivisionMap().get(id) as Subdivision | undefined;
+}
+
+// ---------------------------------------------------------------------------
+// Localities
+
+/**
+ * Localities (quarters, villages) of a subdivision, sorted by name. In v1 only
+ * the subdivisions of major cities have localities; others return [].
+ */
+export function getLocalities(subdivisionId?: string | null, lang: Lang = 'en'): Locality[] {
+  if (subdivisionId === undefined) return sortByName(localities, lang);
+  if (!subdivisionId) return [];
+  return sortByName(groupBy('loc', localities, (l) => l.subdivisionId).get(subdivisionId) ?? [], lang);
+}
+
+export function getLocality(id: string): Locality | undefined {
+  return localityMap().get(id) as Locality | undefined;
+}
+
+/** Whether the dataset has localities for this subdivision. */
+export function hasLocalities(subdivisionId: string | null | undefined): boolean {
+  return !!subdivisionId && groupBy('loc', localities, (l) => l.subdivisionId).has(subdivisionId);
+}
+
+// ---------------------------------------------------------------------------
+// Hierarchy
+
+/** Parents of a unit, outermost first: getAncestors("CM002007001") → [Centre, Mfoundi]. */
+export function getAncestors(id: string): AnyUnit[] {
+  const level = getLevel(id);
+  if (!level || level === 'region') return [];
+  const ids =
+    level === 'division'
+      ? [id.slice(0, 5)]
+      : level === 'subdivision'
+        ? [id.slice(0, 5), id.slice(0, 8)]
+        : [id.slice(0, 5), id.slice(0, 8), id.slice(0, 11)];
+  return ids.map((i) => getById(i)).filter((u): u is AnyUnit => !!u);
+}
+
+/** Full cascade value for any id, e.g. to pre-fill a form from a saved subdivision id. */
+export function getCascadeValue(id: string | null | undefined) {
+  const v = { regionId: null, divisionId: null, subdivisionId: null, localityId: null } as {
+    regionId: string | null;
+    divisionId: string | null;
+    subdivisionId: string | null;
+    localityId: string | null;
+  };
+  if (!id || !getById(id)) return v;
+  const level = getLevel(id);
+  v.regionId = id.slice(0, 5);
+  if (level !== 'region') v.divisionId = id.slice(0, 8);
+  if (level === 'subdivision' || level === 'locality') v.subdivisionId = id.slice(0, 11);
+  if (level === 'locality') v.localityId = id;
+  return v;
+}
+
+/** "Yaoundé I, Mfoundi, Centre" */
+export function formatAddress(id: string, lang: Lang = 'en', separator = ', '): string {
+  const u = getById(id);
+  if (!u) return '';
+  return [u, ...getAncestors(id).reverse()].map((x) => getName(x, lang)).join(separator);
+}
+
+// ---------------------------------------------------------------------------
+// Search
+
+export interface SearchOptions {
+  /** Levels to search. Default: region, division, subdivision, locality. */
+  levels?: Level[];
+  lang?: Lang;
+  /** Maximum number of results. Default 20. */
+  limit?: number;
+  /** Only return units inside this region, division or subdivision id. */
+  within?: string;
+}
+
+const LEVEL_ORDER: Level[] = ['region', 'division', 'subdivision', 'locality'];
+const LISTS: Record<Level, () => readonly AnyUnit[]> = {
+  region: () => regions,
+  division: () => divisions,
+  subdivision: () => subdivisions,
+  locality: () => localities,
+};
+
+/** Scores how well `q` (normalized) matches a name: 0 = no match. */
+export function matchScore(q: string, name: string): number {
+  const n = normalize(name);
+  if (!q) return 1;
+  if (n === q) return 100;
+  if (n.startsWith(q)) return 80;
+  if (n.split(' ').some((w) => w.startsWith(q))) return 60;
+  if (n.includes(q)) return 40;
+  const compact = q.replace(/ /g, '');
+  if (compact && n.replace(/ /g, '').includes(compact)) return 30;
+  return 0;
+}
+
+/**
+ * Accent-insensitive search across both languages and known aliases.
+ * search("yaounde 1") → Yaoundé I; search("ngaoundere") → Ngaoundéré + its subdivisions.
+ */
+export function search(query: string, options: SearchOptions = {}): SearchResult[] {
+  const { levels = LEVEL_ORDER, lang = 'en', limit = 20, within } = options;
+  const q = normalize(query);
+  if (!q) return [];
+  const results: SearchResult[] = [];
+  for (const level of LEVEL_ORDER) {
+    if (!levels.includes(level)) continue;
+    for (const item of LISTS[level]()) {
+      if (within && !item.id.startsWith(within)) continue;
+      const names = [item.name.en, item.name.fr, ...((item as { aliases?: string[] }).aliases ?? [])];
+      let best = 0;
+      for (const n of names) best = Math.max(best, matchScore(q, n));
+      if (!best) continue;
+      results.push({
+        level,
+        id: item.id,
+        item,
+        name: getName(item, lang),
+        path: getAncestors(item.id).map((a) => getName(a, lang)),
+        // Higher levels first on ties: "Douala" the town before its quarters.
+        score: best - LEVEL_ORDER.indexOf(level) * 2,
+      });
+    }
+  }
+  const c = collator(lang);
+  results.sort((a, b) => b.score - a.score || c.compare(a.name, b.name));
+  return results.slice(0, limit);
+}
+
+// ---------------------------------------------------------------------------
+// Options for any select library (react-select, MUI, Headless UI, native <select>...)
+
+export interface Option {
+  value: string;
+  label: string;
+}
+
+export function toOptions(list: readonly { id: string; name: { en: string; fr: string } }[], lang: Lang = 'en'): Option[] {
+  return list.map((u) => ({ value: u.id, label: getName(u, lang) }));
+}
+
+/** Raw (unsorted, frozen-by-convention) arrays, for advanced use. */
+export const data = { regions, divisions, subdivisions, localities } as const;

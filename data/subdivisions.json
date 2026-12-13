@@ -1,0 +1,5352 @@
+[
+  {
+    "id": "CM001001001",
+    "divisionId": "CM001001",
+    "regionId": "CM001",
+    "slug": "ngaoundal",
+    "name": {
+      "en": "Ngaoundal",
+      "fr": "Ngaoundal"
+    },
+    "coordinates": {
+      "lat": 6.44027,
+      "lng": 13.14021
+    }
+  },
+  {
+    "id": "CM001001002",
+    "divisionId": "CM001001",
+    "regionId": "CM001",
+    "slug": "tibati",
+    "name": {
+      "en": "Tibati",
+      "fr": "Tibati"
+    },
+    "coordinates": {
+      "lat": 6.5295,
+      "lng": 12.64324
+    },
+    "aliases": [
+      "Tabati"
+    ]
+  },
+  {
+    "id": "CM001002001",
+    "divisionId": "CM001002",
+    "regionId": "CM001",
+    "slug": "galim-tignere",
+    "name": {
+      "en": "Galim-Tignère",
+      "fr": "Galim-Tignère"
+    },
+    "coordinates": {
+      "lat": 7.13055,
+      "lng": 12.30799
+    }
+  },
+  {
+    "id": "CM001002002",
+    "divisionId": "CM001002",
+    "regionId": "CM001",
+    "slug": "kontcha",
+    "name": {
+      "en": "Kontcha",
+      "fr": "Kontcha"
+    },
+    "coordinates": {
+      "lat": 8.06284,
+      "lng": 12.26941
+    }
+  },
+  {
+    "id": "CM001002003",
+    "divisionId": "CM001002",
+    "regionId": "CM001",
+    "slug": "mayo-baleo",
+    "name": {
+      "en": "Mayo-Baléo",
+      "fr": "Mayo-Baléo"
+    },
+    "coordinates": {
+      "lat": 7.67908,
+      "lng": 12.33165
+    }
+  },
+  {
+    "id": "CM001002004",
+    "divisionId": "CM001002",
+    "regionId": "CM001",
+    "slug": "tignere",
+    "name": {
+      "en": "Tignère",
+      "fr": "Tignère"
+    },
+    "coordinates": {
+      "lat": 7.3607,
+      "lng": 12.63453
+    }
+  },
+  {
+    "id": "CM001003001",
+    "divisionId": "CM001003",
+    "regionId": "CM001",
+    "slug": "bankim",
+    "name": {
+      "en": "Bankim",
+      "fr": "Bankim"
+    },
+    "coordinates": {
+      "lat": 6.25716,
+      "lng": 11.4961
+    }
+  },
+  {
+    "id": "CM001003002",
+    "divisionId": "CM001003",
+    "regionId": "CM001",
+    "slug": "banyo",
+    "name": {
+      "en": "Banyo",
+      "fr": "Banyo"
+    },
+    "coordinates": {
+      "lat": 6.72307,
+      "lng": 11.79874
+    }
+  },
+  {
+    "id": "CM001003003",
+    "divisionId": "CM001003",
+    "regionId": "CM001",
+    "slug": "mayo-darle",
+    "name": {
+      "en": "Mayo-Darlé",
+      "fr": "Mayo-Darlé"
+    },
+    "coordinates": {
+      "lat": 6.47644,
+      "lng": 11.65225
+    }
+  },
+  {
+    "id": "CM001004001",
+    "divisionId": "CM001004",
+    "regionId": "CM001",
+    "slug": "dir",
+    "name": {
+      "en": "Dir",
+      "fr": "Dir"
+    },
+    "coordinates": {
+      "lat": 6.4058,
+      "lng": 13.67091
+    }
+  },
+  {
+    "id": "CM001004002",
+    "divisionId": "CM001004",
+    "regionId": "CM001",
+    "slug": "djohong",
+    "name": {
+      "en": "Djohong",
+      "fr": "Djohong"
+    },
+    "coordinates": {
+      "lat": 6.93091,
+      "lng": 14.87229
+    }
+  },
+  {
+    "id": "CM001004003",
+    "divisionId": "CM001004",
+    "regionId": "CM001",
+    "slug": "meiganga",
+    "name": {
+      "en": "Meiganga",
+      "fr": "Meiganga"
+    },
+    "coordinates": {
+      "lat": 6.43694,
+      "lng": 14.42127
+    }
+  },
+  {
+    "id": "CM001004004",
+    "divisionId": "CM001004",
+    "regionId": "CM001",
+    "slug": "ngaoui",
+    "name": {
+      "en": "Ngaoui",
+      "fr": "Ngaoui"
+    },
+    "coordinates": {
+      "lat": 6.78086,
+      "lng": 14.96221
+    }
+  },
+  {
+    "id": "CM001005001",
+    "divisionId": "CM001005",
+    "regionId": "CM001",
+    "slug": "belel",
+    "name": {
+      "en": "Belel",
+      "fr": "Belel"
+    },
+    "coordinates": {
+      "lat": 7.10821,
+      "lng": 14.39011
+    }
+  },
+  {
+    "id": "CM001005002",
+    "divisionId": "CM001005",
+    "regionId": "CM001",
+    "slug": "martap",
+    "name": {
+      "en": "Martap",
+      "fr": "Martap"
+    },
+    "coordinates": {
+      "lat": 7.22342,
+      "lng": 13.17427
+    }
+  },
+  {
+    "id": "CM001005003",
+    "divisionId": "CM001005",
+    "regionId": "CM001",
+    "slug": "mbe",
+    "name": {
+      "en": "Mbé",
+      "fr": "Mbé"
+    },
+    "coordinates": {
+      "lat": 7.77179,
+      "lng": 13.54079
+    }
+  },
+  {
+    "id": "CM001005004",
+    "divisionId": "CM001005",
+    "regionId": "CM001",
+    "slug": "nganha",
+    "name": {
+      "en": "Nganha",
+      "fr": "Nganha"
+    },
+    "coordinates": {
+      "lat": 7.46163,
+      "lng": 13.91639
+    }
+  },
+  {
+    "id": "CM001005005",
+    "divisionId": "CM001005",
+    "regionId": "CM001",
+    "slug": "ngaoundere-i",
+    "name": {
+      "en": "Ngaoundéré I",
+      "fr": "Ngaoundéré I"
+    },
+    "coordinates": {
+      "lat": 7.27541,
+      "lng": 13.5465
+    },
+    "aliases": [
+      "Ngaoundere 1er"
+    ]
+  },
+  {
+    "id": "CM001005006",
+    "divisionId": "CM001005",
+    "regionId": "CM001",
+    "slug": "ngaoundere-ii",
+    "name": {
+      "en": "Ngaoundéré II",
+      "fr": "Ngaoundéré II"
+    },
+    "coordinates": {
+      "lat": 7.34756,
+      "lng": 13.62749
+    },
+    "aliases": [
+      "Ngaoundere 2e"
+    ]
+  },
+  {
+    "id": "CM001005007",
+    "divisionId": "CM001005",
+    "regionId": "CM001",
+    "slug": "ngaoundere-iii",
+    "name": {
+      "en": "Ngaoundéré III",
+      "fr": "Ngaoundéré III"
+    },
+    "coordinates": {
+      "lat": 7.49888,
+      "lng": 13.56454
+    },
+    "aliases": [
+      "Ngaoundere 3e"
+    ]
+  },
+  {
+    "id": "CM001005008",
+    "divisionId": "CM001005",
+    "regionId": "CM001",
+    "slug": "nyambaka",
+    "name": {
+      "en": "Nyambaka",
+      "fr": "Nyambaka"
+    },
+    "coordinates": {
+      "lat": 6.91112,
+      "lng": 13.79595
+    }
+  },
+  {
+    "id": "CM002001001",
+    "divisionId": "CM002001",
+    "regionId": "CM002",
+    "slug": "bibey",
+    "name": {
+      "en": "Bibey",
+      "fr": "Bibey"
+    },
+    "coordinates": {
+      "lat": 5.09293,
+      "lng": 12.88736
+    }
+  },
+  {
+    "id": "CM002001002",
+    "divisionId": "CM002001",
+    "regionId": "CM002",
+    "slug": "lembe-yezoum",
+    "name": {
+      "en": "Lembé Yezoum",
+      "fr": "Lembé Yezoum"
+    },
+    "coordinates": {
+      "lat": 4.21138,
+      "lng": 12.24945
+    }
+  },
+  {
+    "id": "CM002001003",
+    "divisionId": "CM002001",
+    "regionId": "CM002",
+    "slug": "mbandjock",
+    "name": {
+      "en": "Mbandjock",
+      "fr": "Mbandjock"
+    },
+    "coordinates": {
+      "lat": 4.45099,
+      "lng": 11.85886
+    }
+  },
+  {
+    "id": "CM002001004",
+    "divisionId": "CM002001",
+    "regionId": "CM002",
+    "slug": "minta",
+    "name": {
+      "en": "Minta",
+      "fr": "Minta"
+    },
+    "coordinates": {
+      "lat": 4.64098,
+      "lng": 12.96651
+    }
+  },
+  {
+    "id": "CM002001005",
+    "divisionId": "CM002001",
+    "regionId": "CM002",
+    "slug": "nanga-eboko",
+    "name": {
+      "en": "Nanga-Eboko",
+      "fr": "Nanga-Eboko"
+    },
+    "coordinates": {
+      "lat": 4.78602,
+      "lng": 12.37807
+    }
+  },
+  {
+    "id": "CM002001006",
+    "divisionId": "CM002001",
+    "regionId": "CM002",
+    "slug": "nkoteng",
+    "name": {
+      "en": "Nkoteng",
+      "fr": "Nkoteng"
+    },
+    "coordinates": {
+      "lat": 4.49299,
+      "lng": 12.141
+    }
+  },
+  {
+    "id": "CM002001007",
+    "divisionId": "CM002001",
+    "regionId": "CM002",
+    "slug": "nsem",
+    "name": {
+      "en": "Nsem",
+      "fr": "Nsem"
+    },
+    "coordinates": {
+      "lat": 4.9028,
+      "lng": 12.91944
+    }
+  },
+  {
+    "id": "CM002002001",
+    "divisionId": "CM002002",
+    "regionId": "CM002",
+    "slug": "batchenga",
+    "name": {
+      "en": "Batchenga",
+      "fr": "Batchenga"
+    },
+    "coordinates": {
+      "lat": 4.28566,
+      "lng": 11.64698
+    },
+    "aliases": [
+      "Batschenga"
+    ]
+  },
+  {
+    "id": "CM002002002",
+    "divisionId": "CM002002",
+    "regionId": "CM002",
+    "slug": "ebebda",
+    "name": {
+      "en": "Ebebda",
+      "fr": "Ebebda"
+    },
+    "coordinates": {
+      "lat": 4.40574,
+      "lng": 11.35076
+    }
+  },
+  {
+    "id": "CM002002003",
+    "divisionId": "CM002002",
+    "regionId": "CM002",
+    "slug": "elig-mfomo",
+    "name": {
+      "en": "Elig-Mfomo",
+      "fr": "Elig-Mfomo"
+    },
+    "coordinates": {
+      "lat": 4.169,
+      "lng": 11.3387
+    }
+  },
+  {
+    "id": "CM002002004",
+    "divisionId": "CM002002",
+    "regionId": "CM002",
+    "slug": "evodoula",
+    "name": {
+      "en": "Evodoula",
+      "fr": "Evodoula"
+    },
+    "coordinates": {
+      "lat": 4.12715,
+      "lng": 11.23184
+    }
+  },
+  {
+    "id": "CM002002005",
+    "divisionId": "CM002002",
+    "regionId": "CM002",
+    "slug": "lobo",
+    "name": {
+      "en": "Lobo",
+      "fr": "Lobo"
+    },
+    "coordinates": {
+      "lat": 3.90236,
+      "lng": 11.2498
+    }
+  },
+  {
+    "id": "CM002002006",
+    "divisionId": "CM002002",
+    "regionId": "CM002",
+    "slug": "monatele",
+    "name": {
+      "en": "Monatélé",
+      "fr": "Monatélé"
+    },
+    "coordinates": {
+      "lat": 4.25964,
+      "lng": 11.26064
+    }
+  },
+  {
+    "id": "CM002002007",
+    "divisionId": "CM002002",
+    "regionId": "CM002",
+    "slug": "obala",
+    "name": {
+      "en": "Obala",
+      "fr": "Obala"
+    },
+    "coordinates": {
+      "lat": 4.11659,
+      "lng": 11.49375
+    }
+  },
+  {
+    "id": "CM002002008",
+    "divisionId": "CM002002",
+    "regionId": "CM002",
+    "slug": "okola",
+    "name": {
+      "en": "Okola",
+      "fr": "Okola"
+    },
+    "coordinates": {
+      "lat": 3.99515,
+      "lng": 11.40358
+    },
+    "aliases": [
+      "Okala"
+    ]
+  },
+  {
+    "id": "CM002002009",
+    "divisionId": "CM002002",
+    "regionId": "CM002",
+    "slug": "sa-a",
+    "name": {
+      "en": "Sa'a",
+      "fr": "Sa'a"
+    },
+    "coordinates": {
+      "lat": 4.35824,
+      "lng": 11.50981
+    }
+  },
+  {
+    "id": "CM002003001",
+    "divisionId": "CM002003",
+    "regionId": "CM002",
+    "slug": "bafia",
+    "name": {
+      "en": "Bafia",
+      "fr": "Bafia"
+    },
+    "coordinates": {
+      "lat": 4.73797,
+      "lng": 11.231
+    }
+  },
+  {
+    "id": "CM002003002",
+    "divisionId": "CM002003",
+    "regionId": "CM002",
+    "slug": "bokito",
+    "name": {
+      "en": "Bokito",
+      "fr": "Bokito"
+    },
+    "coordinates": {
+      "lat": 4.48323,
+      "lng": 11.10678
+    }
+  },
+  {
+    "id": "CM002003003",
+    "divisionId": "CM002003",
+    "regionId": "CM002",
+    "slug": "deuk",
+    "name": {
+      "en": "Deuk",
+      "fr": "Deuk"
+    },
+    "coordinates": {
+      "lat": 5.00395,
+      "lng": 11.14278
+    }
+  },
+  {
+    "id": "CM002003004",
+    "divisionId": "CM002003",
+    "regionId": "CM002",
+    "slug": "kiiki",
+    "name": {
+      "en": "Kiiki",
+      "fr": "Kiiki"
+    },
+    "coordinates": {
+      "lat": 4.67553,
+      "lng": 11.15336
+    }
+  },
+  {
+    "id": "CM002003005",
+    "divisionId": "CM002003",
+    "regionId": "CM002",
+    "slug": "kon-yambetta",
+    "name": {
+      "en": "Kon Yambetta",
+      "fr": "Kon Yambetta"
+    },
+    "coordinates": {
+      "lat": 4.81107,
+      "lng": 11.08046
+    }
+  },
+  {
+    "id": "CM002003006",
+    "divisionId": "CM002003",
+    "regionId": "CM002",
+    "slug": "makenene",
+    "name": {
+      "en": "Makenene",
+      "fr": "Makenene"
+    },
+    "coordinates": {
+      "lat": 4.86629,
+      "lng": 10.58621
+    }
+  },
+  {
+    "id": "CM002003007",
+    "divisionId": "CM002003",
+    "regionId": "CM002",
+    "slug": "ndikinimeki",
+    "name": {
+      "en": "Ndikinimeki",
+      "fr": "Ndikinimeki"
+    },
+    "coordinates": {
+      "lat": 4.67475,
+      "lng": 10.65121
+    }
+  },
+  {
+    "id": "CM002003008",
+    "divisionId": "CM002003",
+    "regionId": "CM002",
+    "slug": "nitoukou",
+    "name": {
+      "en": "Nitoukou",
+      "fr": "Nitoukou"
+    },
+    "coordinates": {
+      "lat": 4.65024,
+      "lng": 10.90344
+    }
+  },
+  {
+    "id": "CM002003009",
+    "divisionId": "CM002003",
+    "regionId": "CM002",
+    "slug": "ombessa",
+    "name": {
+      "en": "Ombessa",
+      "fr": "Ombessa"
+    },
+    "coordinates": {
+      "lat": 4.62703,
+      "lng": 11.31888
+    }
+  },
+  {
+    "id": "CM002004001",
+    "divisionId": "CM002004",
+    "regionId": "CM002",
+    "slug": "mbangassina",
+    "name": {
+      "en": "Mbangassina",
+      "fr": "Mbangassina"
+    },
+    "coordinates": {
+      "lat": 4.56429,
+      "lng": 11.46081
+    }
+  },
+  {
+    "id": "CM002004002",
+    "divisionId": "CM002004",
+    "regionId": "CM002",
+    "slug": "ngambe-tikar",
+    "name": {
+      "en": "Ngambé-Tikar",
+      "fr": "Ngambé-Tikar"
+    },
+    "coordinates": {
+      "lat": 5.65329,
+      "lng": 11.70479
+    }
+  },
+  {
+    "id": "CM002004003",
+    "divisionId": "CM002004",
+    "regionId": "CM002",
+    "slug": "ngoro",
+    "name": {
+      "en": "Ngoro",
+      "fr": "Ngoro"
+    },
+    "coordinates": {
+      "lat": 4.98759,
+      "lng": 11.43468
+    }
+  },
+  {
+    "id": "CM002004004",
+    "divisionId": "CM002004",
+    "regionId": "CM002",
+    "slug": "ntui",
+    "name": {
+      "en": "Ntui",
+      "fr": "Ntui"
+    },
+    "coordinates": {
+      "lat": 4.52461,
+      "lng": 11.66147
+    }
+  },
+  {
+    "id": "CM002004005",
+    "divisionId": "CM002004",
+    "regionId": "CM002",
+    "slug": "yoko",
+    "name": {
+      "en": "Yoko",
+      "fr": "Yoko"
+    },
+    "coordinates": {
+      "lat": 5.4449,
+      "lng": 12.33241
+    }
+  },
+  {
+    "id": "CM002005001",
+    "divisionId": "CM002005",
+    "regionId": "CM002",
+    "slug": "afanloum",
+    "name": {
+      "en": "Afanloum",
+      "fr": "Afanloum"
+    },
+    "coordinates": {
+      "lat": 4.12689,
+      "lng": 12.04737
+    }
+  },
+  {
+    "id": "CM002005002",
+    "divisionId": "CM002005",
+    "regionId": "CM002",
+    "slug": "assamba",
+    "name": {
+      "en": "Assamba",
+      "fr": "Assamba"
+    },
+    "coordinates": {
+      "lat": 3.99165,
+      "lng": 12.01697
+    },
+    "aliases": [
+      "Olanguina"
+    ]
+  },
+  {
+    "id": "CM002005003",
+    "divisionId": "CM002005",
+    "regionId": "CM002",
+    "slug": "awae",
+    "name": {
+      "en": "Awaé",
+      "fr": "Awaé"
+    },
+    "coordinates": {
+      "lat": 3.888,
+      "lng": 11.90143
+    }
+  },
+  {
+    "id": "CM002005004",
+    "divisionId": "CM002005",
+    "regionId": "CM002",
+    "slug": "edzendouan",
+    "name": {
+      "en": "Edzendouan",
+      "fr": "Edzendouan"
+    },
+    "coordinates": {
+      "lat": 4.1965,
+      "lng": 11.72611
+    },
+    "aliases": [
+      "Ezendouan"
+    ]
+  },
+  {
+    "id": "CM002005005",
+    "divisionId": "CM002005",
+    "regionId": "CM002",
+    "slug": "esse",
+    "name": {
+      "en": "Esse",
+      "fr": "Esse"
+    },
+    "coordinates": {
+      "lat": 4.12323,
+      "lng": 11.86135
+    }
+  },
+  {
+    "id": "CM002005006",
+    "divisionId": "CM002005",
+    "regionId": "CM002",
+    "slug": "mfou",
+    "name": {
+      "en": "Mfou",
+      "fr": "Mfou"
+    },
+    "coordinates": {
+      "lat": 3.68921,
+      "lng": 11.60795
+    }
+  },
+  {
+    "id": "CM002005007",
+    "divisionId": "CM002005",
+    "regionId": "CM002",
+    "slug": "nkolafamba",
+    "name": {
+      "en": "Nkolafamba",
+      "fr": "Nkolafamba"
+    },
+    "coordinates": {
+      "lat": 3.80786,
+      "lng": 11.73687
+    }
+  },
+  {
+    "id": "CM002005008",
+    "divisionId": "CM002005",
+    "regionId": "CM002",
+    "slug": "soa",
+    "name": {
+      "en": "Soa",
+      "fr": "Soa"
+    },
+    "coordinates": {
+      "lat": 4.00462,
+      "lng": 11.57904
+    }
+  },
+  {
+    "id": "CM002006001",
+    "divisionId": "CM002006",
+    "regionId": "CM002",
+    "slug": "akono",
+    "name": {
+      "en": "Akono",
+      "fr": "Akono"
+    },
+    "coordinates": {
+      "lat": 3.48523,
+      "lng": 11.28974
+    }
+  },
+  {
+    "id": "CM002006002",
+    "divisionId": "CM002006",
+    "regionId": "CM002",
+    "slug": "bikok",
+    "name": {
+      "en": "Bikok",
+      "fr": "Bikok"
+    },
+    "coordinates": {
+      "lat": 3.54906,
+      "lng": 11.41238
+    }
+  },
+  {
+    "id": "CM002006003",
+    "divisionId": "CM002006",
+    "regionId": "CM002",
+    "slug": "mbankomo",
+    "name": {
+      "en": "Mbankomo",
+      "fr": "Mbankomo"
+    },
+    "coordinates": {
+      "lat": 3.75684,
+      "lng": 11.33301
+    }
+  },
+  {
+    "id": "CM002006004",
+    "divisionId": "CM002006",
+    "regionId": "CM002",
+    "slug": "ngoumou",
+    "name": {
+      "en": "Ngoumou",
+      "fr": "Ngoumou"
+    },
+    "coordinates": {
+      "lat": 3.63944,
+      "lng": 11.30369
+    }
+  },
+  {
+    "id": "CM002007001",
+    "divisionId": "CM002007",
+    "regionId": "CM002",
+    "slug": "yaounde-i",
+    "name": {
+      "en": "Yaoundé I",
+      "fr": "Yaoundé I"
+    },
+    "coordinates": {
+      "lat": 3.91498,
+      "lng": 11.5195
+    },
+    "aliases": [
+      "Yaounde 1er"
+    ]
+  },
+  {
+    "id": "CM002007002",
+    "divisionId": "CM002007",
+    "regionId": "CM002",
+    "slug": "yaounde-ii",
+    "name": {
+      "en": "Yaoundé II",
+      "fr": "Yaoundé II"
+    },
+    "coordinates": {
+      "lat": 3.90698,
+      "lng": 11.48492
+    },
+    "aliases": [
+      "Yaounde 2e"
+    ]
+  },
+  {
+    "id": "CM002007003",
+    "divisionId": "CM002007",
+    "regionId": "CM002",
+    "slug": "yaounde-iii",
+    "name": {
+      "en": "Yaoundé III",
+      "fr": "Yaoundé III"
+    },
+    "coordinates": {
+      "lat": 3.79129,
+      "lng": 11.48273
+    },
+    "aliases": [
+      "Yaounde 3e"
+    ]
+  },
+  {
+    "id": "CM002007004",
+    "divisionId": "CM002007",
+    "regionId": "CM002",
+    "slug": "yaounde-iv",
+    "name": {
+      "en": "Yaoundé IV",
+      "fr": "Yaoundé IV"
+    },
+    "coordinates": {
+      "lat": 3.81459,
+      "lng": 11.52915
+    },
+    "aliases": [
+      "Yaounde 4e"
+    ]
+  },
+  {
+    "id": "CM002007005",
+    "divisionId": "CM002007",
+    "regionId": "CM002",
+    "slug": "yaounde-v",
+    "name": {
+      "en": "Yaoundé V",
+      "fr": "Yaoundé V"
+    },
+    "coordinates": {
+      "lat": 3.89518,
+      "lng": 11.55248
+    },
+    "aliases": [
+      "Yaounde 5e"
+    ]
+  },
+  {
+    "id": "CM002007006",
+    "divisionId": "CM002007",
+    "regionId": "CM002",
+    "slug": "yaounde-vi",
+    "name": {
+      "en": "Yaoundé VI",
+      "fr": "Yaoundé VI"
+    },
+    "coordinates": {
+      "lat": 3.83327,
+      "lng": 11.47131
+    },
+    "aliases": [
+      "Yaounde 6e"
+    ]
+  },
+  {
+    "id": "CM002007007",
+    "divisionId": "CM002007",
+    "regionId": "CM002",
+    "slug": "yaounde-vii",
+    "name": {
+      "en": "Yaoundé VII",
+      "fr": "Yaoundé VII"
+    },
+    "coordinates": {
+      "lat": 3.87479,
+      "lng": 11.44708
+    },
+    "aliases": [
+      "Yaounde 7e"
+    ]
+  },
+  {
+    "id": "CM002008001",
+    "divisionId": "CM002008",
+    "regionId": "CM002",
+    "slug": "biyouha",
+    "name": {
+      "en": "Biyouha",
+      "fr": "Biyouha"
+    },
+    "coordinates": {
+      "lat": 3.80551,
+      "lng": 10.72279
+    }
+  },
+  {
+    "id": "CM002008002",
+    "divisionId": "CM002008",
+    "regionId": "CM002",
+    "slug": "bondjock",
+    "name": {
+      "en": "Bondjock",
+      "fr": "Bondjock"
+    },
+    "coordinates": {
+      "lat": 3.65721,
+      "lng": 11.12177
+    }
+  },
+  {
+    "id": "CM002008003",
+    "divisionId": "CM002008",
+    "regionId": "CM002",
+    "slug": "bot-makak",
+    "name": {
+      "en": "Bot-Makak",
+      "fr": "Bot-Makak"
+    },
+    "coordinates": {
+      "lat": 4.04006,
+      "lng": 10.93455
+    }
+  },
+  {
+    "id": "CM002008004",
+    "divisionId": "CM002008",
+    "regionId": "CM002",
+    "slug": "dibang",
+    "name": {
+      "en": "Dibang",
+      "fr": "Dibang"
+    },
+    "coordinates": {
+      "lat": 3.94929,
+      "lng": 10.73019
+    }
+  },
+  {
+    "id": "CM002008005",
+    "divisionId": "CM002008",
+    "regionId": "CM002",
+    "slug": "eseka",
+    "name": {
+      "en": "Eséka",
+      "fr": "Eséka"
+    },
+    "coordinates": {
+      "lat": 3.64908,
+      "lng": 10.82169
+    }
+  },
+  {
+    "id": "CM002008006",
+    "divisionId": "CM002008",
+    "regionId": "CM002",
+    "slug": "makak",
+    "name": {
+      "en": "Makak",
+      "fr": "Makak"
+    },
+    "coordinates": {
+      "lat": 3.57324,
+      "lng": 11.09457
+    }
+  },
+  {
+    "id": "CM002008007",
+    "divisionId": "CM002008",
+    "regionId": "CM002",
+    "slug": "matomb",
+    "name": {
+      "en": "Matomb",
+      "fr": "Matomb"
+    },
+    "coordinates": {
+      "lat": 3.83372,
+      "lng": 11.04961
+    }
+  },
+  {
+    "id": "CM002008008",
+    "divisionId": "CM002008",
+    "regionId": "CM002",
+    "slug": "messondo",
+    "name": {
+      "en": "Messondo",
+      "fr": "Messondo"
+    },
+    "coordinates": {
+      "lat": 3.57828,
+      "lng": 10.50921
+    }
+  },
+  {
+    "id": "CM002008009",
+    "divisionId": "CM002008",
+    "regionId": "CM002",
+    "slug": "ngog-mapubi",
+    "name": {
+      "en": "Ngog-Mapubi",
+      "fr": "Ngog-Mapubi"
+    },
+    "coordinates": {
+      "lat": 3.89987,
+      "lng": 10.90439
+    }
+  },
+  {
+    "id": "CM002008010",
+    "divisionId": "CM002008",
+    "regionId": "CM002",
+    "slug": "nguibassal",
+    "name": {
+      "en": "Nguibassal",
+      "fr": "Nguibassal"
+    },
+    "coordinates": {
+      "lat": 4.0987,
+      "lng": 11.07234
+    }
+  },
+  {
+    "id": "CM002009001",
+    "divisionId": "CM002009",
+    "regionId": "CM002",
+    "slug": "akonolinga",
+    "name": {
+      "en": "Akonolinga",
+      "fr": "Akonolinga"
+    },
+    "coordinates": {
+      "lat": 3.91483,
+      "lng": 12.26806
+    }
+  },
+  {
+    "id": "CM002009002",
+    "divisionId": "CM002009",
+    "regionId": "CM002",
+    "slug": "ayos",
+    "name": {
+      "en": "Ayos",
+      "fr": "Ayos"
+    },
+    "coordinates": {
+      "lat": 4.10924,
+      "lng": 12.48979
+    }
+  },
+  {
+    "id": "CM002009003",
+    "divisionId": "CM002009",
+    "regionId": "CM002",
+    "slug": "endom",
+    "name": {
+      "en": "Endom",
+      "fr": "Endom"
+    },
+    "coordinates": {
+      "lat": 3.44376,
+      "lng": 12.10577
+    }
+  },
+  {
+    "id": "CM002009004",
+    "divisionId": "CM002009",
+    "regionId": "CM002",
+    "slug": "mengang",
+    "name": {
+      "en": "Mengang",
+      "fr": "Mengang"
+    },
+    "coordinates": {
+      "lat": 3.84222,
+      "lng": 12.11593
+    }
+  },
+  {
+    "id": "CM002009005",
+    "divisionId": "CM002009",
+    "regionId": "CM002",
+    "slug": "nyakokombo",
+    "name": {
+      "en": "Nyakokombo",
+      "fr": "Nyakokombo"
+    },
+    "coordinates": {
+      "lat": 4.04747,
+      "lng": 12.71682
+    },
+    "aliases": [
+      "Kobdombo"
+    ]
+  },
+  {
+    "id": "CM002010001",
+    "divisionId": "CM002010",
+    "regionId": "CM002",
+    "slug": "akoeman",
+    "name": {
+      "en": "Akoeman",
+      "fr": "Akoeman"
+    },
+    "coordinates": {
+      "lat": 3.26091,
+      "lng": 11.57809
+    }
+  },
+  {
+    "id": "CM002010002",
+    "divisionId": "CM002010",
+    "regionId": "CM002",
+    "slug": "dzeng",
+    "name": {
+      "en": "Dzeng",
+      "fr": "Dzeng"
+    },
+    "coordinates": {
+      "lat": 3.67505,
+      "lng": 11.85943
+    }
+  },
+  {
+    "id": "CM002010003",
+    "divisionId": "CM002010",
+    "regionId": "CM002",
+    "slug": "mbalmayo",
+    "name": {
+      "en": "Mbalmayo",
+      "fr": "Mbalmayo"
+    },
+    "coordinates": {
+      "lat": 3.48644,
+      "lng": 11.55774
+    }
+  },
+  {
+    "id": "CM002010004",
+    "divisionId": "CM002010",
+    "regionId": "CM002",
+    "slug": "mengueme",
+    "name": {
+      "en": "Mengueme",
+      "fr": "Mengueme"
+    },
+    "coordinates": {
+      "lat": 3.27178,
+      "lng": 11.37667
+    }
+  },
+  {
+    "id": "CM002010005",
+    "divisionId": "CM002010",
+    "regionId": "CM002",
+    "slug": "ngomedzap",
+    "name": {
+      "en": "Ngomedzap",
+      "fr": "Ngomedzap"
+    },
+    "coordinates": {
+      "lat": 3.2854,
+      "lng": 11.20573
+    }
+  },
+  {
+    "id": "CM002010006",
+    "divisionId": "CM002010",
+    "regionId": "CM002",
+    "slug": "nkolmetet",
+    "name": {
+      "en": "Nkolmetet",
+      "fr": "Nkolmetet"
+    },
+    "coordinates": {
+      "lat": 3.42521,
+      "lng": 11.76293
+    }
+  },
+  {
+    "id": "CM003001001",
+    "divisionId": "CM003001",
+    "regionId": "CM003",
+    "slug": "gari-gombo",
+    "name": {
+      "en": "Gari Gombo",
+      "fr": "Gari Gombo"
+    },
+    "coordinates": {
+      "lat": 3.74917,
+      "lng": 14.95164
+    }
+  },
+  {
+    "id": "CM003001002",
+    "divisionId": "CM003001",
+    "regionId": "CM003",
+    "slug": "moloundou",
+    "name": {
+      "en": "Moloundou",
+      "fr": "Moloundou"
+    },
+    "coordinates": {
+      "lat": 2.07749,
+      "lng": 15.47701
+    },
+    "aliases": [
+      "Mouloundou"
+    ]
+  },
+  {
+    "id": "CM003001003",
+    "divisionId": "CM003001",
+    "regionId": "CM003",
+    "slug": "salapoumbe",
+    "name": {
+      "en": "Salapoumbé",
+      "fr": "Salapoumbé"
+    },
+    "coordinates": {
+      "lat": 2.68276,
+      "lng": 15.33709
+    }
+  },
+  {
+    "id": "CM003001004",
+    "divisionId": "CM003001",
+    "regionId": "CM003",
+    "slug": "yokadouma",
+    "name": {
+      "en": "Yokadouma",
+      "fr": "Yokadouma"
+    },
+    "coordinates": {
+      "lat": 3.13937,
+      "lng": 15.16223
+    }
+  },
+  {
+    "id": "CM003002001",
+    "divisionId": "CM003002",
+    "regionId": "CM003",
+    "slug": "abong-mbang",
+    "name": {
+      "en": "Abong-Mbang",
+      "fr": "Abong-Mbang"
+    },
+    "coordinates": {
+      "lat": 3.85545,
+      "lng": 13.27064
+    }
+  },
+  {
+    "id": "CM003002002",
+    "divisionId": "CM003002",
+    "regionId": "CM003",
+    "slug": "bebend",
+    "name": {
+      "en": "Bebend",
+      "fr": "Bebend"
+    },
+    "coordinates": {
+      "lat": 3.91524,
+      "lng": 12.76871
+    },
+    "aliases": [
+      "Atok"
+    ]
+  },
+  {
+    "id": "CM003002003",
+    "divisionId": "CM003002",
+    "regionId": "CM003",
+    "slug": "dimako",
+    "name": {
+      "en": "Dimako",
+      "fr": "Dimako"
+    },
+    "coordinates": {
+      "lat": 4.33702,
+      "lng": 13.60962
+    }
+  },
+  {
+    "id": "CM003002004",
+    "divisionId": "CM003002",
+    "regionId": "CM003",
+    "slug": "dja",
+    "name": {
+      "en": "Dja",
+      "fr": "Dja"
+    },
+    "coordinates": {
+      "lat": 3.57324,
+      "lng": 13.86689
+    },
+    "aliases": [
+      "Mindourou"
+    ]
+  },
+  {
+    "id": "CM003002005",
+    "divisionId": "CM003002",
+    "regionId": "CM003",
+    "slug": "doumaintang",
+    "name": {
+      "en": "Doumaintang",
+      "fr": "Doumaintang"
+    },
+    "coordinates": {
+      "lat": 4.1971,
+      "lng": 13.17444
+    }
+  },
+  {
+    "id": "CM003002006",
+    "divisionId": "CM003002",
+    "regionId": "CM003",
+    "slug": "doume",
+    "name": {
+      "en": "Doumé",
+      "fr": "Doumé"
+    },
+    "coordinates": {
+      "lat": 4.29791,
+      "lng": 13.38889
+    }
+  },
+  {
+    "id": "CM003002007",
+    "divisionId": "CM003002",
+    "regionId": "CM003",
+    "slug": "lomie",
+    "name": {
+      "en": "Lomié",
+      "fr": "Lomié"
+    },
+    "coordinates": {
+      "lat": 3.1039,
+      "lng": 13.36945
+    }
+  },
+  {
+    "id": "CM003002008",
+    "divisionId": "CM003002",
+    "regionId": "CM003",
+    "slug": "mboanz",
+    "name": {
+      "en": "Mboanz",
+      "fr": "Mboanz"
+    },
+    "coordinates": {
+      "lat": 4.09251,
+      "lng": 12.94868
+    },
+    "aliases": [
+      "Angossas"
+    ]
+  },
+  {
+    "id": "CM003002009",
+    "divisionId": "CM003002",
+    "regionId": "CM003",
+    "slug": "mboma",
+    "name": {
+      "en": "Mboma",
+      "fr": "Mboma"
+    },
+    "coordinates": {
+      "lat": 4.19542,
+      "lng": 12.91923
+    }
+  },
+  {
+    "id": "CM003002010",
+    "divisionId": "CM003002",
+    "regionId": "CM003",
+    "slug": "messamena",
+    "name": {
+      "en": "Messamena",
+      "fr": "Messamena"
+    },
+    "coordinates": {
+      "lat": 3.60592,
+      "lng": 12.9345
+    }
+  },
+  {
+    "id": "CM003002011",
+    "divisionId": "CM003002",
+    "regionId": "CM003",
+    "slug": "messok",
+    "name": {
+      "en": "Messok",
+      "fr": "Messok"
+    },
+    "coordinates": {
+      "lat": 3.09553,
+      "lng": 14.18607
+    },
+    "aliases": [
+      "Messock"
+    ]
+  },
+  {
+    "id": "CM003002012",
+    "divisionId": "CM003002",
+    "regionId": "CM003",
+    "slug": "ngoyla",
+    "name": {
+      "en": "Ngoyla",
+      "fr": "Ngoyla"
+    },
+    "coordinates": {
+      "lat": 2.61388,
+      "lng": 14.12334
+    }
+  },
+  {
+    "id": "CM003002013",
+    "divisionId": "CM003002",
+    "regionId": "CM003",
+    "slug": "nguelemendouka",
+    "name": {
+      "en": "Nguélémendouka",
+      "fr": "Nguélémendouka"
+    },
+    "coordinates": {
+      "lat": 4.3467,
+      "lng": 12.87335
+    }
+  },
+  {
+    "id": "CM003002014",
+    "divisionId": "CM003002",
+    "regionId": "CM003",
+    "slug": "somalomo",
+    "name": {
+      "en": "Somalomo",
+      "fr": "Somalomo"
+    },
+    "coordinates": {
+      "lat": 3.3068,
+      "lng": 12.96791
+    }
+  },
+  {
+    "id": "CM003003001",
+    "divisionId": "CM003003",
+    "regionId": "CM003",
+    "slug": "batouri",
+    "name": {
+      "en": "Batouri",
+      "fr": "Batouri"
+    },
+    "coordinates": {
+      "lat": 4.49029,
+      "lng": 14.40889
+    }
+  },
+  {
+    "id": "CM003003002",
+    "divisionId": "CM003003",
+    "regionId": "CM003",
+    "slug": "bombe",
+    "name": {
+      "en": "Bombé",
+      "fr": "Bombé"
+    },
+    "coordinates": {
+      "lat": 4.28592,
+      "lng": 14.94174
+    },
+    "aliases": [
+      "Kentzou"
+    ]
+  },
+  {
+    "id": "CM003003003",
+    "divisionId": "CM003003",
+    "regionId": "CM003",
+    "slug": "kette",
+    "name": {
+      "en": "Ketté",
+      "fr": "Ketté"
+    },
+    "coordinates": {
+      "lat": 4.76601,
+      "lng": 14.48345
+    }
+  },
+  {
+    "id": "CM003003004",
+    "divisionId": "CM003003",
+    "regionId": "CM003",
+    "slug": "mbang",
+    "name": {
+      "en": "Mbang",
+      "fr": "Mbang"
+    },
+    "coordinates": {
+      "lat": 3.98892,
+      "lng": 14.12658
+    }
+  },
+  {
+    "id": "CM003003005",
+    "divisionId": "CM003003",
+    "regionId": "CM003",
+    "slug": "mbotoro",
+    "name": {
+      "en": "Mbotoro",
+      "fr": "Mbotoro"
+    },
+    "coordinates": {
+      "lat": 5.11747,
+      "lng": 14.59467
+    },
+    "aliases": [
+      "Ouli"
+    ]
+  },
+  {
+    "id": "CM003003006",
+    "divisionId": "CM003003",
+    "regionId": "CM003",
+    "slug": "ndelele",
+    "name": {
+      "en": "Ndélélé",
+      "fr": "Ndélélé"
+    },
+    "coordinates": {
+      "lat": 4.00791,
+      "lng": 14.80977
+    }
+  },
+  {
+    "id": "CM003003007",
+    "divisionId": "CM003003",
+    "regionId": "CM003",
+    "slug": "ndem-nam",
+    "name": {
+      "en": "Ndem Nam",
+      "fr": "Ndem Nam"
+    },
+    "coordinates": {
+      "lat": 4.13602,
+      "lng": 13.69473
+    },
+    "aliases": [
+      "Nguelebok"
+    ]
+  },
+  {
+    "id": "CM003004001",
+    "divisionId": "CM003004",
+    "regionId": "CM003",
+    "slug": "belabo",
+    "name": {
+      "en": "Bélabo",
+      "fr": "Bélabo"
+    },
+    "coordinates": {
+      "lat": 5.03339,
+      "lng": 13.39485
+    }
+  },
+  {
+    "id": "CM003004002",
+    "divisionId": "CM003004",
+    "regionId": "CM003",
+    "slug": "bertoua-i",
+    "name": {
+      "en": "Bertoua I",
+      "fr": "Bertoua I"
+    },
+    "coordinates": {
+      "lat": 4.52806,
+      "lng": 13.63078
+    },
+    "aliases": [
+      "Bertoua 1er"
+    ]
+  },
+  {
+    "id": "CM003004003",
+    "divisionId": "CM003004",
+    "regionId": "CM003",
+    "slug": "bertoua-ii",
+    "name": {
+      "en": "Bertoua II",
+      "fr": "Bertoua II"
+    },
+    "coordinates": {
+      "lat": 4.5533,
+      "lng": 13.6909
+    },
+    "aliases": [
+      "Bertoua 2e"
+    ]
+  },
+  {
+    "id": "CM003004004",
+    "divisionId": "CM003004",
+    "regionId": "CM003",
+    "slug": "betare-oya",
+    "name": {
+      "en": "Bétaré-Oya",
+      "fr": "Bétaré-Oya"
+    },
+    "coordinates": {
+      "lat": 5.53781,
+      "lng": 13.68206
+    }
+  },
+  {
+    "id": "CM003004005",
+    "divisionId": "CM003004",
+    "regionId": "CM003",
+    "slug": "diang",
+    "name": {
+      "en": "Diang",
+      "fr": "Diang"
+    },
+    "coordinates": {
+      "lat": 4.61489,
+      "lng": 13.37007
+    }
+  },
+  {
+    "id": "CM003004006",
+    "divisionId": "CM003004",
+    "regionId": "CM003",
+    "slug": "garoua-boulai",
+    "name": {
+      "en": "Garoua-Boulaï",
+      "fr": "Garoua-Boulaï"
+    },
+    "coordinates": {
+      "lat": 5.72923,
+      "lng": 14.43846
+    }
+  },
+  {
+    "id": "CM003004007",
+    "divisionId": "CM003004",
+    "regionId": "CM003",
+    "slug": "mandjou",
+    "name": {
+      "en": "Mandjou",
+      "fr": "Mandjou"
+    },
+    "coordinates": {
+      "lat": 4.82731,
+      "lng": 13.79656
+    }
+  },
+  {
+    "id": "CM003004008",
+    "divisionId": "CM003004",
+    "regionId": "CM003",
+    "slug": "ngoura",
+    "name": {
+      "en": "Ngoura",
+      "fr": "Ngoura"
+    },
+    "coordinates": {
+      "lat": 4.88273,
+      "lng": 14.07653
+    }
+  },
+  {
+    "id": "CM004001001",
+    "divisionId": "CM004001",
+    "regionId": "CM004",
+    "slug": "bogo",
+    "name": {
+      "en": "Bogo",
+      "fr": "Bogo"
+    },
+    "coordinates": {
+      "lat": 10.81105,
+      "lng": 14.68243
+    }
+  },
+  {
+    "id": "CM004001002",
+    "divisionId": "CM004001",
+    "regionId": "CM004",
+    "slug": "dargala",
+    "name": {
+      "en": "Dargala",
+      "fr": "Dargala"
+    },
+    "coordinates": {
+      "lat": 10.54619,
+      "lng": 14.57234
+    }
+  },
+  {
+    "id": "CM004001003",
+    "divisionId": "CM004001",
+    "regionId": "CM004",
+    "slug": "gazawa",
+    "name": {
+      "en": "Gazawa",
+      "fr": "Gazawa"
+    },
+    "coordinates": {
+      "lat": 10.54686,
+      "lng": 14.12486
+    }
+  },
+  {
+    "id": "CM004001004",
+    "divisionId": "CM004001",
+    "regionId": "CM004",
+    "slug": "maroua-i",
+    "name": {
+      "en": "Maroua I",
+      "fr": "Maroua I"
+    },
+    "coordinates": {
+      "lat": 10.54034,
+      "lng": 14.28848
+    },
+    "aliases": [
+      "Maroua 1er"
+    ]
+  },
+  {
+    "id": "CM004001005",
+    "divisionId": "CM004001",
+    "regionId": "CM004",
+    "slug": "maroua-ii",
+    "name": {
+      "en": "Maroua II",
+      "fr": "Maroua II"
+    },
+    "coordinates": {
+      "lat": 10.64135,
+      "lng": 14.31752
+    },
+    "aliases": [
+      "Maroua 2e"
+    ]
+  },
+  {
+    "id": "CM004001006",
+    "divisionId": "CM004001",
+    "regionId": "CM004",
+    "slug": "maroua-iii",
+    "name": {
+      "en": "Maroua III",
+      "fr": "Maroua III"
+    },
+    "coordinates": {
+      "lat": 10.79617,
+      "lng": 14.36059
+    },
+    "aliases": [
+      "Maroua 3e"
+    ]
+  },
+  {
+    "id": "CM004001007",
+    "divisionId": "CM004001",
+    "regionId": "CM004",
+    "slug": "meri",
+    "name": {
+      "en": "Meri",
+      "fr": "Meri"
+    },
+    "coordinates": {
+      "lat": 10.75891,
+      "lng": 14.19379
+    }
+  },
+  {
+    "id": "CM004001008",
+    "divisionId": "CM004001",
+    "regionId": "CM004",
+    "slug": "ndoukoula",
+    "name": {
+      "en": "Ndoukoula",
+      "fr": "Ndoukoula"
+    },
+    "coordinates": {
+      "lat": 10.32775,
+      "lng": 14.00544
+    }
+  },
+  {
+    "id": "CM004001009",
+    "divisionId": "CM004001",
+    "regionId": "CM004",
+    "slug": "pette",
+    "name": {
+      "en": "Pétté",
+      "fr": "Pétté"
+    },
+    "coordinates": {
+      "lat": 10.94415,
+      "lng": 14.55003
+    }
+  },
+  {
+    "id": "CM004002001",
+    "divisionId": "CM004002",
+    "regionId": "CM004",
+    "slug": "blangoua",
+    "name": {
+      "en": "Blangoua",
+      "fr": "Blangoua"
+    },
+    "coordinates": {
+      "lat": 12.77407,
+      "lng": 14.54553
+    }
+  },
+  {
+    "id": "CM004002002",
+    "divisionId": "CM004002",
+    "regionId": "CM004",
+    "slug": "darak",
+    "name": {
+      "en": "Darak",
+      "fr": "Darak"
+    },
+    "coordinates": {
+      "lat": 12.77121,
+      "lng": 14.42997
+    }
+  },
+  {
+    "id": "CM004002003",
+    "divisionId": "CM004002",
+    "regionId": "CM004",
+    "slug": "fotokol",
+    "name": {
+      "en": "Fotokol",
+      "fr": "Fotokol"
+    },
+    "coordinates": {
+      "lat": 12.47267,
+      "lng": 14.28083
+    }
+  },
+  {
+    "id": "CM004002004",
+    "divisionId": "CM004002",
+    "regionId": "CM004",
+    "slug": "goulfey",
+    "name": {
+      "en": "Goulfey",
+      "fr": "Goulfey"
+    },
+    "coordinates": {
+      "lat": 12.41326,
+      "lng": 14.71295
+    }
+  },
+  {
+    "id": "CM004002005",
+    "divisionId": "CM004002",
+    "regionId": "CM004",
+    "slug": "hile-alifa",
+    "name": {
+      "en": "Hilé-Alifa",
+      "fr": "Hilé-Alifa"
+    },
+    "coordinates": {
+      "lat": 12.68298,
+      "lng": 14.35322
+    }
+  },
+  {
+    "id": "CM004002006",
+    "divisionId": "CM004002",
+    "regionId": "CM004",
+    "slug": "kousseri",
+    "name": {
+      "en": "Kousséri",
+      "fr": "Kousséri"
+    },
+    "coordinates": {
+      "lat": 12.06116,
+      "lng": 14.99477
+    }
+  },
+  {
+    "id": "CM004002007",
+    "divisionId": "CM004002",
+    "regionId": "CM004",
+    "slug": "logone-birni",
+    "name": {
+      "en": "Logone-Birni",
+      "fr": "Logone-Birni"
+    },
+    "coordinates": {
+      "lat": 11.80342,
+      "lng": 14.85922
+    }
+  },
+  {
+    "id": "CM004002008",
+    "divisionId": "CM004002",
+    "regionId": "CM004",
+    "slug": "makary",
+    "name": {
+      "en": "Makary",
+      "fr": "Makary"
+    },
+    "coordinates": {
+      "lat": 12.4427,
+      "lng": 14.42213
+    },
+    "aliases": [
+      "Makari"
+    ]
+  },
+  {
+    "id": "CM004002009",
+    "divisionId": "CM004002",
+    "regionId": "CM004",
+    "slug": "waza",
+    "name": {
+      "en": "Waza",
+      "fr": "Waza"
+    },
+    "coordinates": {
+      "lat": 11.41574,
+      "lng": 14.70651
+    }
+  },
+  {
+    "id": "CM004002010",
+    "divisionId": "CM004002",
+    "regionId": "CM004",
+    "slug": "zina",
+    "name": {
+      "en": "Zina",
+      "fr": "Zina"
+    },
+    "coordinates": {
+      "lat": 11.23015,
+      "lng": 14.96512
+    }
+  },
+  {
+    "id": "CM004003001",
+    "divisionId": "CM004003",
+    "regionId": "CM004",
+    "slug": "datcheka",
+    "name": {
+      "en": "Datchéka",
+      "fr": "Datchéka"
+    },
+    "coordinates": {
+      "lat": 10.00272,
+      "lng": 15.04917
+    }
+  },
+  {
+    "id": "CM004003002",
+    "divisionId": "CM004003",
+    "regionId": "CM004",
+    "slug": "gobo",
+    "name": {
+      "en": "Gobo",
+      "fr": "Gobo"
+    },
+    "coordinates": {
+      "lat": 10.06791,
+      "lng": 15.46764
+    }
+  },
+  {
+    "id": "CM004003003",
+    "divisionId": "CM004003",
+    "regionId": "CM004",
+    "slug": "guere",
+    "name": {
+      "en": "Guéré",
+      "fr": "Guéré"
+    },
+    "coordinates": {
+      "lat": 10.11644,
+      "lng": 15.32228
+    }
+  },
+  {
+    "id": "CM004003004",
+    "divisionId": "CM004003",
+    "regionId": "CM004",
+    "slug": "kai-kai",
+    "name": {
+      "en": "Kaï-Kaï",
+      "fr": "Kaï-Kaï"
+    },
+    "coordinates": {
+      "lat": 10.62664,
+      "lng": 14.98507
+    }
+  },
+  {
+    "id": "CM004003005",
+    "divisionId": "CM004003",
+    "regionId": "CM004",
+    "slug": "kalfou",
+    "name": {
+      "en": "Kalfou",
+      "fr": "Kalfou"
+    },
+    "coordinates": {
+      "lat": 10.25418,
+      "lng": 15.02426
+    }
+  },
+  {
+    "id": "CM004003006",
+    "divisionId": "CM004003",
+    "regionId": "CM004",
+    "slug": "kar-hay",
+    "name": {
+      "en": "Kar-Hay",
+      "fr": "Kar-Hay"
+    },
+    "coordinates": {
+      "lat": 10.08637,
+      "lng": 14.97271
+    }
+  },
+  {
+    "id": "CM004003007",
+    "divisionId": "CM004003",
+    "regionId": "CM004",
+    "slug": "maga",
+    "name": {
+      "en": "Maga",
+      "fr": "Maga"
+    },
+    "coordinates": {
+      "lat": 10.90966,
+      "lng": 14.94156
+    }
+  },
+  {
+    "id": "CM004003008",
+    "divisionId": "CM004003",
+    "regionId": "CM004",
+    "slug": "tchatibali",
+    "name": {
+      "en": "Tchatibali",
+      "fr": "Tchatibali"
+    },
+    "coordinates": {
+      "lat": 9.98791,
+      "lng": 14.8967
+    }
+  },
+  {
+    "id": "CM004003009",
+    "divisionId": "CM004003",
+    "regionId": "CM004",
+    "slug": "vele",
+    "name": {
+      "en": "Vele",
+      "fr": "Vele"
+    },
+    "coordinates": {
+      "lat": 10.43324,
+      "lng": 15.10735
+    },
+    "aliases": [
+      "Gueme-Vele",
+      "Guémé"
+    ]
+  },
+  {
+    "id": "CM004003010",
+    "divisionId": "CM004003",
+    "regionId": "CM004",
+    "slug": "wina",
+    "name": {
+      "en": "Wina",
+      "fr": "Wina"
+    },
+    "coordinates": {
+      "lat": 10.05077,
+      "lng": 15.10812
+    }
+  },
+  {
+    "id": "CM004003011",
+    "divisionId": "CM004003",
+    "regionId": "CM004",
+    "slug": "yagoua",
+    "name": {
+      "en": "Yagoua",
+      "fr": "Yagoua"
+    },
+    "coordinates": {
+      "lat": 10.21079,
+      "lng": 15.22121
+    }
+  },
+  {
+    "id": "CM004004001",
+    "divisionId": "CM004004",
+    "regionId": "CM004",
+    "slug": "guidiguis",
+    "name": {
+      "en": "Guidiguis",
+      "fr": "Guidiguis"
+    },
+    "coordinates": {
+      "lat": 10.08093,
+      "lng": 14.67006
+    }
+  },
+  {
+    "id": "CM004004002",
+    "divisionId": "CM004004",
+    "regionId": "CM004",
+    "slug": "kaele",
+    "name": {
+      "en": "Kaélé",
+      "fr": "Kaélé"
+    },
+    "coordinates": {
+      "lat": 10.20145,
+      "lng": 14.40785
+    }
+  },
+  {
+    "id": "CM004004003",
+    "divisionId": "CM004004",
+    "regionId": "CM004",
+    "slug": "mindif",
+    "name": {
+      "en": "Mindif",
+      "fr": "Mindif"
+    },
+    "coordinates": {
+      "lat": 10.39804,
+      "lng": 14.45228
+    }
+  },
+  {
+    "id": "CM004004004",
+    "divisionId": "CM004004",
+    "regionId": "CM004",
+    "slug": "moulvoudaye",
+    "name": {
+      "en": "Moulvoudaye",
+      "fr": "Moulvoudaye"
+    },
+    "coordinates": {
+      "lat": 10.41454,
+      "lng": 14.82681
+    }
+  },
+  {
+    "id": "CM004004005",
+    "divisionId": "CM004004",
+    "regionId": "CM004",
+    "slug": "moutourwa",
+    "name": {
+      "en": "Moutourwa",
+      "fr": "Moutourwa"
+    },
+    "coordinates": {
+      "lat": 10.24376,
+      "lng": 14.14553
+    }
+  },
+  {
+    "id": "CM004004006",
+    "divisionId": "CM004004",
+    "regionId": "CM004",
+    "slug": "porhi",
+    "name": {
+      "en": "Porhi",
+      "fr": "Porhi"
+    },
+    "coordinates": {
+      "lat": 10.18754,
+      "lng": 14.81996
+    },
+    "aliases": [
+      "Touloum"
+    ]
+  },
+  {
+    "id": "CM004004007",
+    "divisionId": "CM004004",
+    "regionId": "CM004",
+    "slug": "taibong",
+    "name": {
+      "en": "Taïbong",
+      "fr": "Taïbong"
+    },
+    "coordinates": {
+      "lat": 10.02582,
+      "lng": 14.77487
+    },
+    "aliases": [
+      "Dziguilao"
+    ]
+  },
+  {
+    "id": "CM004005001",
+    "divisionId": "CM004005",
+    "regionId": "CM004",
+    "slug": "kolofata",
+    "name": {
+      "en": "Kolofata",
+      "fr": "Kolofata"
+    },
+    "coordinates": {
+      "lat": 11.14063,
+      "lng": 14.00279
+    }
+  },
+  {
+    "id": "CM004005002",
+    "divisionId": "CM004005",
+    "regionId": "CM004",
+    "slug": "mora",
+    "name": {
+      "en": "Mora",
+      "fr": "Mora"
+    },
+    "coordinates": {
+      "lat": 11.15824,
+      "lng": 14.30793
+    }
+  },
+  {
+    "id": "CM004005003",
+    "divisionId": "CM004005",
+    "regionId": "CM004",
+    "slug": "tokombere",
+    "name": {
+      "en": "Tokombéré",
+      "fr": "Tokombéré"
+    },
+    "coordinates": {
+      "lat": 10.87104,
+      "lng": 14.12824
+    }
+  },
+  {
+    "id": "CM004006001",
+    "divisionId": "CM004006",
+    "regionId": "CM004",
+    "slug": "bourrha",
+    "name": {
+      "en": "Bourrha",
+      "fr": "Bourrha"
+    },
+    "coordinates": {
+      "lat": 10.24956,
+      "lng": 13.52629
+    },
+    "aliases": [
+      "Bourha"
+    ]
+  },
+  {
+    "id": "CM004006002",
+    "divisionId": "CM004006",
+    "regionId": "CM004",
+    "slug": "hina",
+    "name": {
+      "en": "Hina",
+      "fr": "Hina"
+    },
+    "coordinates": {
+      "lat": 10.33041,
+      "lng": 13.81111
+    }
+  },
+  {
+    "id": "CM004006003",
+    "divisionId": "CM004006",
+    "regionId": "CM004",
+    "slug": "koza",
+    "name": {
+      "en": "Koza",
+      "fr": "Koza"
+    },
+    "coordinates": {
+      "lat": 10.92329,
+      "lng": 13.88166
+    }
+  },
+  {
+    "id": "CM004006004",
+    "divisionId": "CM004006",
+    "regionId": "CM004",
+    "slug": "mayo-moskota",
+    "name": {
+      "en": "Mayo-Moskota",
+      "fr": "Mayo-Moskota"
+    },
+    "coordinates": {
+      "lat": 11.04082,
+      "lng": 13.87719
+    },
+    "aliases": [
+      "Mozogo"
+    ]
+  },
+  {
+    "id": "CM004006005",
+    "divisionId": "CM004006",
+    "regionId": "CM004",
+    "slug": "mogode",
+    "name": {
+      "en": "Mogodé",
+      "fr": "Mogodé"
+    },
+    "coordinates": {
+      "lat": 10.5454,
+      "lng": 13.66808
+    }
+  },
+  {
+    "id": "CM004006006",
+    "divisionId": "CM004006",
+    "regionId": "CM004",
+    "slug": "mokolo",
+    "name": {
+      "en": "Mokolo",
+      "fr": "Mokolo"
+    },
+    "coordinates": {
+      "lat": 10.66623,
+      "lng": 13.83659
+    }
+  },
+  {
+    "id": "CM004006007",
+    "divisionId": "CM004006",
+    "regionId": "CM004",
+    "slug": "soulede-roua",
+    "name": {
+      "en": "Soulédé-Roua",
+      "fr": "Soulédé-Roua"
+    },
+    "coordinates": {
+      "lat": 10.75686,
+      "lng": 13.97797
+    }
+  },
+  {
+    "id": "CM005001001",
+    "divisionId": "CM005001",
+    "regionId": "CM005",
+    "slug": "bare-bakem",
+    "name": {
+      "en": "Baré-Bakem",
+      "fr": "Baré-Bakem"
+    },
+    "coordinates": {
+      "lat": 4.98271,
+      "lng": 10.01667
+    },
+    "aliases": [
+      "Baré"
+    ]
+  },
+  {
+    "id": "CM005001002",
+    "divisionId": "CM005001",
+    "regionId": "CM005",
+    "slug": "dibombari",
+    "name": {
+      "en": "Dibombari",
+      "fr": "Dibombari"
+    },
+    "coordinates": {
+      "lat": 4.17694,
+      "lng": 9.63924
+    }
+  },
+  {
+    "id": "CM005001003",
+    "divisionId": "CM005001",
+    "regionId": "CM005",
+    "slug": "fiko",
+    "name": {
+      "en": "Fiko",
+      "fr": "Fiko"
+    },
+    "coordinates": {
+      "lat": 4.33731,
+      "lng": 9.66477
+    },
+    "aliases": [
+      "Abo Fiko",
+      "Bonalea"
+    ]
+  },
+  {
+    "id": "CM005001004",
+    "divisionId": "CM005001",
+    "regionId": "CM005",
+    "slug": "loum",
+    "name": {
+      "en": "Loum",
+      "fr": "Loum"
+    },
+    "coordinates": {
+      "lat": 4.69643,
+      "lng": 9.77048
+    }
+  },
+  {
+    "id": "CM005001005",
+    "divisionId": "CM005001",
+    "regionId": "CM005",
+    "slug": "manjo",
+    "name": {
+      "en": "Manjo",
+      "fr": "Manjo"
+    },
+    "coordinates": {
+      "lat": 4.87213,
+      "lng": 9.80902
+    }
+  },
+  {
+    "id": "CM005001006",
+    "divisionId": "CM005001",
+    "regionId": "CM005",
+    "slug": "mbanga",
+    "name": {
+      "en": "Mbanga",
+      "fr": "Mbanga"
+    },
+    "coordinates": {
+      "lat": 4.39088,
+      "lng": 9.55882
+    }
+  },
+  {
+    "id": "CM005001007",
+    "divisionId": "CM005001",
+    "regionId": "CM005",
+    "slug": "melong",
+    "name": {
+      "en": "Mélong",
+      "fr": "Mélong"
+    },
+    "coordinates": {
+      "lat": 5.16735,
+      "lng": 9.8884
+    }
+  },
+  {
+    "id": "CM005001008",
+    "divisionId": "CM005001",
+    "regionId": "CM005",
+    "slug": "mombo",
+    "name": {
+      "en": "Mombo",
+      "fr": "Mombo"
+    },
+    "coordinates": {
+      "lat": 4.5685,
+      "lng": 9.58567
+    }
+  },
+  {
+    "id": "CM005001009",
+    "divisionId": "CM005001",
+    "regionId": "CM005",
+    "slug": "njombe-penja",
+    "name": {
+      "en": "Njombé-Penja",
+      "fr": "Njombé-Penja"
+    },
+    "coordinates": {
+      "lat": 4.5759,
+      "lng": 9.69524
+    },
+    "aliases": [
+      "Penja"
+    ]
+  },
+  {
+    "id": "CM005001010",
+    "divisionId": "CM005001",
+    "regionId": "CM005",
+    "slug": "nkongsamba-i",
+    "name": {
+      "en": "Nkongsamba I",
+      "fr": "Nkongsamba I"
+    },
+    "coordinates": {
+      "lat": 4.9015,
+      "lng": 10.05524
+    },
+    "aliases": [
+      "Nkongsamba 1er"
+    ]
+  },
+  {
+    "id": "CM005001011",
+    "divisionId": "CM005001",
+    "regionId": "CM005",
+    "slug": "nkongsamba-ii",
+    "name": {
+      "en": "Nkongsamba II",
+      "fr": "Nkongsamba II"
+    },
+    "coordinates": {
+      "lat": 4.98642,
+      "lng": 9.9243
+    },
+    "aliases": [
+      "Nkongsamba 2e"
+    ]
+  },
+  {
+    "id": "CM005001012",
+    "divisionId": "CM005001",
+    "regionId": "CM005",
+    "slug": "nkongsamba-iii",
+    "name": {
+      "en": "Nkongsamba III",
+      "fr": "Nkongsamba III"
+    },
+    "coordinates": {
+      "lat": 4.97351,
+      "lng": 9.90223
+    },
+    "aliases": [
+      "Nkongsamba 3e"
+    ]
+  },
+  {
+    "id": "CM005001013",
+    "divisionId": "CM005001",
+    "regionId": "CM005",
+    "slug": "nlonako",
+    "name": {
+      "en": "Nlonako",
+      "fr": "Nlonako"
+    },
+    "coordinates": {
+      "lat": 4.85321,
+      "lng": 9.93099
+    },
+    "aliases": [
+      "Ebone"
+    ]
+  },
+  {
+    "id": "CM005002001",
+    "divisionId": "CM005002",
+    "regionId": "CM005",
+    "slug": "nkondjock",
+    "name": {
+      "en": "Nkondjock",
+      "fr": "Nkondjock"
+    },
+    "coordinates": {
+      "lat": 4.78569,
+      "lng": 10.20838
+    }
+  },
+  {
+    "id": "CM005002002",
+    "divisionId": "CM005002",
+    "regionId": "CM005",
+    "slug": "nord-makombe",
+    "name": {
+      "en": "Nord-Makombé",
+      "fr": "Nord-Makombé"
+    },
+    "coordinates": {
+      "lat": 4.94235,
+      "lng": 10.36118
+    },
+    "aliases": [
+      "Ndobian"
+    ]
+  },
+  {
+    "id": "CM005002003",
+    "divisionId": "CM005002",
+    "regionId": "CM005",
+    "slug": "yabassi",
+    "name": {
+      "en": "Yabassi",
+      "fr": "Yabassi"
+    },
+    "coordinates": {
+      "lat": 4.40227,
+      "lng": 10.02885
+    }
+  },
+  {
+    "id": "CM005002004",
+    "divisionId": "CM005002",
+    "regionId": "CM005",
+    "slug": "yingui",
+    "name": {
+      "en": "Yingui",
+      "fr": "Yingui"
+    },
+    "coordinates": {
+      "lat": 4.43943,
+      "lng": 10.45581
+    }
+  },
+  {
+    "id": "CM005003001",
+    "divisionId": "CM005003",
+    "regionId": "CM005",
+    "slug": "dibamba",
+    "name": {
+      "en": "Dibamba",
+      "fr": "Dibamba"
+    },
+    "coordinates": {
+      "lat": 4.02111,
+      "lng": 10.05527
+    }
+  },
+  {
+    "id": "CM005003002",
+    "divisionId": "CM005003",
+    "regionId": "CM005",
+    "slug": "dizangue",
+    "name": {
+      "en": "Dizangué",
+      "fr": "Dizangué"
+    },
+    "coordinates": {
+      "lat": 3.81752,
+      "lng": 9.88454
+    }
+  },
+  {
+    "id": "CM005003003",
+    "divisionId": "CM005003",
+    "regionId": "CM005",
+    "slug": "edea-i",
+    "name": {
+      "en": "Edéa I",
+      "fr": "Edéa I"
+    },
+    "coordinates": {
+      "lat": 3.56004,
+      "lng": 10.03966
+    },
+    "aliases": [
+      "Edea 1er",
+      "Edea 1"
+    ]
+  },
+  {
+    "id": "CM005003004",
+    "divisionId": "CM005003",
+    "regionId": "CM005",
+    "slug": "edea-ii",
+    "name": {
+      "en": "Edéa II",
+      "fr": "Edéa II"
+    },
+    "coordinates": {
+      "lat": 3.99683,
+      "lng": 10.32205
+    },
+    "aliases": [
+      "Edea 2e",
+      "Edea 2"
+    ]
+  },
+  {
+    "id": "CM005003005",
+    "divisionId": "CM005003",
+    "regionId": "CM005",
+    "slug": "massock-songloulou",
+    "name": {
+      "en": "Massock-Songloulou",
+      "fr": "Massock-Songloulou"
+    },
+    "coordinates": {
+      "lat": 4.13611,
+      "lng": 10.63107
+    },
+    "aliases": [
+      "Massok-Songloulou",
+      "Massok"
+    ]
+  },
+  {
+    "id": "CM005003006",
+    "divisionId": "CM005003",
+    "regionId": "CM005",
+    "slug": "mouanko",
+    "name": {
+      "en": "Mouanko",
+      "fr": "Mouanko"
+    },
+    "coordinates": {
+      "lat": 3.58424,
+      "lng": 9.85115
+    }
+  },
+  {
+    "id": "CM005003007",
+    "divisionId": "CM005003",
+    "regionId": "CM005",
+    "slug": "ndom",
+    "name": {
+      "en": "Ndom",
+      "fr": "Ndom"
+    },
+    "coordinates": {
+      "lat": 4.42834,
+      "lng": 10.84137
+    }
+  },
+  {
+    "id": "CM005003008",
+    "divisionId": "CM005003",
+    "regionId": "CM005",
+    "slug": "ngambe",
+    "name": {
+      "en": "Ngambé",
+      "fr": "Ngambé"
+    },
+    "coordinates": {
+      "lat": 4.3534,
+      "lng": 10.60023
+    }
+  },
+  {
+    "id": "CM005003009",
+    "divisionId": "CM005003",
+    "regionId": "CM005",
+    "slug": "ngwei",
+    "name": {
+      "en": "Ngwei",
+      "fr": "Ngwei"
+    },
+    "coordinates": {
+      "lat": 3.79663,
+      "lng": 10.30897
+    }
+  },
+  {
+    "id": "CM005003010",
+    "divisionId": "CM005003",
+    "regionId": "CM005",
+    "slug": "nyanon",
+    "name": {
+      "en": "Nyanon",
+      "fr": "Nyanon"
+    },
+    "coordinates": {
+      "lat": 4.21423,
+      "lng": 10.94124
+    }
+  },
+  {
+    "id": "CM005003011",
+    "divisionId": "CM005003",
+    "regionId": "CM005",
+    "slug": "pouma",
+    "name": {
+      "en": "Pouma",
+      "fr": "Pouma"
+    },
+    "coordinates": {
+      "lat": 3.91183,
+      "lng": 10.55334
+    }
+  },
+  {
+    "id": "CM005004001",
+    "divisionId": "CM005004",
+    "regionId": "CM005",
+    "slug": "douala-i",
+    "name": {
+      "en": "Douala I",
+      "fr": "Douala I"
+    },
+    "coordinates": {
+      "lat": 4.05078,
+      "lng": 9.7001
+    },
+    "aliases": [
+      "Douala 1er"
+    ]
+  },
+  {
+    "id": "CM005004002",
+    "divisionId": "CM005004",
+    "regionId": "CM005",
+    "slug": "douala-ii",
+    "name": {
+      "en": "Douala II",
+      "fr": "Douala II"
+    },
+    "coordinates": {
+      "lat": 4.01555,
+      "lng": 9.71351
+    },
+    "aliases": [
+      "Douala 2e"
+    ]
+  },
+  {
+    "id": "CM005004003",
+    "divisionId": "CM005004",
+    "regionId": "CM005",
+    "slug": "douala-iii",
+    "name": {
+      "en": "Douala III",
+      "fr": "Douala III"
+    },
+    "coordinates": {
+      "lat": 4.02843,
+      "lng": 9.78192
+    },
+    "aliases": [
+      "Douala 3e"
+    ]
+  },
+  {
+    "id": "CM005004004",
+    "divisionId": "CM005004",
+    "regionId": "CM005",
+    "slug": "douala-iv",
+    "name": {
+      "en": "Douala IV",
+      "fr": "Douala IV"
+    },
+    "coordinates": {
+      "lat": 4.07897,
+      "lng": 9.64666
+    },
+    "aliases": [
+      "Douala 4e"
+    ]
+  },
+  {
+    "id": "CM005004005",
+    "divisionId": "CM005004",
+    "regionId": "CM005",
+    "slug": "douala-v",
+    "name": {
+      "en": "Douala V",
+      "fr": "Douala V"
+    },
+    "coordinates": {
+      "lat": 4.13394,
+      "lng": 9.80269
+    },
+    "aliases": [
+      "Douala 5e"
+    ]
+  },
+  {
+    "id": "CM005004006",
+    "divisionId": "CM005004",
+    "regionId": "CM005",
+    "slug": "douala-vi",
+    "name": {
+      "en": "Douala VI",
+      "fr": "Douala VI"
+    },
+    "coordinates": {
+      "lat": 3.9768,
+      "lng": 9.69915
+    },
+    "aliases": [
+      "Douala 6e"
+    ]
+  },
+  {
+    "id": "CM006001001",
+    "divisionId": "CM006001",
+    "regionId": "CM006",
+    "slug": "bascheo",
+    "name": {
+      "en": "Baschéo",
+      "fr": "Baschéo"
+    },
+    "coordinates": {
+      "lat": 9.76392,
+      "lng": 13.35707
+    }
+  },
+  {
+    "id": "CM006001002",
+    "divisionId": "CM006001",
+    "regionId": "CM006",
+    "slug": "bibemi",
+    "name": {
+      "en": "Bibemi",
+      "fr": "Bibemi"
+    },
+    "coordinates": {
+      "lat": 9.30265,
+      "lng": 13.95292
+    }
+  },
+  {
+    "id": "CM006001003",
+    "divisionId": "CM006001",
+    "regionId": "CM006",
+    "slug": "dembo",
+    "name": {
+      "en": "Dembo",
+      "fr": "Dembo"
+    },
+    "coordinates": {
+      "lat": 9.78844,
+      "lng": 13.5386
+    }
+  },
+  {
+    "id": "CM006001004",
+    "divisionId": "CM006001",
+    "regionId": "CM006",
+    "slug": "demsa",
+    "name": {
+      "en": "Demsa",
+      "fr": "Demsa"
+    },
+    "coordinates": {
+      "lat": 9.48556,
+      "lng": 13.2207
+    },
+    "aliases": [
+      "Gaschiga",
+      "Gachiga"
+    ]
+  },
+  {
+    "id": "CM006001005",
+    "divisionId": "CM006001",
+    "regionId": "CM006",
+    "slug": "garoua-i",
+    "name": {
+      "en": "Garoua I",
+      "fr": "Garoua I"
+    },
+    "coordinates": {
+      "lat": 9.33733,
+      "lng": 13.36365
+    },
+    "aliases": [
+      "Garoua 1er"
+    ]
+  },
+  {
+    "id": "CM006001006",
+    "divisionId": "CM006001",
+    "regionId": "CM006",
+    "slug": "garoua-ii",
+    "name": {
+      "en": "Garoua II",
+      "fr": "Garoua II"
+    },
+    "coordinates": {
+      "lat": 9.34757,
+      "lng": 13.42921
+    },
+    "aliases": [
+      "Garoua 2e"
+    ]
+  },
+  {
+    "id": "CM006001007",
+    "divisionId": "CM006001",
+    "regionId": "CM006",
+    "slug": "garoua-iii",
+    "name": {
+      "en": "Garoua III",
+      "fr": "Garoua III"
+    },
+    "coordinates": {
+      "lat": 9.27154,
+      "lng": 13.47298
+    },
+    "aliases": [
+      "Garoua 3e"
+    ]
+  },
+  {
+    "id": "CM006001008",
+    "divisionId": "CM006001",
+    "regionId": "CM006",
+    "slug": "lagdo",
+    "name": {
+      "en": "Lagdo",
+      "fr": "Lagdo"
+    },
+    "coordinates": {
+      "lat": 8.75796,
+      "lng": 13.52047
+    }
+  },
+  {
+    "id": "CM006001009",
+    "divisionId": "CM006001",
+    "regionId": "CM006",
+    "slug": "mayo-hourna",
+    "name": {
+      "en": "Mayo-Hourna",
+      "fr": "Mayo-Hourna"
+    },
+    "coordinates": {
+      "lat": 9.34474,
+      "lng": 13.12891
+    }
+  },
+  {
+    "id": "CM006001010",
+    "divisionId": "CM006001",
+    "regionId": "CM006",
+    "slug": "pitoa",
+    "name": {
+      "en": "Pitoa",
+      "fr": "Pitoa"
+    },
+    "coordinates": {
+      "lat": 9.47434,
+      "lng": 13.61951
+    }
+  },
+  {
+    "id": "CM006001011",
+    "divisionId": "CM006001",
+    "regionId": "CM006",
+    "slug": "tcheboa",
+    "name": {
+      "en": "Tchéboa",
+      "fr": "Tchéboa"
+    },
+    "coordinates": {
+      "lat": 8.93151,
+      "lng": 13.27726
+    },
+    "aliases": [
+      "Ngong"
+    ]
+  },
+  {
+    "id": "CM006001012",
+    "divisionId": "CM006001",
+    "regionId": "CM006",
+    "slug": "touroua",
+    "name": {
+      "en": "Touroua",
+      "fr": "Touroua"
+    },
+    "coordinates": {
+      "lat": 9.02682,
+      "lng": 13.01392
+    }
+  },
+  {
+    "id": "CM006002001",
+    "divisionId": "CM006002",
+    "regionId": "CM006",
+    "slug": "beka",
+    "name": {
+      "en": "Beka",
+      "fr": "Beka"
+    },
+    "coordinates": {
+      "lat": 8.71548,
+      "lng": 12.78738
+    }
+  },
+  {
+    "id": "CM006002002",
+    "divisionId": "CM006002",
+    "regionId": "CM006",
+    "slug": "poli",
+    "name": {
+      "en": "Poli",
+      "fr": "Poli"
+    },
+    "coordinates": {
+      "lat": 8.19476,
+      "lng": 12.81348
+    }
+  },
+  {
+    "id": "CM006003001",
+    "divisionId": "CM006003",
+    "regionId": "CM006",
+    "slug": "figuil",
+    "name": {
+      "en": "Figuil",
+      "fr": "Figuil"
+    },
+    "coordinates": {
+      "lat": 9.89839,
+      "lng": 14.07227
+    }
+  },
+  {
+    "id": "CM006003002",
+    "divisionId": "CM006003",
+    "regionId": "CM006",
+    "slug": "guider",
+    "name": {
+      "en": "Guider",
+      "fr": "Guider"
+    },
+    "coordinates": {
+      "lat": 9.90686,
+      "lng": 13.88537
+    }
+  },
+  {
+    "id": "CM006003003",
+    "divisionId": "CM006003",
+    "regionId": "CM006",
+    "slug": "mayo-oulo",
+    "name": {
+      "en": "Mayo-Oulo",
+      "fr": "Mayo-Oulo"
+    },
+    "coordinates": {
+      "lat": 10.00599,
+      "lng": 13.48318
+    }
+  },
+  {
+    "id": "CM006004001",
+    "divisionId": "CM006004",
+    "regionId": "CM006",
+    "slug": "madingring",
+    "name": {
+      "en": "Madingring",
+      "fr": "Madingring"
+    },
+    "coordinates": {
+      "lat": 8.22677,
+      "lng": 14.9944
+    }
+  },
+  {
+    "id": "CM006004002",
+    "divisionId": "CM006004",
+    "regionId": "CM006",
+    "slug": "rey-bouba",
+    "name": {
+      "en": "Rey-Bouba",
+      "fr": "Rey-Bouba"
+    },
+    "coordinates": {
+      "lat": 8.84446,
+      "lng": 14.30021
+    }
+  },
+  {
+    "id": "CM006004003",
+    "divisionId": "CM006004",
+    "regionId": "CM006",
+    "slug": "tchollire",
+    "name": {
+      "en": "Tcholliré",
+      "fr": "Tcholliré"
+    },
+    "coordinates": {
+      "lat": 7.86707,
+      "lng": 14.14387
+    }
+  },
+  {
+    "id": "CM006004004",
+    "divisionId": "CM006004",
+    "regionId": "CM006",
+    "slug": "touboro",
+    "name": {
+      "en": "Touboro",
+      "fr": "Touboro"
+    },
+    "coordinates": {
+      "lat": 7.64162,
+      "lng": 15.05075
+    }
+  },
+  {
+    "id": "CM007001001",
+    "divisionId": "CM007001",
+    "regionId": "CM007",
+    "slug": "belo",
+    "name": {
+      "en": "Belo",
+      "fr": "Belo"
+    },
+    "coordinates": {
+      "lat": 6.21898,
+      "lng": 10.40405
+    }
+  },
+  {
+    "id": "CM007001002",
+    "divisionId": "CM007001",
+    "regionId": "CM007",
+    "slug": "bum",
+    "name": {
+      "en": "Bum",
+      "fr": "Bum"
+    },
+    "coordinates": {
+      "lat": 6.53263,
+      "lng": 10.44014
+    },
+    "aliases": [
+      "Fonfuka"
+    ]
+  },
+  {
+    "id": "CM007001003",
+    "divisionId": "CM007001",
+    "regionId": "CM007",
+    "slug": "fundong",
+    "name": {
+      "en": "Fundong",
+      "fr": "Fundong"
+    },
+    "coordinates": {
+      "lat": 6.3419,
+      "lng": 10.39928
+    }
+  },
+  {
+    "id": "CM007001004",
+    "divisionId": "CM007001",
+    "regionId": "CM007",
+    "slug": "njinikom",
+    "name": {
+      "en": "Njinikom",
+      "fr": "Njinikom"
+    },
+    "coordinates": {
+      "lat": 6.21609,
+      "lng": 10.22701
+    }
+  },
+  {
+    "id": "CM007002001",
+    "divisionId": "CM007002",
+    "regionId": "CM007",
+    "slug": "jakiri",
+    "name": {
+      "en": "Jakiri",
+      "fr": "Jakiri"
+    },
+    "coordinates": {
+      "lat": 6.08983,
+      "lng": 10.6485
+    }
+  },
+  {
+    "id": "CM007002002",
+    "divisionId": "CM007002",
+    "regionId": "CM007",
+    "slug": "kumbo",
+    "name": {
+      "en": "Kumbo",
+      "fr": "Kumbo"
+    },
+    "coordinates": {
+      "lat": 6.20691,
+      "lng": 10.70454
+    }
+  },
+  {
+    "id": "CM007002003",
+    "divisionId": "CM007002",
+    "regionId": "CM007",
+    "slug": "mbven",
+    "name": {
+      "en": "Mbven",
+      "fr": "Mbven"
+    },
+    "coordinates": {
+      "lat": 6.13774,
+      "lng": 10.88526
+    },
+    "aliases": [
+      "Mbiame"
+    ]
+  },
+  {
+    "id": "CM007002004",
+    "divisionId": "CM007002",
+    "regionId": "CM007",
+    "slug": "nkum",
+    "name": {
+      "en": "Nkum",
+      "fr": "Nkum"
+    },
+    "coordinates": {
+      "lat": 6.32377,
+      "lng": 10.77263
+    }
+  },
+  {
+    "id": "CM007002005",
+    "divisionId": "CM007002",
+    "regionId": "CM007",
+    "slug": "noni",
+    "name": {
+      "en": "Noni",
+      "fr": "Noni"
+    },
+    "coordinates": {
+      "lat": 6.36936,
+      "lng": 10.59834
+    },
+    "aliases": [
+      "Nkor"
+    ]
+  },
+  {
+    "id": "CM007002006",
+    "divisionId": "CM007002",
+    "regionId": "CM007",
+    "slug": "oku",
+    "name": {
+      "en": "Oku",
+      "fr": "Oku"
+    },
+    "coordinates": {
+      "lat": 6.20277,
+      "lng": 10.53252
+    },
+    "aliases": [
+      "Elak"
+    ]
+  },
+  {
+    "id": "CM007003001",
+    "divisionId": "CM007003",
+    "regionId": "CM007",
+    "slug": "ako",
+    "name": {
+      "en": "Ako",
+      "fr": "Ako"
+    },
+    "coordinates": {
+      "lat": 6.88917,
+      "lng": 10.69365
+    }
+  },
+  {
+    "id": "CM007003002",
+    "divisionId": "CM007003",
+    "regionId": "CM007",
+    "slug": "misaje",
+    "name": {
+      "en": "Misaje",
+      "fr": "Misaje"
+    },
+    "coordinates": {
+      "lat": 6.69413,
+      "lng": 10.55406
+    }
+  },
+  {
+    "id": "CM007003003",
+    "divisionId": "CM007003",
+    "regionId": "CM007",
+    "slug": "ndu",
+    "name": {
+      "en": "Ndu",
+      "fr": "Ndu"
+    },
+    "coordinates": {
+      "lat": 6.42483,
+      "lng": 10.79806
+    }
+  },
+  {
+    "id": "CM007003004",
+    "divisionId": "CM007003",
+    "regionId": "CM007",
+    "slug": "nkambe",
+    "name": {
+      "en": "Nkambe",
+      "fr": "Nkambe"
+    },
+    "coordinates": {
+      "lat": 6.55312,
+      "lng": 10.74552
+    }
+  },
+  {
+    "id": "CM007003005",
+    "divisionId": "CM007003",
+    "regionId": "CM007",
+    "slug": "nwa",
+    "name": {
+      "en": "Nwa",
+      "fr": "Nwa"
+    },
+    "coordinates": {
+      "lat": 6.5285,
+      "lng": 10.99297
+    }
+  },
+  {
+    "id": "CM007004001",
+    "divisionId": "CM007004",
+    "regionId": "CM007",
+    "slug": "fungom",
+    "name": {
+      "en": "Fungom",
+      "fr": "Fungom"
+    },
+    "coordinates": {
+      "lat": 6.58065,
+      "lng": 10.0741
+    },
+    "aliases": [
+      "Zhoa"
+    ]
+  },
+  {
+    "id": "CM007004002",
+    "divisionId": "CM007004",
+    "regionId": "CM007",
+    "slug": "furu-awa",
+    "name": {
+      "en": "Furu-Awa",
+      "fr": "Furu-Awa"
+    },
+    "coordinates": {
+      "lat": 6.82631,
+      "lng": 10.18546
+    }
+  },
+  {
+    "id": "CM007004003",
+    "divisionId": "CM007004",
+    "regionId": "CM007",
+    "slug": "menchum-valley",
+    "name": {
+      "en": "Menchum-Valley",
+      "fr": "Menchum-Valley"
+    },
+    "coordinates": {
+      "lat": 6.40737,
+      "lng": 9.8882
+    },
+    "aliases": [
+      "Benakuma"
+    ]
+  },
+  {
+    "id": "CM007004004",
+    "divisionId": "CM007004",
+    "regionId": "CM007",
+    "slug": "wum",
+    "name": {
+      "en": "Wum",
+      "fr": "Wum"
+    },
+    "coordinates": {
+      "lat": 6.35661,
+      "lng": 10.08557
+    }
+  },
+  {
+    "id": "CM007005001",
+    "divisionId": "CM007005",
+    "regionId": "CM007",
+    "slug": "bafut",
+    "name": {
+      "en": "Bafut",
+      "fr": "Bafut"
+    },
+    "coordinates": {
+      "lat": 6.16531,
+      "lng": 10.03282
+    }
+  },
+  {
+    "id": "CM007005002",
+    "divisionId": "CM007005",
+    "regionId": "CM007",
+    "slug": "bali",
+    "name": {
+      "en": "Bali",
+      "fr": "Bali"
+    },
+    "coordinates": {
+      "lat": 5.87421,
+      "lng": 10.02966
+    }
+  },
+  {
+    "id": "CM007005003",
+    "divisionId": "CM007005",
+    "regionId": "CM007",
+    "slug": "bamenda-i",
+    "name": {
+      "en": "Bamenda I",
+      "fr": "Bamenda I"
+    },
+    "coordinates": {
+      "lat": 5.91276,
+      "lng": 10.2015
+    },
+    "aliases": [
+      "Bamenda 1st",
+      "Bamenda 1"
+    ]
+  },
+  {
+    "id": "CM007005004",
+    "divisionId": "CM007005",
+    "regionId": "CM007",
+    "slug": "bamenda-ii",
+    "name": {
+      "en": "Bamenda II",
+      "fr": "Bamenda II"
+    },
+    "coordinates": {
+      "lat": 5.96853,
+      "lng": 10.1022
+    },
+    "aliases": [
+      "Bamenda 2nd",
+      "Bamenda 2"
+    ]
+  },
+  {
+    "id": "CM007005005",
+    "divisionId": "CM007005",
+    "regionId": "CM007",
+    "slug": "bamenda-iii",
+    "name": {
+      "en": "Bamenda III",
+      "fr": "Bamenda III"
+    },
+    "coordinates": {
+      "lat": 5.99015,
+      "lng": 10.18461
+    },
+    "aliases": [
+      "Bamenda 3rd",
+      "Bamenda 3"
+    ]
+  },
+  {
+    "id": "CM007005006",
+    "divisionId": "CM007005",
+    "regionId": "CM007",
+    "slug": "santa",
+    "name": {
+      "en": "Santa",
+      "fr": "Santa"
+    },
+    "coordinates": {
+      "lat": 5.8002,
+      "lng": 10.14322
+    }
+  },
+  {
+    "id": "CM007005007",
+    "divisionId": "CM007005",
+    "regionId": "CM007",
+    "slug": "tubah",
+    "name": {
+      "en": "Tubah",
+      "fr": "Tubah"
+    },
+    "coordinates": {
+      "lat": 6.03845,
+      "lng": 10.29079
+    }
+  },
+  {
+    "id": "CM007006001",
+    "divisionId": "CM007006",
+    "regionId": "CM007",
+    "slug": "batibo",
+    "name": {
+      "en": "Batibo",
+      "fr": "Batibo"
+    },
+    "coordinates": {
+      "lat": 5.82451,
+      "lng": 9.88688
+    }
+  },
+  {
+    "id": "CM007006002",
+    "divisionId": "CM007006",
+    "regionId": "CM007",
+    "slug": "mbengwi",
+    "name": {
+      "en": "Mbengwi",
+      "fr": "Mbengwi"
+    },
+    "coordinates": {
+      "lat": 6.0693,
+      "lng": 9.96151
+    }
+  },
+  {
+    "id": "CM007006003",
+    "divisionId": "CM007006",
+    "regionId": "CM007",
+    "slug": "ngie",
+    "name": {
+      "en": "Ngie",
+      "fr": "Ngie"
+    },
+    "coordinates": {
+      "lat": 5.9824,
+      "lng": 9.79403
+    },
+    "aliases": [
+      "Andek"
+    ]
+  },
+  {
+    "id": "CM007006004",
+    "divisionId": "CM007006",
+    "regionId": "CM007",
+    "slug": "njikwa",
+    "name": {
+      "en": "Njikwa",
+      "fr": "Njikwa"
+    },
+    "coordinates": {
+      "lat": 6.14629,
+      "lng": 9.84052
+    },
+    "aliases": [
+      "Nijkwa"
+    ]
+  },
+  {
+    "id": "CM007006005",
+    "divisionId": "CM007006",
+    "regionId": "CM007",
+    "slug": "widikum",
+    "name": {
+      "en": "Widikum",
+      "fr": "Widikum"
+    },
+    "coordinates": {
+      "lat": 5.94627,
+      "lng": 9.69045
+    },
+    "aliases": [
+      "Widikum-Menka",
+      "Widikum-Boffe"
+    ]
+  },
+  {
+    "id": "CM007007001",
+    "divisionId": "CM007007",
+    "regionId": "CM007",
+    "slug": "babessi",
+    "name": {
+      "en": "Babessi",
+      "fr": "Babessi"
+    },
+    "coordinates": {
+      "lat": 6.01941,
+      "lng": 10.5568
+    }
+  },
+  {
+    "id": "CM007007002",
+    "divisionId": "CM007007",
+    "regionId": "CM007",
+    "slug": "balikumbat",
+    "name": {
+      "en": "Balikumbat",
+      "fr": "Balikumbat"
+    },
+    "coordinates": {
+      "lat": 5.87915,
+      "lng": 10.38614
+    }
+  },
+  {
+    "id": "CM007007003",
+    "divisionId": "CM007007",
+    "regionId": "CM007",
+    "slug": "ndop",
+    "name": {
+      "en": "Ndop",
+      "fr": "Ndop"
+    },
+    "coordinates": {
+      "lat": 5.9099,
+      "lng": 10.52454
+    }
+  },
+  {
+    "id": "CM008001001",
+    "divisionId": "CM008001",
+    "regionId": "CM008",
+    "slug": "babadjou",
+    "name": {
+      "en": "Babadjou",
+      "fr": "Babadjou"
+    },
+    "coordinates": {
+      "lat": 5.69181,
+      "lng": 10.1494
+    }
+  },
+  {
+    "id": "CM008001002",
+    "divisionId": "CM008001",
+    "regionId": "CM008",
+    "slug": "batcham",
+    "name": {
+      "en": "Batcham",
+      "fr": "Batcham"
+    },
+    "coordinates": {
+      "lat": 5.58,
+      "lng": 10.18979
+    }
+  },
+  {
+    "id": "CM008001003",
+    "divisionId": "CM008001",
+    "regionId": "CM008",
+    "slug": "galim",
+    "name": {
+      "en": "Galim",
+      "fr": "Galim"
+    },
+    "coordinates": {
+      "lat": 5.72629,
+      "lng": 10.43227
+    }
+  },
+  {
+    "id": "CM008001004",
+    "divisionId": "CM008001",
+    "regionId": "CM008",
+    "slug": "mbouda",
+    "name": {
+      "en": "Mbouda",
+      "fr": "Mbouda"
+    },
+    "coordinates": {
+      "lat": 5.63372,
+      "lng": 10.31603
+    }
+  },
+  {
+    "id": "CM008002001",
+    "divisionId": "CM008002",
+    "regionId": "CM008",
+    "slug": "bafang",
+    "name": {
+      "en": "Bafang",
+      "fr": "Bafang"
+    },
+    "coordinates": {
+      "lat": 5.11394,
+      "lng": 10.18302
+    }
+  },
+  {
+    "id": "CM008002002",
+    "divisionId": "CM008002",
+    "regionId": "CM008",
+    "slug": "bakou",
+    "name": {
+      "en": "Bakou",
+      "fr": "Bakou"
+    },
+    "coordinates": {
+      "lat": 5.003,
+      "lng": 10.13168
+    }
+  },
+  {
+    "id": "CM008002003",
+    "divisionId": "CM008002",
+    "regionId": "CM008",
+    "slug": "bana",
+    "name": {
+      "en": "Bana",
+      "fr": "Bana"
+    },
+    "coordinates": {
+      "lat": 5.12134,
+      "lng": 10.3074
+    }
+  },
+  {
+    "id": "CM008002004",
+    "divisionId": "CM008002",
+    "regionId": "CM008",
+    "slug": "bandja",
+    "name": {
+      "en": "Bandja",
+      "fr": "Bandja"
+    },
+    "coordinates": {
+      "lat": 5.27064,
+      "lng": 10.18069
+    }
+  },
+  {
+    "id": "CM008002005",
+    "divisionId": "CM008002",
+    "regionId": "CM008",
+    "slug": "banka",
+    "name": {
+      "en": "Banka",
+      "fr": "Banka"
+    },
+    "coordinates": {
+      "lat": 5.19728,
+      "lng": 10.20162
+    }
+  },
+  {
+    "id": "CM008002006",
+    "divisionId": "CM008002",
+    "regionId": "CM008",
+    "slug": "banwa",
+    "name": {
+      "en": "Banwa",
+      "fr": "Banwa"
+    },
+    "coordinates": {
+      "lat": 5.08501,
+      "lng": 10.0625
+    }
+  },
+  {
+    "id": "CM008002007",
+    "divisionId": "CM008002",
+    "regionId": "CM008",
+    "slug": "kekem",
+    "name": {
+      "en": "Kekem",
+      "fr": "Kekem"
+    },
+    "coordinates": {
+      "lat": 5.17835,
+      "lng": 10.07397
+    }
+  },
+  {
+    "id": "CM008003001",
+    "divisionId": "CM008003",
+    "regionId": "CM008",
+    "slug": "baham",
+    "name": {
+      "en": "Baham",
+      "fr": "Baham"
+    },
+    "coordinates": {
+      "lat": 5.30696,
+      "lng": 10.38422
+    }
+  },
+  {
+    "id": "CM008003002",
+    "divisionId": "CM008003",
+    "regionId": "CM008",
+    "slug": "bamendjou",
+    "name": {
+      "en": "Bamendjou",
+      "fr": "Bamendjou"
+    },
+    "coordinates": {
+      "lat": 5.38012,
+      "lng": 10.30833
+    }
+  },
+  {
+    "id": "CM008003003",
+    "divisionId": "CM008003",
+    "regionId": "CM008",
+    "slug": "bangou",
+    "name": {
+      "en": "Bangou",
+      "fr": "Bangou"
+    },
+    "coordinates": {
+      "lat": 5.22625,
+      "lng": 10.36908
+    }
+  },
+  {
+    "id": "CM008003004",
+    "divisionId": "CM008003",
+    "regionId": "CM008",
+    "slug": "batie",
+    "name": {
+      "en": "Batié",
+      "fr": "Batié"
+    },
+    "coordinates": {
+      "lat": 5.29085,
+      "lng": 10.28181
+    }
+  },
+  {
+    "id": "CM008004001",
+    "divisionId": "CM008004",
+    "regionId": "CM008",
+    "slug": "bayangam",
+    "name": {
+      "en": "Bayangam",
+      "fr": "Bayangam"
+    },
+    "coordinates": {
+      "lat": 5.26373,
+      "lng": 10.4569
+    }
+  },
+  {
+    "id": "CM008004002",
+    "divisionId": "CM008004",
+    "regionId": "CM008",
+    "slug": "djebem",
+    "name": {
+      "en": "Djebem",
+      "fr": "Djebem"
+    },
+    "coordinates": {
+      "lat": 5.31847,
+      "lng": 10.50337
+    },
+    "aliases": [
+      "Demding",
+      "Djembem"
+    ]
+  },
+  {
+    "id": "CM008004003",
+    "divisionId": "CM008004",
+    "regionId": "CM008",
+    "slug": "poumougne",
+    "name": {
+      "en": "Poumougne",
+      "fr": "Poumougne"
+    },
+    "coordinates": {
+      "lat": 5.38971,
+      "lng": 10.43358
+    },
+    "aliases": [
+      "Pete-Bandjoun"
+    ]
+  },
+  {
+    "id": "CM008005001",
+    "divisionId": "CM008005",
+    "regionId": "CM008",
+    "slug": "dschang",
+    "name": {
+      "en": "Dschang",
+      "fr": "Dschang"
+    },
+    "coordinates": {
+      "lat": 5.41484,
+      "lng": 10.02464
+    }
+  },
+  {
+    "id": "CM008005002",
+    "divisionId": "CM008005",
+    "regionId": "CM008",
+    "slug": "fokoue",
+    "name": {
+      "en": "Fokoué",
+      "fr": "Fokoué"
+    },
+    "coordinates": {
+      "lat": 5.32107,
+      "lng": 10.10735
+    }
+  },
+  {
+    "id": "CM008005003",
+    "divisionId": "CM008005",
+    "regionId": "CM008",
+    "slug": "fongo-tongo",
+    "name": {
+      "en": "Fongo-Tongo",
+      "fr": "Fongo-Tongo"
+    },
+    "coordinates": {
+      "lat": 5.55333,
+      "lng": 10.00875
+    }
+  },
+  {
+    "id": "CM008005004",
+    "divisionId": "CM008005",
+    "regionId": "CM008",
+    "slug": "nkong-ni",
+    "name": {
+      "en": "Nkong-Ni",
+      "fr": "Nkong-Ni"
+    },
+    "coordinates": {
+      "lat": 5.5115,
+      "lng": 10.12644
+    },
+    "aliases": [
+      "Nkong-Zem"
+    ]
+  },
+  {
+    "id": "CM008005005",
+    "divisionId": "CM008005",
+    "regionId": "CM008",
+    "slug": "penka-michel",
+    "name": {
+      "en": "Penka-Michel",
+      "fr": "Penka-Michel"
+    },
+    "coordinates": {
+      "lat": 5.44644,
+      "lng": 10.25217
+    }
+  },
+  {
+    "id": "CM008005006",
+    "divisionId": "CM008005",
+    "regionId": "CM008",
+    "slug": "santchou",
+    "name": {
+      "en": "Santchou",
+      "fr": "Santchou"
+    },
+    "coordinates": {
+      "lat": 5.30192,
+      "lng": 9.94867
+    },
+    "aliases": [
+      "Sanchou"
+    ]
+  },
+  {
+    "id": "CM008006001",
+    "divisionId": "CM008006",
+    "regionId": "CM008",
+    "slug": "bafoussam-i",
+    "name": {
+      "en": "Bafoussam I",
+      "fr": "Bafoussam I"
+    },
+    "coordinates": {
+      "lat": 5.49703,
+      "lng": 10.51879
+    },
+    "aliases": [
+      "Bafoussam 1er"
+    ]
+  },
+  {
+    "id": "CM008006002",
+    "divisionId": "CM008006",
+    "regionId": "CM008",
+    "slug": "bafoussam-ii",
+    "name": {
+      "en": "Bafoussam II",
+      "fr": "Bafoussam II"
+    },
+    "coordinates": {
+      "lat": 5.54437,
+      "lng": 10.44696
+    },
+    "aliases": [
+      "Bafoussam 2e"
+    ]
+  },
+  {
+    "id": "CM008006003",
+    "divisionId": "CM008006",
+    "regionId": "CM008",
+    "slug": "bafoussam-iii",
+    "name": {
+      "en": "Bafoussam III",
+      "fr": "Bafoussam III"
+    },
+    "coordinates": {
+      "lat": 5.48825,
+      "lng": 10.3656
+    },
+    "aliases": [
+      "Bafoussam 3e"
+    ]
+  },
+  {
+    "id": "CM008007001",
+    "divisionId": "CM008007",
+    "regionId": "CM008",
+    "slug": "bangangte",
+    "name": {
+      "en": "Bangangté",
+      "fr": "Bangangté"
+    },
+    "coordinates": {
+      "lat": 5.10691,
+      "lng": 10.64333
+    }
+  },
+  {
+    "id": "CM008007002",
+    "divisionId": "CM008007",
+    "regionId": "CM008",
+    "slug": "bassamba",
+    "name": {
+      "en": "Bassamba",
+      "fr": "Bassamba"
+    },
+    "coordinates": {
+      "lat": 5.05052,
+      "lng": 10.56919
+    }
+  },
+  {
+    "id": "CM008007003",
+    "divisionId": "CM008007",
+    "regionId": "CM008",
+    "slug": "bazou",
+    "name": {
+      "en": "Bazou",
+      "fr": "Bazou"
+    },
+    "coordinates": {
+      "lat": 5.02905,
+      "lng": 10.44075
+    }
+  },
+  {
+    "id": "CM008007004",
+    "divisionId": "CM008007",
+    "regionId": "CM008",
+    "slug": "tonga",
+    "name": {
+      "en": "Tonga",
+      "fr": "Tonga"
+    },
+    "coordinates": {
+      "lat": 4.94043,
+      "lng": 10.55321
+    }
+  },
+  {
+    "id": "CM008008001",
+    "divisionId": "CM008008",
+    "regionId": "CM008",
+    "slug": "bangourain",
+    "name": {
+      "en": "Bangourain",
+      "fr": "Bangourain"
+    },
+    "coordinates": {
+      "lat": 5.90168,
+      "lng": 10.69676
+    }
+  },
+  {
+    "id": "CM008008002",
+    "divisionId": "CM008008",
+    "regionId": "CM008",
+    "slug": "foumban",
+    "name": {
+      "en": "Foumban",
+      "fr": "Foumban"
+    },
+    "coordinates": {
+      "lat": 5.71842,
+      "lng": 10.90753
+    }
+  },
+  {
+    "id": "CM008008003",
+    "divisionId": "CM008008",
+    "regionId": "CM008",
+    "slug": "foumbot",
+    "name": {
+      "en": "Foumbot",
+      "fr": "Foumbot"
+    },
+    "coordinates": {
+      "lat": 5.42161,
+      "lng": 10.62302
+    }
+  },
+  {
+    "id": "CM008008004",
+    "divisionId": "CM008008",
+    "regionId": "CM008",
+    "slug": "kouoptamo",
+    "name": {
+      "en": "Kouoptamo",
+      "fr": "Kouoptamo"
+    },
+    "coordinates": {
+      "lat": 5.68147,
+      "lng": 10.54402
+    }
+  },
+  {
+    "id": "CM008008005",
+    "divisionId": "CM008008",
+    "regionId": "CM008",
+    "slug": "koutaba",
+    "name": {
+      "en": "Koutaba",
+      "fr": "Koutaba"
+    },
+    "coordinates": {
+      "lat": 5.65099,
+      "lng": 10.71829
+    }
+  },
+  {
+    "id": "CM008008006",
+    "divisionId": "CM008008",
+    "regionId": "CM008",
+    "slug": "magba",
+    "name": {
+      "en": "Magba",
+      "fr": "Magba"
+    },
+    "coordinates": {
+      "lat": 6.06584,
+      "lng": 11.14475
+    }
+  },
+  {
+    "id": "CM008008007",
+    "divisionId": "CM008008",
+    "regionId": "CM008",
+    "slug": "malantouen",
+    "name": {
+      "en": "Malantouen",
+      "fr": "Malantouen"
+    },
+    "coordinates": {
+      "lat": 5.65329,
+      "lng": 11.10864
+    },
+    "aliases": [
+      "Malentouen"
+    ]
+  },
+  {
+    "id": "CM008008008",
+    "divisionId": "CM008008",
+    "regionId": "CM008",
+    "slug": "massangam",
+    "name": {
+      "en": "Massangam",
+      "fr": "Massangam"
+    },
+    "coordinates": {
+      "lat": 5.25618,
+      "lng": 10.87406
+    },
+    "aliases": [
+      "Massangan"
+    ]
+  },
+  {
+    "id": "CM008008009",
+    "divisionId": "CM008008",
+    "regionId": "CM008",
+    "slug": "njimom",
+    "name": {
+      "en": "Njimom",
+      "fr": "Njimom"
+    },
+    "coordinates": {
+      "lat": 5.89594,
+      "lng": 10.92568
+    }
+  },
+  {
+    "id": "CM009001001",
+    "divisionId": "CM009001",
+    "regionId": "CM009",
+    "slug": "bengbis",
+    "name": {
+      "en": "Bengbis",
+      "fr": "Bengbis"
+    },
+    "coordinates": {
+      "lat": 3.32242,
+      "lng": 12.41441
+    }
+  },
+  {
+    "id": "CM009001002",
+    "divisionId": "CM009001",
+    "regionId": "CM009",
+    "slug": "djoum",
+    "name": {
+      "en": "Djoum",
+      "fr": "Djoum"
+    },
+    "coordinates": {
+      "lat": 2.63624,
+      "lng": 12.81437
+    }
+  },
+  {
+    "id": "CM009001003",
+    "divisionId": "CM009001",
+    "regionId": "CM009",
+    "slug": "meyomessala",
+    "name": {
+      "en": "Meyomessala",
+      "fr": "Meyomessala"
+    },
+    "coordinates": {
+      "lat": 3.09086,
+      "lng": 12.23763
+    }
+  },
+  {
+    "id": "CM009001004",
+    "divisionId": "CM009001",
+    "regionId": "CM009",
+    "slug": "meyomessi",
+    "name": {
+      "en": "Meyomessi",
+      "fr": "Meyomessi"
+    },
+    "coordinates": {
+      "lat": 2.72516,
+      "lng": 12.26902
+    }
+  },
+  {
+    "id": "CM009001005",
+    "divisionId": "CM009001",
+    "regionId": "CM009",
+    "slug": "mintom",
+    "name": {
+      "en": "Mintom",
+      "fr": "Mintom"
+    },
+    "coordinates": {
+      "lat": 2.53792,
+      "lng": 13.39785
+    }
+  },
+  {
+    "id": "CM009001006",
+    "divisionId": "CM009001",
+    "regionId": "CM009",
+    "slug": "oveng",
+    "name": {
+      "en": "Oveng",
+      "fr": "Oveng"
+    },
+    "coordinates": {
+      "lat": 2.47094,
+      "lng": 12.33442
+    }
+  },
+  {
+    "id": "CM009001007",
+    "divisionId": "CM009001",
+    "regionId": "CM009",
+    "slug": "sangmelima",
+    "name": {
+      "en": "Sangmélima",
+      "fr": "Sangmélima"
+    },
+    "coordinates": {
+      "lat": 2.91492,
+      "lng": 11.90314
+    }
+  },
+  {
+    "id": "CM009001008",
+    "divisionId": "CM009001",
+    "regionId": "CM009",
+    "slug": "zoetele",
+    "name": {
+      "en": "Zoétélé",
+      "fr": "Zoétélé"
+    },
+    "coordinates": {
+      "lat": 3.27053,
+      "lng": 11.87051
+    }
+  },
+  {
+    "id": "CM009002001",
+    "divisionId": "CM009002",
+    "regionId": "CM009",
+    "slug": "biwong-bane",
+    "name": {
+      "en": "Biwong-Bané",
+      "fr": "Biwong-Bané"
+    },
+    "coordinates": {
+      "lat": 3.09416,
+      "lng": 11.09724
+    }
+  },
+  {
+    "id": "CM009002002",
+    "divisionId": "CM009002",
+    "regionId": "CM009",
+    "slug": "biwong-bulu",
+    "name": {
+      "en": "Biwong-Bulu",
+      "fr": "Biwong-Bulu"
+    },
+    "coordinates": {
+      "lat": 2.79009,
+      "lng": 11.51597
+    }
+  },
+  {
+    "id": "CM009002003",
+    "divisionId": "CM009002",
+    "regionId": "CM009",
+    "slug": "ebolowa-i",
+    "name": {
+      "en": "Ebolowa I",
+      "fr": "Ebolowa I"
+    },
+    "coordinates": {
+      "lat": 2.92417,
+      "lng": 10.92339
+    },
+    "aliases": [
+      "Ebolowa 1er"
+    ]
+  },
+  {
+    "id": "CM009002004",
+    "divisionId": "CM009002",
+    "regionId": "CM009",
+    "slug": "ebolowa-ii",
+    "name": {
+      "en": "Ebolowa II",
+      "fr": "Ebolowa II"
+    },
+    "coordinates": {
+      "lat": 2.70069,
+      "lng": 11.27906
+    },
+    "aliases": [
+      "Ebolowa 2e"
+    ]
+  },
+  {
+    "id": "CM009002005",
+    "divisionId": "CM009002",
+    "regionId": "CM009",
+    "slug": "efoulan",
+    "name": {
+      "en": "Efoulan",
+      "fr": "Efoulan"
+    },
+    "coordinates": {
+      "lat": 3.07514,
+      "lng": 10.77991
+    }
+  },
+  {
+    "id": "CM009002006",
+    "divisionId": "CM009002",
+    "regionId": "CM009",
+    "slug": "mengong",
+    "name": {
+      "en": "Mengong",
+      "fr": "Mengong"
+    },
+    "coordinates": {
+      "lat": 2.93933,
+      "lng": 11.43014
+    }
+  },
+  {
+    "id": "CM009002007",
+    "divisionId": "CM009002",
+    "regionId": "CM009",
+    "slug": "mvangane",
+    "name": {
+      "en": "Mvangane",
+      "fr": "Mvangane"
+    },
+    "coordinates": {
+      "lat": 2.53546,
+      "lng": 11.96231
+    },
+    "aliases": [
+      "Mvangan"
+    ]
+  },
+  {
+    "id": "CM009002008",
+    "divisionId": "CM009002",
+    "regionId": "CM009",
+    "slug": "ngoulemakong",
+    "name": {
+      "en": "Ngoulemakong",
+      "fr": "Ngoulemakong"
+    },
+    "coordinates": {
+      "lat": 3.08373,
+      "lng": 11.46337
+    }
+  },
+  {
+    "id": "CM009003001",
+    "divisionId": "CM009003",
+    "regionId": "CM009",
+    "slug": "akom-ii",
+    "name": {
+      "en": "Akom II",
+      "fr": "Akom II"
+    },
+    "coordinates": {
+      "lat": 2.82875,
+      "lng": 10.4689
+    },
+    "aliases": [
+      "Akom 2"
+    ]
+  },
+  {
+    "id": "CM009003002",
+    "divisionId": "CM009003",
+    "regionId": "CM009",
+    "slug": "bipindi",
+    "name": {
+      "en": "Bipindi",
+      "fr": "Bipindi"
+    },
+    "coordinates": {
+      "lat": 3.19449,
+      "lng": 10.4157
+    }
+  },
+  {
+    "id": "CM009003003",
+    "divisionId": "CM009003",
+    "regionId": "CM009",
+    "slug": "campo",
+    "name": {
+      "en": "Campo",
+      "fr": "Campo"
+    },
+    "coordinates": {
+      "lat": 2.42454,
+      "lng": 10.09971
+    }
+  },
+  {
+    "id": "CM009003004",
+    "divisionId": "CM009003",
+    "regionId": "CM009",
+    "slug": "kribi-i",
+    "name": {
+      "en": "Kribi I",
+      "fr": "Kribi I"
+    },
+    "coordinates": {
+      "lat": 2.80094,
+      "lng": 9.90668
+    },
+    "aliases": [
+      "Kribi 1er"
+    ]
+  },
+  {
+    "id": "CM009003005",
+    "divisionId": "CM009003",
+    "regionId": "CM009",
+    "slug": "kribi-ii",
+    "name": {
+      "en": "Kribi II",
+      "fr": "Kribi II"
+    },
+    "coordinates": {
+      "lat": 3.01408,
+      "lng": 9.97601
+    },
+    "aliases": [
+      "Kribi 2e"
+    ]
+  },
+  {
+    "id": "CM009003006",
+    "divisionId": "CM009003",
+    "regionId": "CM009",
+    "slug": "lokoundje",
+    "name": {
+      "en": "Lokoundje",
+      "fr": "Lokoundje"
+    },
+    "coordinates": {
+      "lat": 3.11542,
+      "lng": 10.12168
+    }
+  },
+  {
+    "id": "CM009003007",
+    "divisionId": "CM009003",
+    "regionId": "CM009",
+    "slug": "lolodorf",
+    "name": {
+      "en": "Lolodorf",
+      "fr": "Lolodorf"
+    },
+    "coordinates": {
+      "lat": 3.27333,
+      "lng": 10.71257
+    }
+  },
+  {
+    "id": "CM009003008",
+    "divisionId": "CM009003",
+    "regionId": "CM009",
+    "slug": "mvengue",
+    "name": {
+      "en": "Mvengue",
+      "fr": "Mvengue"
+    },
+    "coordinates": {
+      "lat": 3.2763,
+      "lng": 10.97717
+    }
+  },
+  {
+    "id": "CM009003009",
+    "divisionId": "CM009003",
+    "regionId": "CM009",
+    "slug": "niete",
+    "name": {
+      "en": "Niété",
+      "fr": "Niété"
+    },
+    "coordinates": {
+      "lat": 2.74916,
+      "lng": 10.1295
+    }
+  },
+  {
+    "id": "CM009004001",
+    "divisionId": "CM009004",
+    "regionId": "CM009",
+    "slug": "ambam",
+    "name": {
+      "en": "Ambam",
+      "fr": "Ambam"
+    },
+    "coordinates": {
+      "lat": 2.51621,
+      "lng": 11.21205
+    }
+  },
+  {
+    "id": "CM009004002",
+    "divisionId": "CM009004",
+    "regionId": "CM009",
+    "slug": "kye-ossi",
+    "name": {
+      "en": "Kyé-Ossi",
+      "fr": "Kyé-Ossi"
+    },
+    "coordinates": {
+      "lat": 2.2394,
+      "lng": 11.27457
+    }
+  },
+  {
+    "id": "CM009004003",
+    "divisionId": "CM009004",
+    "regionId": "CM009",
+    "slug": "ma-an",
+    "name": {
+      "en": "Ma'an",
+      "fr": "Ma'an"
+    },
+    "coordinates": {
+      "lat": 2.4835,
+      "lng": 10.67633
+    }
+  },
+  {
+    "id": "CM009004004",
+    "divisionId": "CM009004",
+    "regionId": "CM009",
+    "slug": "olamze",
+    "name": {
+      "en": "Olamzé",
+      "fr": "Olamzé"
+    },
+    "coordinates": {
+      "lat": 2.23275,
+      "lng": 11.05405
+    }
+  },
+  {
+    "id": "CM010001001",
+    "divisionId": "CM010001",
+    "regionId": "CM010",
+    "slug": "buea",
+    "name": {
+      "en": "Buea",
+      "fr": "Buéa"
+    },
+    "coordinates": {
+      "lat": 4.18201,
+      "lng": 9.28168
+    }
+  },
+  {
+    "id": "CM010001002",
+    "divisionId": "CM010001",
+    "regionId": "CM010",
+    "slug": "limbe-i",
+    "name": {
+      "en": "Limbe I",
+      "fr": "Limbé I"
+    },
+    "coordinates": {
+      "lat": 4.04402,
+      "lng": 9.24841
+    },
+    "aliases": [
+      "Limbe 1st"
+    ]
+  },
+  {
+    "id": "CM010001003",
+    "divisionId": "CM010001",
+    "regionId": "CM010",
+    "slug": "limbe-ii",
+    "name": {
+      "en": "Limbe II",
+      "fr": "Limbé II"
+    },
+    "coordinates": {
+      "lat": 4.0351,
+      "lng": 9.14414
+    },
+    "aliases": [
+      "Limbe 2nd"
+    ]
+  },
+  {
+    "id": "CM010001004",
+    "divisionId": "CM010001",
+    "regionId": "CM010",
+    "slug": "limbe-iii",
+    "name": {
+      "en": "Limbe III",
+      "fr": "Limbé III"
+    },
+    "coordinates": {
+      "lat": 3.95823,
+      "lng": 9.34498
+    },
+    "aliases": [
+      "Limbe 3rd"
+    ]
+  },
+  {
+    "id": "CM010001005",
+    "divisionId": "CM010001",
+    "regionId": "CM010",
+    "slug": "muyuka",
+    "name": {
+      "en": "Muyuka",
+      "fr": "Muyuka"
+    },
+    "coordinates": {
+      "lat": 4.32179,
+      "lng": 9.33315
+    },
+    "aliases": [
+      "Muyaka"
+    ]
+  },
+  {
+    "id": "CM010001006",
+    "divisionId": "CM010001",
+    "regionId": "CM010",
+    "slug": "tiko",
+    "name": {
+      "en": "Tiko",
+      "fr": "Tiko"
+    },
+    "coordinates": {
+      "lat": 4.08561,
+      "lng": 9.38934
+    }
+  },
+  {
+    "id": "CM010001007",
+    "divisionId": "CM010001",
+    "regionId": "CM010",
+    "slug": "west-coast",
+    "name": {
+      "en": "West-Coast",
+      "fr": "West-Coast"
+    },
+    "coordinates": {
+      "lat": 4.18187,
+      "lng": 9.07745
+    },
+    "aliases": [
+      "Idenau"
+    ]
+  },
+  {
+    "id": "CM010002001",
+    "divisionId": "CM010002",
+    "regionId": "CM010",
+    "slug": "bangem",
+    "name": {
+      "en": "Bangem",
+      "fr": "Bangem"
+    },
+    "coordinates": {
+      "lat": 5.06642,
+      "lng": 9.73882
+    }
+  },
+  {
+    "id": "CM010002002",
+    "divisionId": "CM010002",
+    "regionId": "CM010",
+    "slug": "nguti",
+    "name": {
+      "en": "Nguti",
+      "fr": "Nguti"
+    },
+    "coordinates": {
+      "lat": 5.25232,
+      "lng": 9.47595
+    }
+  },
+  {
+    "id": "CM010002003",
+    "divisionId": "CM010002",
+    "regionId": "CM010",
+    "slug": "tombel",
+    "name": {
+      "en": "Tombel",
+      "fr": "Tombel"
+    },
+    "coordinates": {
+      "lat": 4.84425,
+      "lng": 9.60764
+    }
+  },
+  {
+    "id": "CM010003001",
+    "divisionId": "CM010003",
+    "regionId": "CM010",
+    "slug": "alou",
+    "name": {
+      "en": "Alou",
+      "fr": "Alou"
+    },
+    "coordinates": {
+      "lat": 5.55478,
+      "lng": 9.91395
+    }
+  },
+  {
+    "id": "CM010003002",
+    "divisionId": "CM010003",
+    "regionId": "CM010",
+    "slug": "fontem",
+    "name": {
+      "en": "Fontem",
+      "fr": "Fontem"
+    },
+    "coordinates": {
+      "lat": 5.44616,
+      "lng": 9.86266
+    },
+    "aliases": [
+      "Menji"
+    ]
+  },
+  {
+    "id": "CM010003003",
+    "divisionId": "CM010003",
+    "regionId": "CM010",
+    "slug": "wabane",
+    "name": {
+      "en": "Wabane",
+      "fr": "Wabane"
+    },
+    "coordinates": {
+      "lat": 5.67073,
+      "lng": 10.00211
+    }
+  },
+  {
+    "id": "CM010004001",
+    "divisionId": "CM010004",
+    "regionId": "CM010",
+    "slug": "akwaya",
+    "name": {
+      "en": "Akwaya",
+      "fr": "Akwaya"
+    },
+    "coordinates": {
+      "lat": 6.16318,
+      "lng": 9.48994
+    }
+  },
+  {
+    "id": "CM010004002",
+    "divisionId": "CM010004",
+    "regionId": "CM010",
+    "slug": "eyumodjock",
+    "name": {
+      "en": "Eyumodjock",
+      "fr": "Eyumodjock"
+    },
+    "coordinates": {
+      "lat": 5.60582,
+      "lng": 8.99961
+    },
+    "aliases": [
+      "Eyumojock"
+    ]
+  },
+  {
+    "id": "CM010004003",
+    "divisionId": "CM010004",
+    "regionId": "CM010",
+    "slug": "mamfe",
+    "name": {
+      "en": "Mamfe",
+      "fr": "Mamfe"
+    },
+    "coordinates": {
+      "lat": 5.64807,
+      "lng": 9.34095
+    },
+    "aliases": [
+      "Manfe Central",
+      "Mamfe Central"
+    ]
+  },
+  {
+    "id": "CM010004004",
+    "divisionId": "CM010004",
+    "regionId": "CM010",
+    "slug": "upper-bayang",
+    "name": {
+      "en": "Upper Bayang",
+      "fr": "Upper Bayang"
+    },
+    "coordinates": {
+      "lat": 5.60333,
+      "lng": 9.72218
+    },
+    "aliases": [
+      "Upper Banyang",
+      "Tinto"
+    ]
+  },
+  {
+    "id": "CM010005001",
+    "divisionId": "CM010005",
+    "regionId": "CM010",
+    "slug": "konye",
+    "name": {
+      "en": "Konye",
+      "fr": "Konye"
+    },
+    "coordinates": {
+      "lat": 4.87115,
+      "lng": 9.38014
+    }
+  },
+  {
+    "id": "CM010005002",
+    "divisionId": "CM010005",
+    "regionId": "CM010",
+    "slug": "kumba-i",
+    "name": {
+      "en": "Kumba I",
+      "fr": "Kumba I"
+    },
+    "coordinates": {
+      "lat": 4.54628,
+      "lng": 9.31959
+    },
+    "aliases": [
+      "Kumba 1st"
+    ]
+  },
+  {
+    "id": "CM010005003",
+    "divisionId": "CM010005",
+    "regionId": "CM010",
+    "slug": "kumba-ii",
+    "name": {
+      "en": "Kumba II",
+      "fr": "Kumba II"
+    },
+    "coordinates": {
+      "lat": 4.73173,
+      "lng": 9.45879
+    },
+    "aliases": [
+      "Kumba 2nd"
+    ]
+  },
+  {
+    "id": "CM010005004",
+    "divisionId": "CM010005",
+    "regionId": "CM010",
+    "slug": "kumba-iii",
+    "name": {
+      "en": "Kumba III",
+      "fr": "Kumba III"
+    },
+    "coordinates": {
+      "lat": 4.53916,
+      "lng": 9.45968
+    },
+    "aliases": [
+      "Kumba 3rd"
+    ]
+  },
+  {
+    "id": "CM010005005",
+    "divisionId": "CM010005",
+    "regionId": "CM010",
+    "slug": "mbonge",
+    "name": {
+      "en": "Mbonge",
+      "fr": "Mbonge"
+    },
+    "coordinates": {
+      "lat": 4.44369,
+      "lng": 9.18349
+    }
+  },
+  {
+    "id": "CM010006001",
+    "divisionId": "CM010006",
+    "regionId": "CM010",
+    "slug": "bamusso",
+    "name": {
+      "en": "Bamusso",
+      "fr": "Bamusso"
+    },
+    "coordinates": {
+      "lat": 4.46111,
+      "lng": 8.99718
+    }
+  },
+  {
+    "id": "CM010006002",
+    "divisionId": "CM010006",
+    "regionId": "CM010",
+    "slug": "dikome-balue",
+    "name": {
+      "en": "Dikome Balue",
+      "fr": "Dikome Balue"
+    },
+    "coordinates": {
+      "lat": 4.80732,
+      "lng": 9.16886
+    },
+    "aliases": [
+      "Dikomba Balue"
+    ]
+  },
+  {
+    "id": "CM010006003",
+    "divisionId": "CM010006",
+    "regionId": "CM010",
+    "slug": "ekondo-titi",
+    "name": {
+      "en": "Ekondo Titi",
+      "fr": "Ekondo Titi"
+    },
+    "coordinates": {
+      "lat": 4.69343,
+      "lng": 8.93272
+    }
+  },
+  {
+    "id": "CM010006004",
+    "divisionId": "CM010006",
+    "regionId": "CM010",
+    "slug": "idabato",
+    "name": {
+      "en": "Idabato",
+      "fr": "Idabato"
+    },
+    "coordinates": {
+      "lat": 4.53734,
+      "lng": 8.53712
+    }
+  },
+  {
+    "id": "CM010006005",
+    "divisionId": "CM010006",
+    "regionId": "CM010",
+    "slug": "isangele",
+    "name": {
+      "en": "Isangele",
+      "fr": "Isangele"
+    },
+    "coordinates": {
+      "lat": 4.79483,
+      "lng": 8.65933
+    },
+    "aliases": [
+      "Isanguele"
+    ]
+  },
+  {
+    "id": "CM010006006",
+    "divisionId": "CM010006",
+    "regionId": "CM010",
+    "slug": "kombo-abedimo",
+    "name": {
+      "en": "Kombo Abedimo",
+      "fr": "Kombo Abedimo"
+    },
+    "coordinates": {
+      "lat": 4.59882,
+      "lng": 8.58582
+    }
+  },
+  {
+    "id": "CM010006007",
+    "divisionId": "CM010006",
+    "regionId": "CM010",
+    "slug": "kombo-itindi",
+    "name": {
+      "en": "Kombo Itindi",
+      "fr": "Kombo Itindi"
+    },
+    "coordinates": {
+      "lat": 4.65295,
+      "lng": 8.74999
+    }
+  },
+  {
+    "id": "CM010006008",
+    "divisionId": "CM010006",
+    "regionId": "CM010",
+    "slug": "mundemba",
+    "name": {
+      "en": "Mundemba",
+      "fr": "Mundemba"
+    },
+    "coordinates": {
+      "lat": 5.05174,
+      "lng": 8.84541
+    },
+    "aliases": [
+      "Mudemba"
+    ]
+  },
+  {
+    "id": "CM010006009",
+    "divisionId": "CM010006",
+    "regionId": "CM010",
+    "slug": "toko",
+    "name": {
+      "en": "Toko",
+      "fr": "Toko"
+    },
+    "coordinates": {
+      "lat": 5.1807,
+      "lng": 9.10929
+    }
+  }
+]

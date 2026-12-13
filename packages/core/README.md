@@ -1,0 +1,66 @@
+# cameroon-regions
+
+Cameroon's administrative divisions for JavaScript and TypeScript, with no framework dependency:
+**10 regions › 58 divisions (départements) › 360 subdivisions (arrondissements) › localities (quarters and villages)**, in English and French.
+
+Works in Node, browsers, workers, edge runtimes and React Server Components. For React components, use [`react-cameroon-regions`](https://github.com/unique237/react-cameroon-regions/tree/main/packages/react), which builds on this package.
+
+```sh
+npm install cameroon-regions
+```
+
+## Usage
+
+```ts
+import { getRegions, getDivisions, getSubdivisions, search, formatAddress } from 'cameroon-regions';
+
+getRegions('fr');                    // 10 regions sorted by French name
+getRegion('CM-LT');                  // by P-code, ISO code, slug or name ("Extrême-Nord", "far north")
+getDivisions('CM005');               // divisions of Littoral
+getSubdivisions('CM002007');         // Yaoundé I … VII
+getSubdivisionsOfRegion('CM007');    // all subdivisions of the North-West
+getLocalities('CM002007001');        // quarters of Yaoundé I
+hasLocalities('CM001001001');        // false (not covered yet)
+getById(id); getDivision(id); getSubdivision(id); getLocality(id);
+getLevel('CM002007');                // 'division'
+getAncestors('CM002007001');         // [Centre, Mfoundi]
+getCascadeValue('CM002007001-001');  // { regionId, divisionId, subdivisionId, localityId }
+formatAddress('CM002007001', 'fr');  // "Yaoundé I, Mfoundi, Centre"
+search('ngaoundere 2', { levels: ['subdivision'], limit: 5 });
+search('bastos', { within: 'CM002007' }); // only inside Mfoundi
+toOptions(getRegions('fr'), 'fr');   // [{ value: 'CM001', label: 'Adamaoua' }, …]
+normalize('Yaoundé-I');              // "yaounde i"
+meta;                                // { dataVersion, updated, counts, sources }
+```
+
+CommonJS works too: `const { getRegions } = require('cameroon-regions')`.
+
+Types (`Region`, `Division`, `Subdivision`, `Locality`, `Level`, `Lang`, `SearchResult`, `CascadeValue`, …) are exported from the main entry.
+
+### Raw JSON
+
+Each level is shipped as a plain JSON array:
+
+```ts
+import regions from 'cameroon-regions/data/regions.json' with { type: 'json' };
+// also divisions.json, subdivisions.json, localities.json and meta.json
+```
+
+## Ids
+
+| Level | Example id | Example | Count |
+| --- | --- | --- | --- |
+| Region | `CM002` | Centre (ISO `CM-CE`) | 10 |
+| Division | `CM002007` | Mfoundi | 58 |
+| Subdivision | `CM002007001` | Yaoundé I | 360 |
+| Locality | `CM002007001-001` | Bastos | 2,118 (major cities) |
+
+Region, division and subdivision ids are the **OCHA COD-AB P-codes**. A child id always starts with its parent's id. Ids are never renumbered or reused, so they are safe to store.
+
+## Bundle size
+
+Each level's data is a separate module, so bundlers only include what you use: `getRegions` alone is about 1 kB gzipped, and locality data is only included if you call a locality helper or `search` over localities.
+
+## Data sources and licence
+
+Code: MIT. Data: derived from **OCHA COD-AB Cameroon** (Institut National de Cartographie / OCHA, CC BY-IGO 3.0) for regions, divisions, subdivisions, P-codes and centroids, and **BUCREP, 3e RGPH 2005, Répertoire actualisé des villages du Cameroun** for localities. Please keep this credit when you redistribute the data. Details: [data/SOURCES.md](https://github.com/unique237/react-cameroon-regions/blob/main/data/SOURCES.md).

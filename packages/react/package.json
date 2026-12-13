@@ -1,0 +1,74 @@
+{
+  "name": "react-cameroon-regions",
+  "version": "0.1.0",
+  "description": "Cascading, searchable, bilingual (EN/FR) selects for Cameroon's regions, divisions, subdivisions and localities. Hooks and plain helpers included.",
+  "license": "MIT",
+  "author": "mbame (https://github.com/unique237)",
+  "keywords": ["cameroon", "cameroun", "regions", "divisions", "subdivisions", "arrondissements", "departements", "react", "select", "address", "form"],
+  "homepage": "https://github.com/unique237/react-cameroon-regions#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unique237/react-cameroon-regions.git",
+    "directory": "packages/react"
+  },
+  "bugs": "https://github.com/unique237/react-cameroon-regions/issues",
+  "type": "module",
+  "sideEffects": ["*.css"],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./core": {
+      "import": {
+        "types": "./dist/core.d.ts",
+        "default": "./dist/core.js"
+      },
+      "require": {
+        "types": "./dist/core.d.cts",
+        "default": "./dist/core.cjs"
+      }
+    },
+    "./theme.css": "./dist/theme.css",
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsup && node scripts/copy-assets.mjs",
+    "pretest": "npm run generate -w cameroon-regions",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "pretypecheck": "npm run generate -w cameroon-regions",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build -w cameroon-regions && npm run build"
+  },
+  "dependencies": {
+    "cameroon-regions": "^0.1.0"
+  },
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-dom": ">=17.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.10.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "jsdom": "^26.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}

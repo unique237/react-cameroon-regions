@@ -1,0 +1,202 @@
+/*
+ * Optional theme for react-cameroon-regions.
+ *   import 'react-cameroon-regions/theme.css';
+ * Every value is a CSS variable, so you can retheme without overriding selectors:
+ *   .my-form { --crs-accent: #0b7a3e; --crs-radius: 4px; }
+ * Dark mode follows prefers-color-scheme, or force it with data-crs-theme="dark"|"light"
+ * on any ancestor.
+ */
+:root,
+[data-crs-theme='light'] {
+  --crs-font: inherit;
+  --crs-font-size: 0.95rem;
+  --crs-bg: #ffffff;
+  --crs-fg: #1b1f24;
+  --crs-muted: #6a737d;
+  --crs-border: #d0d7de;
+  --crs-border-hover: #8c959f;
+  --crs-accent: #007a5e; /* Cameroon green */
+  --crs-accent-soft: rgba(0, 122, 94, 0.12);
+  --crs-focus: rgba(0, 122, 94, 0.35);
+  --crs-option-active: #f1f5f3;
+  --crs-disabled-bg: #f6f8fa;
+  --crs-radius: 8px;
+  --crs-height: 2.5rem;
+  --crs-gap: 0.75rem;
+  --crs-shadow: 0 8px 24px rgba(27, 31, 36, 0.12);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-crs-theme='light']) {
+    --crs-bg: #161b22;
+    --crs-fg: #e6edf3;
+    --crs-muted: #8b949e;
+    --crs-border: #30363d;
+    --crs-border-hover: #6e7681;
+    --crs-accent: #2bb38a;
+    --crs-accent-soft: rgba(43, 179, 138, 0.18);
+    --crs-focus: rgba(43, 179, 138, 0.4);
+    --crs-option-active: #1f2a26;
+    --crs-disabled-bg: #0d1117;
+    --crs-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  }
+}
+
+[data-crs-theme='dark'] {
+  --crs-bg: #161b22;
+  --crs-fg: #e6edf3;
+  --crs-muted: #8b949e;
+  --crs-border: #30363d;
+  --crs-border-hover: #6e7681;
+  --crs-accent: #2bb38a;
+  --crs-accent-soft: rgba(43, 179, 138, 0.18);
+  --crs-focus: rgba(43, 179, 138, 0.4);
+  --crs-option-active: #1f2a26;
+  --crs-disabled-bg: #0d1117;
+  --crs-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.crs-cascade {
+  display: grid;
+  gap: var(--crs-gap);
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  font-family: var(--crs-font);
+}
+
+.crs-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.crs-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--crs-fg);
+}
+
+.crs-select {
+  display: block !important;
+  width: 100%;
+  font-family: var(--crs-font);
+  font-size: var(--crs-font-size);
+}
+
+.crs-input,
+.crs-native {
+  box-sizing: border-box;
+  width: 100%;
+  height: var(--crs-height);
+  padding: 0 4.2rem 0 0.8rem;
+  border: 1px solid var(--crs-border);
+  border-radius: var(--crs-radius);
+  background: var(--crs-bg);
+  color: var(--crs-fg);
+  font: inherit;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.crs-native {
+  padding-right: 0.8rem;
+}
+
+.crs-input::placeholder {
+  color: var(--crs-muted);
+}
+
+.crs-select[data-has-value] .crs-input::placeholder {
+  color: var(--crs-fg);
+}
+
+.crs-input:hover,
+.crs-native:hover {
+  border-color: var(--crs-border-hover);
+}
+
+.crs-input:focus,
+.crs-native:focus {
+  border-color: var(--crs-accent);
+  box-shadow: 0 0 0 3px var(--crs-focus);
+}
+
+.crs-input:disabled,
+.crs-native:disabled {
+  background: var(--crs-disabled-bg);
+  color: var(--crs-muted);
+  cursor: not-allowed;
+}
+
+.crs-toggle,
+.crs-clear {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 1.8rem;
+  height: 1.8rem;
+  padding: 0;
+  border: 0;
+  border-radius: calc(var(--crs-radius) - 2px);
+  background: transparent;
+  color: var(--crs-muted);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.crs-toggle {
+  right: 0.35rem;
+}
+
+.crs-clear {
+  right: 2.1rem;
+  font-size: 1.2rem;
+}
+
+.crs-toggle:hover,
+.crs-clear:hover {
+  background: var(--crs-accent-soft);
+  color: var(--crs-fg);
+}
+
+.crs-toggle:disabled {
+  cursor: not-allowed;
+  background: transparent;
+}
+
+.crs-select[data-open] .crs-toggle {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.crs-listbox {
+  top: calc(100% + 4px);
+  padding: 0.25rem !important;
+  border: 1px solid var(--crs-border);
+  border-radius: var(--crs-radius);
+  background: var(--crs-bg) !important;
+  color: var(--crs-fg) !important;
+  box-shadow: var(--crs-shadow);
+}
+
+.crs-option {
+  padding: 0.5rem 0.65rem;
+  border-radius: calc(var(--crs-radius) - 3px);
+  cursor: pointer;
+}
+
+.crs-option[data-active] {
+  background: var(--crs-option-active);
+}
+
+.crs-option[aria-selected='true'] {
+  color: var(--crs-accent);
+  font-weight: 600;
+}
+
+.crs-empty {
+  padding: 0.6rem 0.65rem;
+  color: var(--crs-muted);
+}

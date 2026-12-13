@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/unique237/react-cameroon-regions/data/schema/localities.schema.json",
+  "title": "Cameroon localities (quarters, villages, towns)",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "subdivisionId",
+      "name"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^CM\\d{9}-\\d{3,}$"
+      },
+      "subdivisionId": {
+        "type": "string"
+      },
+      "name": {
+        "$ref": "common.schema.json#/$defs/name"
+      },
+      "type": {
+        "enum": [
+          "quarter",
+          "village",
+          "town"
+        ]
+      },
+      "coordinates": {
+        "$ref": "common.schema.json#/$defs/coordinates"
+      },
+      "aliases": {
+        "$ref": "common.schema.json#/$defs/aliases"
+      }
+    },
+    "additionalProperties": false
+  }
+}
