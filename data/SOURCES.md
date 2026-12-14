@@ -3,8 +3,8 @@
 | Data | Source | Licence |
 | --- | --- | --- |
 | Regions, divisions, subdivisions: names, OCHA P-codes, centroids, alternative spellings | **OCHA COD-AB Cameroon** (Institut National de Cartographie / UN OCHA), https://data.humdata.org/dataset/cod-ab-cmr | CC BY-IGO 3.0 |
-| Localities (quarters and villages) of major-city subdivisions | **BUCREP, 3e Recensement Général de la Population et de l'Habitat (RGPH) 2005, Répertoire actualisé des villages du Cameroun**, https://ins-cameroun.cm/ | Government publication; facts republished with attribution |
-| Machine-readable extraction of the two sources above | [cameroon-locations](https://github.com/jeremyosih/cameroon-locations) (MIT), v0.1.0 | MIT |
+| Localities (towns, quarters, villages, census areas) of all 360 subdivisions | **BUCREP, 3e Recensement Général de la Population et de l'Habitat (RGPH) 2005, Répertoire actualisé des villages du Cameroun** (Volume IV, Tome 07), as published by IREDA (CEPED), https://ireda.ceped.org/ | Government publication; facts republished with attribution |
+| Machine-readable extraction of the OCHA data (v1) | [cameroon-locations](https://github.com/jeremyosih/cameroon-locations) (MIT), v0.1.0 | MIT |
 | ISO 3166-2 region codes | ISO 3166-2:CM | Facts |
 | Regional capitals and division headquarters (chefs-lieux), capital coordinates, English names of divisions | Compiled by the maintainers from official usage | MIT |
 
@@ -22,7 +22,10 @@ Processing applied:
 - Names in French come from OCHA COD-AB (official spelling, accents kept). "Lekié" is corrected to "Lékié".
 - English names: OCHA's English names for regions and for the anglophone subdivisions (Buea, Limbe I–III); divisions follow official English usage ("-et-" → "and", Haut(e)- → "Upper", Océan → Ocean, Vallée-du-Ntem → Ntem Valley, Moungo → Mungo). Other subdivision names are identical in both languages.
 - Aliases: alternative spellings and former names from OCHA and geoBoundaries (for example Poumougne / Pete-Bandjoun, Nyakokombo / Kobdombo).
-- Localities: the BUCREP lists of every subdivision of 20 major cities, converted from UPPER CASE to title case, deduplicated per subdivision. They are listed in the same order as the census and numbered `-001`, `-002`, …
+- Localities: the BUCREP 2005 village directory, extracted from the PDF with `data/scripts/extract_bucrep_pdf.py` and merged with `data/scripts/import_bucrep_localities.mjs`. Names are converted from UPPER CASE to title case and deduplicated per subdivision; accents are restored where a name matches an official unit name. They keep the census order and are numbered `-001`, `-002`, … (localities from v1 keep their ids).
+- The census groupings are localities too: `<Town> Ville` (`type: "town"`) with its quarters (`quarter`), and cantons, lamidats, groupements and `<Town> Rural` (`area`) with their villages (`village`).
+- Arrondissements are matched to P-codes by name within their department. Exceptions: Figuil, Guider and Mayo-Oulo follow Faro in the PDF (the Mayo-Louti heading is not machine-readable) and Akoéman is listed under Nyong-et-Mfoumou; they are mapped to Mayo-Louti and Nyong-et-So'o (OCHA).
+- Cities (`cities.json`): the subdivisions named `<City> I`, `II`, … grouped by city.
 
 ## Known limitations
 

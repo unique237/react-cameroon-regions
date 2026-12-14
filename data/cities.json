@@ -1,0 +1,201 @@
+[
+  {
+    "id": "bafoussam",
+    "name": {
+      "en": "Bafoussam",
+      "fr": "Bafoussam"
+    },
+    "regionId": "CM008",
+    "divisionId": "CM008006",
+    "subdivisionIds": [
+      "CM008006001",
+      "CM008006002",
+      "CM008006003"
+    ]
+  },
+  {
+    "id": "bamenda",
+    "name": {
+      "en": "Bamenda",
+      "fr": "Bamenda"
+    },
+    "regionId": "CM007",
+    "divisionId": "CM007005",
+    "subdivisionIds": [
+      "CM007005003",
+      "CM007005004",
+      "CM007005005"
+    ]
+  },
+  {
+    "id": "bertoua",
+    "name": {
+      "en": "Bertoua",
+      "fr": "Bertoua"
+    },
+    "regionId": "CM003",
+    "divisionId": "CM003004",
+    "subdivisionIds": [
+      "CM003004002",
+      "CM003004003"
+    ]
+  },
+  {
+    "id": "douala",
+    "name": {
+      "en": "Douala",
+      "fr": "Douala"
+    },
+    "regionId": "CM005",
+    "divisionId": "CM005004",
+    "subdivisionIds": [
+      "CM005004001",
+      "CM005004002",
+      "CM005004003",
+      "CM005004004",
+      "CM005004005",
+      "CM005004006"
+    ]
+  },
+  {
+    "id": "ebolowa",
+    "name": {
+      "en": "Ebolowa",
+      "fr": "Ebolowa"
+    },
+    "regionId": "CM009",
+    "divisionId": "CM009002",
+    "subdivisionIds": [
+      "CM009002003",
+      "CM009002004"
+    ]
+  },
+  {
+    "id": "edea",
+    "name": {
+      "en": "Edéa",
+      "fr": "Edéa"
+    },
+    "regionId": "CM005",
+    "divisionId": "CM005003",
+    "subdivisionIds": [
+      "CM005003003",
+      "CM005003004"
+    ]
+  },
+  {
+    "id": "garoua",
+    "name": {
+      "en": "Garoua",
+      "fr": "Garoua"
+    },
+    "regionId": "CM006",
+    "divisionId": "CM006001",
+    "subdivisionIds": [
+      "CM006001005",
+      "CM006001006",
+      "CM006001007"
+    ]
+  },
+  {
+    "id": "kribi",
+    "name": {
+      "en": "Kribi",
+      "fr": "Kribi"
+    },
+    "regionId": "CM009",
+    "divisionId": "CM009003",
+    "subdivisionIds": [
+      "CM009003004",
+      "CM009003005"
+    ]
+  },
+  {
+    "id": "kumba",
+    "name": {
+      "en": "Kumba",
+      "fr": "Kumba"
+    },
+    "regionId": "CM010",
+    "divisionId": "CM010005",
+    "subdivisionIds": [
+      "CM010005002",
+      "CM010005003",
+      "CM010005004"
+    ]
+  },
+  {
+    "id": "limbe",
+    "name": {
+      "en": "Limbe",
+      "fr": "Limbé"
+    },
+    "regionId": "CM010",
+    "divisionId": "CM010001",
+    "subdivisionIds": [
+      "CM010001002",
+      "CM010001003",
+      "CM010001004"
+    ]
+  },
+  {
+    "id": "maroua",
+    "name": {
+      "en": "Maroua",
+      "fr": "Maroua"
+    },
+    "regionId": "CM004",
+    "divisionId": "CM004001",
+    "subdivisionIds": [
+      "CM004001004",
+      "CM004001005",
+      "CM004001006"
+    ]
+  },
+  {
+    "id": "ngaoundere",
+    "name": {
+      "en": "Ngaoundéré",
+      "fr": "Ngaoundéré"
+    },
+    "regionId": "CM001",
+    "divisionId": "CM001005",
+    "subdivisionIds": [
+      "CM001005005",
+      "CM001005006",
+      "CM001005007"
+    ]
+  },
+  {
+    "id": "nkongsamba",
+    "name": {
+      "en": "Nkongsamba",
+      "fr": "Nkongsamba"
+    },
+    "regionId": "CM005",
+    "divisionId": "CM005001",
+    "subdivisionIds": [
+      "CM005001010",
+      "CM005001011",
+      "CM005001012"
+    ]
+  },
+  {
+    "id": "yaounde",
+    "name": {
+      "en": "Yaoundé",
+      "fr": "Yaoundé"
+    },
+    "regionId": "CM002",
+    "divisionId": "CM002007",
+    "subdivisionIds": [
+      "CM002007001",
+      "CM002007002",
+      "CM002007003",
+      "CM002007004",
+      "CM002007005",
+      "CM002007006",
+      "CM002007007"
+    ]
+  }
+]

@@ -59,6 +59,7 @@ const itemOp = (summary: string, schema: string, tag: string, params: object[]) 
 const regionId = idParam('P-code (CM002), ISO 3166-2 code (CM-CE), slug (far-north) or name in English or French', 'CM002');
 const divisionId = idParam('Division P-code', 'CM002007');
 const subdivisionId = idParam('Subdivision P-code', 'CM002007001');
+const cityId = idParam('City id (slug)', 'yaounde');
 const localityId = idParam('Locality id (<subdivisionId>-<nnn>)', 'CM002007001-001');
 
 /** The OpenAPI 3.1 description of the routes served by `cameroonRegions()`. */
@@ -112,6 +113,7 @@ export function openApiDocument(options: OpenApiOptions = {}) {
       { name: 'Regions' },
       { name: 'Divisions' },
       { name: 'Subdivisions' },
+      { name: 'Cities' },
       { name: 'Localities' },
       { name: 'Search' },
       { name: 'Dataset' },
@@ -127,11 +129,14 @@ export function openApiDocument(options: OpenApiOptions = {}) {
       '/subdivisions': listOp('All 360 subdivisions, sorted by name', 'Subdivision', 'Subdivisions'),
       '/subdivisions/{id}': itemOp('One subdivision', 'Subdivision', 'Subdivisions', [subdivisionId]),
       '/subdivisions/{id}/localities': listOp(
-        'Localities (quarters, villages) of a subdivision. Empty when the dataset has none for it yet.',
+        'Localities of a subdivision: towns, quarters, villages and census areas (cantons, lamidats, groupements).',
         'Locality',
         'Subdivisions',
         [subdivisionId],
       ),
+      '/cities': listOp('The 14 cities divided into several subdivisions (Yaoundé I–VII, Douala I–VI, …)', 'City', 'Cities'),
+      '/cities/{id}': itemOp('One city, with its subdivision ids', 'City', 'Cities', [cityId]),
+      '/cities/{id}/localities': listOp('Localities of every subdivision of a city', 'Locality', 'Cities', [cityId]),
       '/localities/{id}': itemOp('One locality', 'Locality', 'Localities', [localityId]),
       '/search': {
         get: {
@@ -207,10 +212,16 @@ export function openApiDocument(options: OpenApiOptions = {}) {
           regionId: { type: 'string' },
           slug: { type: 'string' },
         }),
+        City: unit(['regionId', 'divisionId', 'subdivisionIds'], {
+          id: { type: 'string', pattern: '^[a-z0-9]+(-[a-z0-9]+)*$', examples: ['yaounde'] },
+          regionId: { type: 'string' },
+          divisionId: { type: 'string' },
+          subdivisionIds: { type: 'array', items: { type: 'string' }, examples: [['CM002007001', 'CM002007002']] },
+        }),
         Locality: unit(['subdivisionId'], {
           id: { type: 'string', pattern: '^CM\\d{9}-\\d{3,}$', examples: ['CM002007001-001'] },
           subdivisionId: { type: 'string' },
-          type: { type: 'string', enum: ['quarter', 'village', 'town'] },
+          type: { type: 'string', enum: ['quarter', 'village', 'town', 'area'] },
         }),
         SearchResult: {
           type: 'object',

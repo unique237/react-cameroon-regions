@@ -33,6 +33,14 @@ export interface CameroonCascadeProps {
   disabled?: boolean;
   /** Searchable comboboxes (default) or native selects. */
   searchable?: boolean;
+  /**
+   * Offer "Yaoundé (whole city)", "Douala (whole city)", … in the subdivision select. With a city
+   * selected, the locality select lists the whole city; picking a quarter then sets its real
+   * subdivision (Bastos → Yaoundé I). Until then `subdivisionId` holds the city id ("yaounde").
+   */
+  includeCities?: boolean;
+  /** Let people type a locality that is not listed; it is returned as `value.customLocality`. */
+  allowCustomLocality?: boolean;
   className?: string;
   classNames?: Partial<Record<CascadePart, string>>;
   style?: CSSProperties;
@@ -54,6 +62,8 @@ export function CameroonCascade(props: CameroonCascadeProps) {
     required,
     disabled,
     searchable,
+    includeCities,
+    allowCustomLocality,
     className,
     classNames = {},
     style,
@@ -107,6 +117,7 @@ export function CameroonCascade(props: CameroonCascadeProps) {
                 {...common(level)}
                 disabled={disabled}
                 divisionId={c.value.divisionId}
+                includeCities={includeCities}
                 value={c.value.subdivisionId}
                 onChange={c.setSubdivision}
               />,
@@ -119,7 +130,9 @@ export function CameroonCascade(props: CameroonCascadeProps) {
                 disabled={disabled}
                 subdivisionId={c.value.subdivisionId}
                 value={c.value.localityId}
-                onChange={c.setLocality}
+                allowCustom={allowCustomLocality}
+                customValue={c.value.customLocality ?? null}
+                onChange={(id, _item, custom) => (custom ? c.setCustomLocality(custom) : c.setLocality(id))}
               />,
             );
         }

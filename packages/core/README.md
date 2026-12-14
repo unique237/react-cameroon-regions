@@ -1,7 +1,7 @@
 # cameroon-regions
 
 Cameroon's administrative divisions for JavaScript and TypeScript, with no framework dependency:
-**10 regions › 58 divisions (départements) › 360 subdivisions (arrondissements) › localities (quarters and villages)**, in English and French.
+**10 regions › 58 divisions (départements) › 360 subdivisions (arrondissements) › localities (towns, quarters and villages)**, in English and French.
 
 Works in Node, browsers, workers, edge runtimes and React Server Components. For React components, use [`react-cameroon-regions`](https://github.com/unique237/react-cameroon-regions/tree/main/packages/react), which builds on this package.
 
@@ -19,8 +19,10 @@ getRegion('CM-LT');                  // by P-code, ISO code, slug or name ("Extr
 getDivisions('CM005');               // divisions of Littoral
 getSubdivisions('CM002007');         // Yaoundé I … VII
 getSubdivisionsOfRegion('CM007');    // all subdivisions of the North-West
-getLocalities('CM002007001');        // quarters of Yaoundé I
-hasLocalities('CM001001001');        // false (not covered yet)
+getLocalities('CM002007001');        // towns, quarters and villages of Yaoundé I
+getLocalities('yaounde');            // … of the whole city (Yaoundé I to VII)
+getCities();                         // the 14 cities split into subdivisions: Yaoundé, Douala, Bafoussam, …
+getCity('douala'); getCityOf('CM002007003'); // Douala; Yaoundé
 getById(id); getDivision(id); getSubdivision(id); getLocality(id);
 getLevel('CM002007');                // 'division'
 getAncestors('CM002007001');         // [Centre, Mfoundi]
@@ -53,7 +55,8 @@ import regions from 'cameroon-regions/data/regions.json' with { type: 'json' };
 | Region | `CM002` | Centre (ISO `CM-CE`) | 10 |
 | Division | `CM002007` | Mfoundi | 58 |
 | Subdivision | `CM002007001` | Yaoundé I | 360 |
-| Locality | `CM002007001-001` | Bastos | 2,118 (major cities) |
+| Locality | `CM002007001-001` | Bastos | 17,943 (every subdivision) |
+| City | `yaounde` | Yaoundé (Yaoundé I–VII) | 14 |
 
 Region, division and subdivision ids are the **OCHA COD-AB P-codes**. A child id always starts with its parent's id. Ids are never renumbered or reused, so they are safe to store.
 

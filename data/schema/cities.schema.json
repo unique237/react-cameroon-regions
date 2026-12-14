@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/unique237/react-cameroon-regions/data/schema/cities.schema.json",
+  "title": "Cameroon cities divided into several subdivisions (Yaoundé I–VII, Douala I–VI, …)",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "name", "regionId", "divisionId", "subdivisionIds"],
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Slug of the French name, permanent" },
+      "name": { "$ref": "common.schema.json#/$defs/name" },
+      "regionId": { "type": "string", "pattern": "^CM\\d{3}$" },
+      "divisionId": { "type": "string", "pattern": "^CM\\d{6}$" },
+      "subdivisionIds": {
+        "type": "array",
+        "items": { "type": "string", "pattern": "^CM\\d{9}$" },
+        "minItems": 2,
+        "uniqueItems": true
+      },
+      "aliases": { "$ref": "common.schema.json#/$defs/aliases" }
+    },
+    "additionalProperties": false
+  }
+}

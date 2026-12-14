@@ -13,6 +13,9 @@ import {
   getRegions,
   getSubdivision,
   getSubdivisions,
+  getCities,
+  getCity,
+  getCityOf,
   getSubdivisionsOfRegion,
   hasLocalities,
   meta,
@@ -131,10 +134,23 @@ describe('localities', () => {
     expect(hasLocalities('CM002007001')).toBe(true);
   });
 
-  it('returns [] where none are listed yet', () => {
-    expect(hasLocalities('CM001001001')).toBe(false);
-    expect(getLocalities('CM001001001')).toEqual([]);
+  it('has localities, with a type, for every subdivision', () => {
+    expect(getSubdivisions().every((s) => hasLocalities(s.id))).toBe(true);
+    expect(getLocalities().every((l) => ['town', 'quarter', 'village', 'area'].includes(l.type!))).toBe(true);
+    expect(getLocalities().length).toBe(17943);
+  });
+
+  it('returns [] where none are listed', () => {
+    expect(hasLocalities('CM010006099')).toBe(false);
+    expect(getLocalities('CM010006099')).toEqual([]);
     expect(getLocalities(null)).toEqual([]);
+  });
+
+  it('includes the census towns and rural areas as localities', () => {
+    const names = getLocalities('CM001001002').map((l) => `${l.name.fr} (${l.type})`);
+    expect(names).toContain('Tibati Ville (town)');
+    expect(names).toContain('Lamidat de Tibati (area)');
+    expect(names).toContain('Tomi 1 (quarter)');
   });
 });
 
@@ -205,5 +221,29 @@ describe('search', () => {
 
   it('returns [] for an empty query', () => {
     expect(search('   ')).toEqual([]);
+  });
+});
+
+describe('cities', () => {
+  it('lists the 14 cities divided into subdivisions', () => {
+    expect(getCities()).toHaveLength(14);
+    expect(getCities('CM002007').map((c) => c.name.fr)).toEqual(['Yaoundé']);
+    expect(getCities(null)).toEqual([]);
+    expect(getCity('douala')?.subdivisionIds).toHaveLength(6);
+    expect(getCityOf('CM002007003')?.id).toBe('yaounde');
+    expect(getCityOf('CM001001001')).toBeUndefined();
+  });
+
+  it('returns the localities of every subdivision of a city', () => {
+    const all = getLocalities('yaounde');
+    const sum = getCity('yaounde')!.subdivisionIds.reduce((n, id) => n + getLocalities(id).length, 0);
+    expect(all).toHaveLength(sum);
+    expect(all.some((l) => l.name.fr === 'Bastos')).toBe(true);
+    expect(hasLocalities('yaounde')).toBe(true);
+  });
+
+  it('works with getCascadeValue and formatAddress', () => {
+    expect(getCascadeValue('yaounde')).toEqual({ regionId: 'CM002', divisionId: 'CM002007', subdivisionId: 'yaounde', localityId: null });
+    expect(formatAddress('douala', 'fr')).toBe('Douala, Wouri, Littoral');
   });
 });

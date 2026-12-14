@@ -1,6 +1,6 @@
 {
   "name": "express-cameroon-regions",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Express router serving Cameroon's regions, divisions, subdivisions and localities as a bilingual (EN/FR) REST API, with search, caching headers and an OpenAPI document.",
   "license": "MIT",
   "author": "mbame (https://github.com/unique237)",
@@ -43,7 +43,7 @@
     "prepublishOnly": "npm run typecheck && npm test && npm run build -w cameroon-regions && npm run build"
   },
   "dependencies": {
-    "cameroon-regions": "^0.1.0"
+    "cameroon-regions": "^0.2.0"
   },
   "peerDependencies": {
     "express": "^4.21.0 || ^5.0.0"

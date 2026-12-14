@@ -29,7 +29,7 @@ export function useSubdivisions(divisionId?: string | null, lang?: Lang): Subdiv
   return useMemo(() => getSubdivisions(divisionId, l), [divisionId, l]);
 }
 
-/** Localities of a subdivision. `null`/`undefined` returns []. */
+/** Localities of a subdivision, or of a whole city ("yaounde"). `null`/`undefined` returns []. */
 export function useLocalities(subdivisionId?: string | null, lang?: Lang): Locality[] {
   const l = useLang(lang);
   return useMemo(() => (subdivisionId ? getLocalities(subdivisionId, l) : []), [subdivisionId, l]);
@@ -64,6 +64,8 @@ export interface UseCascadeResult {
   setDivision: (id: string | null) => void;
   setSubdivision: (id: string | null) => void;
   setLocality: (id: string | null) => void;
+  /** Sets a locality typed by the user (not in the list): `localityId` becomes null. */
+  setCustomLocality: (text: string | null) => void;
   /** Sets every level from a single id (region, division, subdivision or locality). */
   setFromId: (id: string | null) => void;
   reset: () => void;
@@ -123,8 +125,22 @@ export function useCascade(options: UseCascadeOptions = {}): UseCascadeResult {
   const setLocality = useCallback(
     (id: string | null) => {
       const v = valueRef.current;
-      if (id === v.localityId) return;
-      commit(id ? { ...getCascadeValue(id) } : { ...v, localityId: null }, 'locality');
+      if (id === v.localityId && !v.customLocality) return;
+      if (id) return commit({ ...getCascadeValue(id) }, 'locality');
+      const next: CascadeValue = { ...v, localityId: null };
+      delete next.customLocality;
+      commit(next, 'locality');
+    },
+    [commit],
+  );
+  const setCustomLocality = useCallback(
+    (text: string | null) => {
+      const v = valueRef.current;
+      if (text === (v.customLocality ?? null) && !v.localityId) return;
+      const next: CascadeValue = { ...v, localityId: null };
+      if (text) next.customLocality = text;
+      else delete next.customLocality;
+      commit(next, 'locality');
     },
     [commit],
   );
@@ -143,5 +159,18 @@ export function useCascade(options: UseCascadeOptions = {}): UseCascadeResult {
   const subdivisions = useSubdivisions(value.divisionId, lang);
   const localities = useLocalities(value.subdivisionId, lang);
 
-  return { value, setRegion, setDivision, setSubdivision, setLocality, setFromId, reset, regions, divisions, subdivisions, localities };
+  return {
+    value,
+    setRegion,
+    setDivision,
+    setSubdivision,
+    setLocality,
+    setCustomLocality,
+    setFromId,
+    reset,
+    regions,
+    divisions,
+    subdivisions,
+    localities,
+  };
 }

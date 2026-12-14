@@ -20,6 +20,16 @@ function CascadePreview() {
   );
 }
 
+function CityPreview() {
+  const [value, setValue] = useState<CascadeValue>({ ...EMPTY_CASCADE, regionId: 'CM002', divisionId: 'CM002007' });
+  return (
+    <>
+      <CameroonCascade value={value} onChange={setValue} includeCities allowCustomLocality />
+      <pre className="preview-out">{JSON.stringify(value)}</pre>
+    </>
+  );
+}
+
 function SelectsPreview() {
   const [regionId, setRegionId] = useState<string | null>(null);
   const [divisionId, setDivisionId] = useState<string | null>(null);
@@ -112,6 +122,35 @@ export function ProfileForm({ savedId, onSave }: { savedId?: string; onSave: (id
     </form>
   );
 }`,
+  },
+  {
+    title: { en: 'Whole cities and missing places', fr: 'Villes entières et lieux manquants' },
+    body: {
+      en: (
+        <>
+          Many people know their quarter but not their arrondissement number. <code>includeCities</code> adds{' '}
+          <em>Yaoundé (whole city)</em> before Yaoundé I–VII (and Douala, Bafoussam, … 14 cities): pick it, type the
+          quarter, and the real subdivision is filled in. If a place is not listed, <code>allowCustomLocality</code> lets
+          people type it; it comes back as <code>customLocality</code>, no extra code needed.
+        </>
+      ),
+      fr: (
+        <>
+          Beaucoup de gens connaissent leur quartier mais pas le numéro de leur arrondissement.{' '}
+          <code>includeCities</code> ajoute <em>Yaoundé (toute la ville)</em> avant Yaoundé I–VII (ainsi que Douala,
+          Bafoussam, … 14 villes) : choisissez-la, tapez le quartier, et le bon arrondissement est rempli. Si un lieu
+          n'est pas répertorié, <code>allowCustomLocality</code> permet de le saisir ; il revient dans{' '}
+          <code>customLocality</code>, sans code en plus.
+        </>
+      ),
+    },
+    code: `<CameroonCascade
+  value={value}
+  onChange={setValue}
+  includeCities        // "Yaoundé (whole city)" → Bastos → subdivisionId: Yaoundé I
+  allowCustomLocality  // not listed? value.customLocality = "what they typed"
+/>`,
+    preview: CityPreview,
   },
   {
     title: { en: 'Use the selects one by one', fr: 'Utiliser les listes séparément' },

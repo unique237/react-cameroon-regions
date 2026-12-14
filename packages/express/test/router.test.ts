@@ -78,9 +78,10 @@ describe('divisions, subdivisions, localities', () => {
     await request(app).get('/api/subdivisions/CM002007999/localities').expect(404);
   });
 
-  it('returns an empty list for a subdivision without localities yet', async () => {
-    const res = await request(app).get('/api/subdivisions/CM001001001/localities').expect(200);
-    expect(res.body.data).toEqual([]);
+  it('returns the localities of a rural subdivision, with their type', async () => {
+    const res = await request(app).get('/api/subdivisions/CM010006002/localities').expect(200);
+    expect(res.body.data.length).toBeGreaterThan(0);
+    expect(res.body.data[0]).toHaveProperty('type');
   });
 
   it('returns a locality with its full path', async () => {
@@ -230,5 +231,18 @@ describe('meta and OpenAPI', () => {
       const [, , kind, name] = r.slice(1, -1).split('/');
       expect((doc.components as Record<string, Record<string, unknown>>)[kind]?.[name], r).toBeDefined();
     }
+  });
+});
+
+describe('cities', () => {
+  it('lists cities and returns one with its path and localities', async () => {
+    const list = await request(app).get('/api/cities?lang=fr').expect(200);
+    expect(list.body.data).toHaveLength(14);
+    const one = await request(app).get('/api/cities/douala?lang=fr').expect(200);
+    expect(one.body.data).toMatchObject({ label: 'Douala', path: ['Littoral', 'Wouri'] });
+    expect(one.body.data.subdivisionIds).toHaveLength(6);
+    const locs = await request(app).get('/api/cities/yaounde/localities').expect(200);
+    expect(locs.body.data.some((l: { label: string }) => l.label === 'Bastos')).toBe(true);
+    await request(app).get('/api/cities/paris').expect(404);
   });
 });

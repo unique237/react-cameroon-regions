@@ -119,7 +119,7 @@ describe('child selects', () => {
   });
 
   it('explains when a subdivision has no localities yet', () => {
-    render(<LocalitySelect subdivisionId="CM001001001" />);
+    render(<LocalitySelect subdivisionId="CM010006099" />);
     expect(screen.getByRole('combobox')).toHaveAttribute('placeholder', 'No localities listed yet');
   });
 });
@@ -201,6 +201,74 @@ describe('CameroonCascade', () => {
     expect(fd.get('r')).toBe('CM002');
     expect(fd.get('d')).toBe('CM002007');
     expect(fd.get('s')).toBe('');
+  });
+});
+
+describe('cities and free text', () => {
+  it('offers the whole city right before its numbered subdivisions', async () => {
+    const user = userEvent.setup();
+    const onChange = vi.fn();
+    render(<SubdivisionSelect divisionId="CM002007" includeCities onChange={onChange} />);
+    await user.click(screen.getByRole('combobox'));
+    expect(options().slice(0, 3)).toEqual(['Yaoundé (whole city)', 'Yaoundé I', 'Yaoundé II']);
+    await user.click(screen.getByRole('option', { name: 'Yaoundé (whole city)' }));
+    expect(onChange).toHaveBeenCalledWith('yaounde', null);
+  });
+
+  it('lists the localities of a whole city with their subdivision', async () => {
+    const user = userEvent.setup();
+    render(<LocalitySelect subdivisionId="yaounde" />);
+    const input = screen.getByRole('combobox');
+    await user.click(input);
+    await user.type(input, 'bastos');
+    expect(options()[0]).toBe('Bastos (Yaoundé I)');
+  });
+
+  it('lets people type a locality that is not listed', async () => {
+    const user = userEvent.setup();
+    const onChange = vi.fn();
+    render(<LocalitySelect subdivisionId="CM002007001" allowCustom name="locality" onChange={onChange} />);
+    const input = screen.getByRole('combobox');
+    await user.click(input);
+    await user.type(input, 'Carrefour  Nouveau');
+    expect(options().at(-1)).toBe('Use “Carrefour Nouveau”');
+    await user.keyboard('{End}{Enter}');
+    expect(onChange).toHaveBeenLastCalledWith(null, null, 'Carrefour Nouveau');
+    expect(input).toHaveValue('Carrefour Nouveau');
+    expect(document.querySelector('input[type=hidden]')).toHaveValue('Carrefour Nouveau');
+    // An exact match is not offered twice.
+    await user.click(screen.getByRole('button', { name: 'Clear selection' }));
+    expect(onChange).toHaveBeenLastCalledWith(null, null);
+    await user.click(input);
+    await user.type(input, 'bastos');
+    expect(options()).not.toContain('Use “bastos”');
+  });
+
+  it('cascade: a city, then a quarter, sets the real subdivision; free text goes to customLocality', async () => {
+    const user = userEvent.setup();
+    const onChange = vi.fn();
+    render(<CameroonCascade includeCities allowCustomLocality defaultValue={{ regionId: 'CM002', divisionId: 'CM002007' }} onChange={onChange} />);
+    const [, , subdivision, locality] = screen.getAllByRole('combobox');
+    await user.click(subdivision);
+    await user.click(screen.getByRole('option', { name: 'Yaoundé (whole city)' }));
+    expect(onChange).toHaveBeenLastCalledWith(
+      { regionId: 'CM002', divisionId: 'CM002007', subdivisionId: 'yaounde', localityId: null },
+      'subdivision',
+    );
+    await user.click(locality);
+    await user.type(locality, 'bastos');
+    await user.keyboard('{Enter}');
+    let last = onChange.mock.calls.at(-1)![0] as CascadeValue;
+    expect(last.subdivisionId).toBe('CM002007001');
+    expect(subdivision).toHaveValue('Yaoundé I');
+    expect(locality).toHaveValue('Bastos');
+
+    await user.click(locality);
+    await user.type(locality, 'Chez Mama Rose');
+    await user.keyboard('{End}{Enter}');
+    last = onChange.mock.calls.at(-1)![0] as CascadeValue;
+    expect(last).toMatchObject({ subdivisionId: 'CM002007001', localityId: null, customLocality: 'Chez Mama Rose' });
+    expect(locality).toHaveValue('Chez Mama Rose');
   });
 });
 

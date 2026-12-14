@@ -1,7 +1,7 @@
 # express-cameroon-regions
 
 A ready-made REST API for Cameroon's administrative divisions, as an Express router:
-**10 regions › 58 divisions (départements) › 360 subdivisions (arrondissements) › localities (quarters and villages)**, in English and French.
+**10 regions › 58 divisions (départements) › 360 subdivisions (arrondissements) › localities (towns, quarters and villages)**, in English and French.
 
 Includes accent-insensitive search, ETag and `Cache-Control` headers, optional CORS, and an OpenAPI 3.1 document. The data and helpers come from [`cameroon-regions`](https://github.com/unique237/react-cameroon-regions/tree/main/packages/core). It works with Express 4.21+ and 5.
 
@@ -39,7 +39,10 @@ All are `GET` and accept `?lang=en|fr` (default `en`). `lang` sets each unit's `
 | `/divisions/:id/subdivisions` | Subdivisions of a division |
 | `/subdivisions` | All 360 subdivisions |
 | `/subdivisions/:id` | One subdivision (`CM002007001`) |
-| `/subdivisions/:id/localities` | Quarters and villages of a subdivision (`[]` when the dataset has none for it yet) |
+| `/subdivisions/:id/localities` | Towns, quarters, villages and census areas of a subdivision (each with a `type`) |
+| `/cities` | The 14 cities split into several subdivisions (Yaoundé, Douala, …) |
+| `/cities/:id` | One city (`yaounde`), with its `subdivisionIds` |
+| `/cities/:id/localities` | Localities of the whole city |
 | `/localities/:id` | One locality (`CM002007001-001`) |
 | `/search?q=&level=&limit=&within=` | Search across both languages and alternative spellings. `level`: comma-separated `region,division,subdivision,locality`; `limit`: 1–100, default 20; `within`: a region, division or subdivision id |
 | `/meta` | Data version, counts, sources and licences |

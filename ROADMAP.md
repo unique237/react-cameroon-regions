@@ -5,9 +5,9 @@ Guidance for developers working in this repository.
 ## What this project is
 
 Open-source developer tools for Cameroon's administrative divisions, in the spirit of `react-country-state-city`:
-**region (10) › division / département (58) › subdivision / arrondissement (360) › locality (quarter / village)**, bilingual EN/FR.
+**region (10) › division / département (58) › subdivision / arrondissement (360) › locality (town / quarter / village / area)**, plus cities split into subdivisions (Yaoundé I–VII, …), bilingual EN/FR.
 
-npm packages (all v0.1, unpublished):
+npm packages (v0.1 published on npm; v0.2 ready in the repo):
 - `cameroon-regions` (`packages/core`): framework-free helpers, types and the raw JSON. The others depend on it.
 - `react-cameroon-regions` (`packages/react`): components and hooks. `react-cameroon-regions/core` re-exports `cameroon-regions`.
 - `express-cameroon-regions` (`packages/express`): Express 4/5 router (REST API + OpenAPI).
@@ -107,15 +107,15 @@ demo/                         Vite app (hash tabs: #/ demo, #/tutorial, #/suppor
 - African languages (e.g. Fulfulde, Ewondo, Duala, Bassa, Ghomálá', Cameroonian Pidgin) for names and UI strings, next to EN/FR. Needs a decision on the `name` shape (`name: { en, fr, ff?, … }` with fallback to `en`) and native-speaker review.
 
 - Tribes / ethnic groups as an independent dataset (`data/tribes.json`), see data/README.md. Needs a citable source and licence.
-- More localities. The full BUCREP 2005 list (17,000+ villages and quarters for all 360 subdivisions) is available in the `cameroon-locations` npm package (MIT code; data credited to BUCREP). It could become an optional, lazily loaded dataset (e.g. `cameroon-regions/localities-full`) so the default bundle stays small.
-- Locality coordinates and `type` (quarter vs village) are not set yet.
+- ~~More localities~~ done in 0.2: 17,943 localities for all 360 subdivisions from the BUCREP 2005 PDF (`extract_bucrep_pdf.py` + `import_bucrep_localities.mjs`, idempotent, keeps ids). Shipped packed (see `generate-data.mjs`), ~100 kB gzipped in LocalitySelect. The 2005 population per locality is in the extraction output and could become a field.
+- Locality coordinates are not set yet (`type` is: town / quarter / village / area).
 - Review the BUCREP locality spellings with local contributors (they are converted from UPPER CASE census lists).
 - Watch for administrative changes (new arrondissements by decree) and update with a source.
 
 ## Component backlog
 
 - Virtualize long option lists (all 360 subdivisions or a full village list).
-- `allowCustom` on LocalitySelect (free text when a quarter is missing), returned as `{ custom: string }`.
+- ~~`allowCustom` on LocalitySelect~~ done in 0.2 (`onChange(null, null, text)`, cascade `customLocality`). ~~Cities~~ done (`cities.json`, `includeCities`).
 - Async/lazy locality loading (`import()` of the locality chunk on first open).
 - Grouped options (e.g. subdivisions grouped by division when `divisionId` is undefined).
 - React Native variant (out of scope for now).

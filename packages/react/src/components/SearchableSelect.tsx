@@ -45,7 +45,19 @@ export interface SearchableSelectProps {
   classNames?: Partial<Record<SelectPart, string>>;
   /** Inline styles for the root element. */
   style?: CSSProperties;
+  /**
+   * Offer the typed text as an extra option when it matches no option exactly (combobox only).
+   * Choosing it calls `onCustom`; show the chosen text back with `customText`.
+   */
+  allowCustom?: boolean;
+  /** Free text currently chosen (shown when `value` is null; also posted by the hidden input). */
+  customText?: string | null;
+  onCustom?: (text: string) => void;
+  /** Label of the free-text option. Default: Use “text”. */
+  customOptionLabel?: (text: string) => string;
 }
+
+const CUSTOM = '\u0000custom';
 
 const cx = (...c: (string | false | undefined)[]) => c.filter(Boolean).join(' ');
 
@@ -160,6 +172,10 @@ function Combobox({
   className,
   classNames,
   style,
+  allowCustom,
+  customText,
+  onCustom,
+  customOptionLabel = (text) => `Use “${text}”`,
   ...aria
 }: ComboboxProps) {
   const [open, setOpen] = useState(false);
@@ -178,8 +194,13 @@ function Combobox({
       for (const k of o.keywords ?? []) s = Math.max(s, matchScore(q, k) - 1);
       if (s > 0) scored.push({ o, s, i });
     });
-    return scored.sort((a, b) => b.s - a.s || a.i - b.i).map((x) => x.o);
-  }, [options, query]);
+    const found = scored.sort((a, b) => b.s - a.s || a.i - b.i).map((x) => x.o);
+    const text = query.trim().replace(/\s+/g, ' ');
+    if (allowCustom && text && !options.some((o) => normalize(o.label) === q))
+      found.push({ value: CUSTOM, label: customOptionLabel(text) });
+    return found;
+  }, [options, query, allowCustom, customOptionLabel]);
+  const shownText = selected?.label ?? customText ?? '';
 
   const close = useCallback(() => {
     setOpen(false);
@@ -215,7 +236,8 @@ function Combobox({
   }, [active, open]);
 
   const choose = (o: SelectOption | null) => {
-    onChange(o ? o.value : null);
+    if (o?.value === CUSTOM) onCustom?.(query.trim().replace(/\s+/g, ' '));
+    else onChange(o ? o.value : null);
     close();
   };
 
@@ -270,7 +292,7 @@ function Combobox({
       style={{ ...S.root, ...style }}
       data-open={open || undefined}
       data-disabled={disabled || undefined}
-      data-has-value={selected ? true : undefined}
+      data-has-value={selected || customText ? true : undefined}
     >
       <input
         ref={inputRef}
@@ -288,8 +310,8 @@ function Combobox({
         autoComplete="off"
         spellCheck={false}
         disabled={disabled}
-        placeholder={selected ? selected.label : placeholder}
-        value={open ? query : (selected?.label ?? '')}
+        placeholder={shownText || placeholder}
+        value={open ? query : shownText}
         onChange={(e) => {
           setQuery(e.target.value);
           setActive(0);
@@ -298,8 +320,8 @@ function Combobox({
         onClick={() => (open ? undefined : openList())}
         onKeyDown={onKeyDown}
       />
-      {name !== undefined && <input type="hidden" name={name} value={selected?.value ?? ''} />}
-      {clearable && selected && !disabled && (
+      {name !== undefined && <input type="hidden" name={name} value={selected?.value ?? customText ?? ''} />}
+      {clearable && (selected || customText) && !disabled && (
         <button
           type="button"
           tabIndex={-1}
@@ -344,11 +366,12 @@ function Combobox({
             <li
               key={o.value}
               id={`${listId}-${i}`}
+              data-custom={o.value === CUSTOM || undefined}
               data-index={i}
               role="option"
               aria-selected={selected?.value === o.value}
               data-active={i === active || undefined}
-              className={cx('crs-option', classNames.option)}
+              className={cx('crs-option', o.value === CUSTOM && 'crs-option--custom', classNames.option)}
               onMouseDown={(e) => e.preventDefault()}
               onMouseEnter={() => setActive(i)}
               onClick={() => choose(o)}

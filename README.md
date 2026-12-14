@@ -1,13 +1,13 @@
 # Cameroon Regions
 
 Open data and developer tools for Cameroon's administrative divisions:
-**10 regions › 58 divisions (départements) › 360 subdivisions (arrondissements) › localities (quarters and villages)**, in English and French.
+**10 regions › 58 divisions (départements) › 360 subdivisions (arrondissements) › localities (towns, quarters and villages)**, in English and French.
 
 | Package | Status | Install |
 | --- | --- | --- |
-| [`cameroon-regions`](packages/core) (framework-free data + helpers, npm) | v0.1 | `npm install cameroon-regions` |
-| [`react-cameroon-regions`](packages/react) | v0.1 | `npm install react-cameroon-regions` |
-| [`express-cameroon-regions`](packages/express) (REST API router, OpenAPI) | v0.1 | `npm install express-cameroon-regions` |
+| [`cameroon-regions`](packages/core) (framework-free data + helpers, npm) | v0.2 | `npm install cameroon-regions` |
+| [`react-cameroon-regions`](packages/react) | v0.2 | `npm install react-cameroon-regions` |
+| [`express-cameroon-regions`](packages/express) (REST API router, OpenAPI) | v0.2 | `npm install express-cameroon-regions` |
 | `cameroon-regions` for Python (PyPI) | planned | |
 | `cameroon-regions` for Java (Maven Central) | planned | |
 

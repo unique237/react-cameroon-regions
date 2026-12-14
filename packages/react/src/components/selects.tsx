@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { useLang } from '../context';
 import { useDivisions, useLocalities, useRegions, useSubdivisions } from '../hooks';
 import { messages } from '../i18n';
-import { getName } from 'cameroon-regions';
+import { getCities, getCity, getName, getSubdivision, sortByName } from 'cameroon-regions';
 import type { Division, Lang, Level, Locality, Region, Subdivision } from 'cameroon-regions';
 import { SearchableSelect, type SearchableSelectProps, type SelectOption } from './SearchableSelect';
 
@@ -49,6 +49,8 @@ function useUnitSelect<T extends Unit>(level: Level, items: T[], props: UnitSele
   };
   const m = messages[lang];
   return {
+    /** Clears an uncontrolled selection without calling onChange. */
+    reset: () => value === undefined && setInner(null),
     options,
     value: shown,
     onChange: handle,
@@ -65,6 +67,7 @@ function strip<T extends Unit>(props: UnitSelectProps<T>) {
   const { value, defaultValue, onChange, lang, filter, getOptionLabel, placeholder, noResultsText, ...rest } = props;
   return rest;
 }
+const own = <T extends { reset: unknown }>({ reset: _reset, ...s }: T) => s; // eslint-disable-line @typescript-eslint/no-unused-vars
 
 export type RegionSelectProps = UnitSelectProps<Region>;
 
@@ -73,7 +76,7 @@ export function RegionSelect(props: RegionSelectProps) {
   const lang = useLang(props.lang);
   const items = useRegions(lang);
   const s = useUnitSelect('region', items, props, lang);
-  return <SearchableSelect {...strip(props)} {...s} />;
+  return <SearchableSelect {...strip(props)} {...own(s)} />;
 }
 
 export interface DivisionSelectProps extends UnitSelectProps<Division> {
@@ -86,41 +89,109 @@ export function DivisionSelect({ regionId, ...props }: DivisionSelectProps) {
   const lang = useLang(props.lang);
   const items = useDivisions(regionId, lang);
   const s = useUnitSelect('division', items, props, lang);
-  return <SearchableSelect {...strip(props)} {...s} disabled={props.disabled || regionId === null || items.length === 0} />;
+  return <SearchableSelect {...strip(props)} {...own(s)} disabled={props.disabled || regionId === null || items.length === 0} />;
 }
 
 export interface SubdivisionSelectProps extends UnitSelectProps<Subdivision> {
   /** Parent division id. `undefined` lists all 360 subdivisions; `null` disables the select. */
   divisionId?: string | null;
+  /**
+   * Also offer the cities divided into several subdivisions, e.g. "Yaoundé (whole city)" right before
+   * Yaoundé I–VII. Choosing one calls `onChange(cityId, null)` with a city id such as "yaounde"
+   * (see `getCity`); pass it to LocalitySelect to list the quarters of the whole city.
+   */
+  includeCities?: boolean;
 }
+
+const isCity = (u: { id: string }): boolean => !u.id.startsWith('CM');
 
 /** Select a subdivision (arrondissement), optionally limited to a division. */
-export function SubdivisionSelect({ divisionId, ...props }: SubdivisionSelectProps) {
+export function SubdivisionSelect({ divisionId, includeCities, ...props }: SubdivisionSelectProps) {
   const lang = useLang(props.lang);
-  const items = useSubdivisions(divisionId, lang);
-  const s = useUnitSelect('subdivision', items, props, lang);
-  return <SearchableSelect {...strip(props)} {...s} disabled={props.disabled || divisionId === null || items.length === 0} />;
+  const subs = useSubdivisions(divisionId, lang);
+  const { filter, getOptionLabel, onChange } = props;
+  const items = useMemo(() => {
+    const visible = filter ? subs.filter(filter) : subs;
+    if (!includeCities) return visible;
+    // Cities are not subdivisions; they share the fields the select uses (id, name, aliases).
+    return sortByName([...visible, ...(getCities(divisionId, lang) as unknown as Subdivision[])], lang);
+  }, [subs, filter, includeCities, divisionId, lang]);
+  const m = messages[lang];
+  const s = useUnitSelect(
+    'subdivision',
+    items,
+    {
+      ...props,
+      filter: undefined,
+      getOptionLabel: (u, l) =>
+        isCity(u) ? m.cityOption(getName(u, l)) : getOptionLabel ? getOptionLabel(u, l) : getName(u, l),
+      onChange: onChange && ((id, item) => onChange(id, item && isCity(item) ? null : item)),
+    },
+    lang,
+  );
+  return <SearchableSelect {...strip(props)} {...own(s)} disabled={props.disabled || divisionId === null || items.length === 0} />;
 }
 
-export interface LocalitySelectProps extends UnitSelectProps<Locality> {
-  /** Parent subdivision id. Disabled while null/undefined or when no localities are listed. */
+export interface LocalitySelectProps extends Omit<UnitSelectProps<Locality>, 'onChange'> {
+  /**
+   * Parent subdivision id, or a city id ("yaounde") for the localities of the whole city, labelled
+   * with their subdivision: "Bastos (Yaoundé I)". Disabled while null/undefined.
+   */
   subdivisionId?: string | null;
   /** Placeholder shown when the subdivision has no localities in the dataset. */
   emptyPlaceholder?: string;
+  /**
+   * Let people type a place that is not in the list. When the text matches no locality, the list
+   * offers “Use "…"”; choosing it calls `onChange(null, null, text)`. The hidden input (`name`)
+   * then posts the text.
+   */
+  allowCustom?: boolean;
+  /** Controlled free text (with allowCustom). */
+  customValue?: string | null;
+  /** `custom` is the typed text when the person chose their own entry (allowCustom). */
+  onChange?: (id: string | null, item: Locality | null, custom?: string) => void;
 }
 
-/** Select a quarter or village in a subdivision. v1 covers the subdivisions of major cities. */
-export function LocalitySelect({ subdivisionId, emptyPlaceholder, ...props }: LocalitySelectProps) {
+/** Select a town, quarter or village in a subdivision (or in a whole city). */
+export function LocalitySelect({ subdivisionId, emptyPlaceholder, allowCustom, customValue, ...props }: LocalitySelectProps) {
   const lang = useLang(props.lang);
   const items = useLocalities(subdivisionId, lang);
-  const s = useUnitSelect('locality', items, props, lang);
+  const city = getCity(subdivisionId);
+  const { getOptionLabel, onChange } = props;
+  const [innerCustom, setInnerCustom] = useState<string | null>(null);
+  const custom = customValue !== undefined ? customValue : innerCustom;
+  const s = useUnitSelect(
+    'locality',
+    items,
+    {
+      ...props,
+      getOptionLabel:
+        getOptionLabel ??
+        (city ? (l, lg) => `${getName(l, lg)} (${getName(getSubdivision(l.subdivisionId)!, lg)})` : undefined),
+      onChange: (id, item) => {
+        setInnerCustom(null);
+        onChange?.(id, item);
+      },
+    },
+    lang,
+  );
+  const chooseCustom = (text: string) => {
+    s.reset();
+    setInnerCustom(text);
+    onChange?.(null, null, text);
+  };
   const empty = !!subdivisionId && items.length === 0;
+  const m = messages[lang];
   return (
     <SearchableSelect
-      {...strip(props)}
-      {...s}
-      placeholder={empty ? (emptyPlaceholder ?? messages[lang].noLocalities) : s.placeholder}
-      disabled={props.disabled || !subdivisionId || items.length === 0}
+      {...strip(props as UnitSelectProps<Locality>)}
+      {...own(s)}
+      allowCustom={allowCustom}
+      customText={s.value ? null : custom}
+      onCustom={chooseCustom}
+      customOptionLabel={m.customOption}
+      placeholder={empty && !allowCustom ? (emptyPlaceholder ?? m.noLocalities) : s.placeholder}
+      disabled={props.disabled || !subdivisionId || (items.length === 0 && !allowCustom)}
     />
   );
 }

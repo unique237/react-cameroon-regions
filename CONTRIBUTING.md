@@ -5,7 +5,7 @@ Thank you for helping! This project is only as good as its data, and Cameroon's 
 ## Ways to help
 
 1. **Report an error**: open an issue with the "Data correction or addition" template. Include a source if you can (decree, official gazette, council website, census document, news article from an official outlet).
-2. **Add localities**: in v1, only the subdivisions of the major cities have localities. Adding the quarters of your town is very welcome.
+2. **Fix or add localities**: every subdivision has the localities of the 2005 census. Quarters created since then are missing, and many names follow the census spelling. Corrections and additions for your town are very welcome.
 3. **Improve the code**: bugs, accessibility, docs, new framework packages (see [ROADMAP.md](ROADMAP.md)).
 
 ## Editing the data

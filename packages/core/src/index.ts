@@ -4,10 +4,11 @@
  * Re-exported by react-cameroon-regions (main entry and "react-cameroon-regions/core")
  * and used by express-cameroon-regions.
  */
-import { divisions, meta, regions, subdivisions } from './generated/admin';
+import { cities, divisions, meta, regions, subdivisions } from './generated/admin';
 import { localities } from './generated/localities';
 import type {
   AnyUnit,
+  City,
   Division,
   Lang,
   Level,
@@ -164,22 +165,51 @@ export function getSubdivision(id: string): Subdivision | undefined {
 // Localities
 
 /**
- * Localities (quarters, villages) of a subdivision, sorted by name. In v1 only
- * the subdivisions of major cities have localities; others return [].
+ * Localities (towns, quarters, villages, areas) of a subdivision, sorted by name. A city id
+ * ("yaounde") returns the localities of all its subdivisions. Unknown ids return [].
  */
 export function getLocalities(subdivisionId?: string | null, lang: Lang = 'en'): Locality[] {
   if (subdivisionId === undefined) return sortByName(localities, lang);
   if (!subdivisionId) return [];
-  return sortByName(groupBy('loc', localities, (l) => l.subdivisionId).get(subdivisionId) ?? [], lang);
+  const bySub = groupBy('loc', localities, (l) => l.subdivisionId);
+  const city = getCity(subdivisionId);
+  if (city) return sortByName(city.subdivisionIds.flatMap((id) => bySub.get(id) ?? []), lang);
+  return sortByName(bySub.get(subdivisionId) ?? [], lang);
 }
 
 export function getLocality(id: string): Locality | undefined {
   return localityMap().get(id) as Locality | undefined;
 }
 
-/** Whether the dataset has localities for this subdivision. */
+/** Whether the dataset has localities for this subdivision (or city). */
 export function hasLocalities(subdivisionId: string | null | undefined): boolean {
-  return !!subdivisionId && groupBy('loc', localities, (l) => l.subdivisionId).has(subdivisionId);
+  if (!subdivisionId) return false;
+  const bySub = groupBy('loc', localities, (l) => l.subdivisionId);
+  const city = getCity(subdivisionId);
+  return city ? city.subdivisionIds.some((id) => bySub.has(id)) : bySub.has(subdivisionId);
+}
+
+// ---------------------------------------------------------------------------
+// Cities (Yaoundé, Douala, … : one city, several subdivisions)
+
+let cityIndex: Map<string, City> | undefined;
+const cityMap = () => (cityIndex ??= new Map(cities.map((c) => [c.id, c])));
+
+/** Cities divided into several subdivisions, sorted by name; optionally only those of a division. */
+export function getCities(divisionId?: string | null, lang: Lang = 'en'): City[] {
+  if (divisionId === null) return [];
+  return sortByName(divisionId === undefined ? cities : cities.filter((c) => c.divisionId === divisionId), lang);
+}
+
+/** A city by id ("yaounde"). */
+export function getCity(id: string | null | undefined): City | undefined {
+  return id ? cityMap().get(id) : undefined;
+}
+
+/** The city a subdivision belongs to: getCityOf("CM002007001") → Yaoundé. */
+export function getCityOf(subdivisionId: string | null | undefined): City | undefined {
+  if (!subdivisionId) return undefined;
+  return cities.find((c) => c.subdivisionIds.includes(subdivisionId));
 }
 
 // ---------------------------------------------------------------------------
@@ -198,7 +228,10 @@ export function getAncestors(id: string): AnyUnit[] {
   return ids.map((i) => getById(i)).filter((u): u is AnyUnit => !!u);
 }
 
-/** Full cascade value for any id, e.g. to pre-fill a form from a saved subdivision id. */
+/**
+ * Full cascade value for any id, e.g. to pre-fill a form from a saved subdivision id.
+ * A city id fills `subdivisionId` with the city id.
+ */
 export function getCascadeValue(id: string | null | undefined) {
   const v = { regionId: null, divisionId: null, subdivisionId: null, localityId: null } as {
     regionId: string | null;
@@ -206,6 +239,8 @@ export function getCascadeValue(id: string | null | undefined) {
     subdivisionId: string | null;
     localityId: string | null;
   };
+  const city = getCity(id);
+  if (city) return { ...v, regionId: city.regionId, divisionId: city.divisionId, subdivisionId: city.id };
   if (!id || !getById(id)) return v;
   const level = getLevel(id);
   v.regionId = id.slice(0, 5);
@@ -217,6 +252,8 @@ export function getCascadeValue(id: string | null | undefined) {
 
 /** "Yaoundé I, Mfoundi, Centre" */
 export function formatAddress(id: string, lang: Lang = 'en', separator = ', '): string {
+  const city = getCity(id);
+  if (city) return [city, getById(city.divisionId), getById(city.regionId)].map((x) => getName(x!, lang)).join(separator);
   const u = getById(id);
   if (!u) return '';
   return [u, ...getAncestors(id).reverse()].map((x) => getName(x, lang)).join(separator);
@@ -302,4 +339,4 @@ export function toOptions(list: readonly { id: string; name: { en: string; fr: s
 }
 
 /** Raw (unsorted, frozen-by-convention) arrays, for advanced use. */
-export const data = { regions, divisions, subdivisions, localities } as const;
+export const data = { regions, divisions, subdivisions, localities, cities } as const;

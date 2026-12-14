@@ -1,10 +1,12 @@
 # react-cameroon-regions
 
 Cascading, searchable, bilingual (English / French) selects for Cameroon's administrative divisions:
-**region › division (département) › subdivision (arrondissement) › locality (quarter / village)**.
+**region › division (département) › subdivision (arrondissement) › locality (town, quarter, village)**.
 
 - All **10 regions, 58 divisions and 360 subdivisions**, with official OCHA P-codes, ISO 3166-2 codes for regions, capitals and coordinates.
-- **2,118 localities** (quarters and villages) for the subdivisions of the major cities in v1: Yaoundé, Douala, Bafoussam, Bamenda, Garoua, Maroua, Ngaoundéré, Bertoua, Ebolowa, Buea, Limbe, Kumba, Kribi, Nkongsamba, Edéa, Dschang, Kousséri, Mbalmayo, Sangmélima and Foumban.
+- **17,943 localities** (towns, quarters, villages and census areas) covering **all 360 subdivisions**, from the 2005 census.
+- **Cities split into subdivisions** (Yaoundé I–VII, Douala I–VI, …): offer "Yaoundé (whole city)" and list the quarters of the whole city, for people who do not know their arrondissement.
+- **Places not in the list**: `allowCustom` lets people type their own quarter or village.
 - Components, hooks and plain helpers. Accent-insensitive search that also knows former names and other spellings.
 - Unstyled by default, with an optional theme driven by CSS variables (light and dark).
 - Accessible combobox (WAI-ARIA), keyboard support, or native `<select>` with one prop.
@@ -77,8 +79,22 @@ The 10 regions.
 ### `SubdivisionSelect`
 `divisionId?: string | null`. `undefined` lists all 360 subdivisions; `null` disables the select.
 
+`includeCities` also offers the 14 cities split into several subdivisions, e.g. **Yaoundé (whole city)** right before Yaoundé I … VII. Choosing one calls `onChange('yaounde', null)`: pass that id to `LocalitySelect` to list the quarters of the whole city.
+
 ### `LocalitySelect`
-`subdivisionId?: string | null`. Disabled until a subdivision is chosen, and when the dataset has no localities for it yet (the placeholder says so; change it with `emptyPlaceholder`).
+`subdivisionId?: string | null`, or a city id (`'yaounde'`) to list the whole city, labelled with the subdivision: *Bastos (Yaoundé I)*. Disabled until a subdivision is chosen.
+
+Each locality has a `type`: `town` (the urban part of a commune, e.g. *Obala Ville*), `quarter` (a quarter of it), `village`, or `area` (a census grouping of villages: canton, lamidat, groupement, or *Obala Rural*).
+
+**When a place is missing**, set `allowCustom`: if what the person types matches no locality, the list offers *Use "…"*. Choosing it calls `onChange(null, null, text)`, shows the text in the field and posts it through the hidden input (`name`). Control it with `customValue`.
+
+```tsx
+<LocalitySelect
+  subdivisionId={subdivisionId}
+  allowCustom
+  onChange={(id, locality, custom) => setPlace(id ? { id } : custom ? { custom } : null)}
+/>
+```
 
 ### `CameroonCascade`
 
@@ -92,6 +108,8 @@ The 10 regions.
 | `names` | `Partial<Record<Level, string>>` | | Hidden input names for form posts. |
 | `showLabels` | `boolean` | `true` | |
 | `required`, `disabled`, `searchable` | `boolean` | | `required` never applies to the locality. |
+| `includeCities` | `boolean` | `false` | Offer "Yaoundé (whole city)" etc. With a city chosen, picking a quarter sets its real subdivision (Bastos → Yaoundé I); until then `value.subdivisionId` is the city id. |
+| `allowCustomLocality` | `boolean` | `false` | Let people type a locality that is not listed; returned as `value.customLocality` (with `localityId: null`). |
 | `className`, `classNames`, `style` | | | |
 
 ### `SearchableSelect`
@@ -134,8 +152,10 @@ getRegion('CM-LT');                  // by P-code, ISO code, slug or name ("Extr
 getDivisions('CM005');               // divisions of Littoral
 getSubdivisions('CM002007');         // Yaoundé I … VII
 getSubdivisionsOfRegion('CM007');    // all subdivisions of the North-West
-getLocalities('CM002007001');        // quarters of Yaoundé I
-hasLocalities('CM001001001');        // false (not covered yet)
+getLocalities('CM002007001');        // towns, quarters and villages of Yaoundé I
+getLocalities('yaounde');            // … of the whole city (Yaoundé I to VII)
+getCities();                         // the 14 cities split into subdivisions: Yaoundé, Douala, Bafoussam, …
+getCity('douala'); getCityOf('CM002007003'); // Douala; Yaoundé
 getById(id); getDivision(id); getSubdivision(id); getLocality(id);
 getLevel('CM002007');                // 'division'
 getAncestors('CM002007001');         // [Centre, Mfoundi]
@@ -157,7 +177,8 @@ The raw data is also shipped as JSON, one file per level, by `cameroon-regions`:
 | Region | `CM002` | Centre (ISO `CM-CE`) | 10 |
 | Division | `CM002007` | Mfoundi | 58 |
 | Subdivision | `CM002007001` | Yaoundé I | 360 |
-| Locality | `CM002007001-001` | Bastos | 2,118 (major cities) |
+| Locality | `CM002007001-001` | Bastos | 17,943 (every subdivision) |
+| City | `yaounde` | Yaoundé (Yaoundé I–VII) | 14 |
 
 Region, division and subdivision ids are the **OCHA COD-AB P-codes**, the codes used by humanitarian and statistical datasets, so you can join with other data. A child id always starts with its parent's id. Ids are stable: they are never renumbered or reused, so it is safe to store them in your database.
 
@@ -210,4 +231,4 @@ Data is split per level, so you only ship what you use (minified + gzip, React e
 
 Code: MIT. Data: derived from **OCHA COD-AB Cameroon** (Institut National de Cartographie / OCHA, CC BY-IGO 3.0) for regions, divisions, subdivisions, P-codes and centroids, and **BUCREP, 3e RGPH 2005, Répertoire actualisé des villages du Cameroun** for localities. Please keep this credit when you redistribute the data. Details: [data/SOURCES.md](https://github.com/unique237/react-cameroon-regions/blob/main/data/SOURCES.md).
 
-Found an error, or know the quarters of a town that is not covered yet? See [CONTRIBUTING.md](https://github.com/unique237/react-cameroon-regions/blob/main/CONTRIBUTING.md).
+Found an error, or a quarter or village that is missing? See [CONTRIBUTING.md](https://github.com/unique237/react-cameroon-regions/blob/main/CONTRIBUTING.md).

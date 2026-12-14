@@ -1,6 +1,6 @@
 {
   "name": "react-cameroon-regions",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Cascading, searchable, bilingual (EN/FR) selects for Cameroon's regions, divisions, subdivisions and localities. Hooks and plain helpers included.",
   "license": "MIT",
   "author": "mbame (https://github.com/unique237)",
@@ -52,7 +52,7 @@
     "prepublishOnly": "npm run typecheck && npm test && npm run build -w cameroon-regions && npm run build"
   },
   "dependencies": {
-    "cameroon-regions": "^0.1.0"
+    "cameroon-regions": "^0.2.0"
   },
   "peerDependencies": {
     "react": ">=17.0.0",

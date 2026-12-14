@@ -54,7 +54,8 @@ const T = {
     usage: 'Usage',
     stats: 'In the dataset',
     levels: { region: 'Regions', division: 'Divisions', subdivision: 'Subdivisions', locality: 'Localities' } as Record<Level, string>,
-    note: 'Localities cover the subdivisions of major cities in v1. The data is open: contributions welcome.',
+    note: 'Every subdivision has its towns, quarters and villages from the 2005 census. Missing a quarter? Type it: the select accepts free text. The data is open: corrections welcome.',
+    cities: 'Offer whole cities (Yaoundé, Douala, …)',
     nav: { demo: 'Demo', tutorial: 'Tutorial', support: 'Support' } as Record<Page, string>,
     supportLink: 'Support the project',
   },
@@ -73,7 +74,8 @@ const T = {
     usage: 'Utilisation',
     stats: 'Dans les données',
     levels: { region: 'Régions', division: 'Départements', subdivision: 'Arrondissements', locality: 'Localités' } as Record<Level, string>,
-    note: 'En v1, les localités couvrent les arrondissements des grandes villes. Les données sont ouvertes : contributions bienvenues.',
+    note: 'Chaque arrondissement a ses villes, quartiers et villages du recensement de 2005. Un quartier manque ? Saisissez-le : la liste accepte le texte libre. Les données sont ouvertes : corrections bienvenues.',
+    cities: 'Proposer les villes entières (Yaoundé, Douala, …)',
     nav: { demo: 'Démo', tutorial: 'Tutoriel', support: 'Soutenir' } as Record<Page, string>,
     supportLink: 'Soutenir le projet',
   },
@@ -97,6 +99,7 @@ export function App() {
   const [lang, setLang] = useState<Lang>('en');
   const [dark, setDark] = useState(() => window.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false);
   const [native, setNative] = useState(false);
+  const [cities, setCities] = useState(true);
   const [depth, setDepth] = useState<Level>('locality');
   const [value, setValue] = useState<CascadeValue>(EMPTY_CASCADE);
   const [query, setQuery] = useState('');
@@ -165,15 +168,29 @@ export function App() {
                 <input type="checkbox" checked={native} onChange={(e) => setNative(e.target.checked)} /> {t.native}
               </label>
               <label>
+                <input type="checkbox" checked={cities} onChange={(e) => setCities(e.target.checked)} /> {t.cities}
+              </label>
+              <label>
                 <input type="checkbox" checked={dark} onChange={(e) => setDark(e.target.checked)} /> {t.theme}
               </label>
             </div>
           </div>
-          <CameroonCascade value={value} onChange={setValue} depth={depth} searchable={!native} />
+          <CameroonCascade
+            value={value}
+            onChange={setValue}
+            depth={depth}
+            searchable={!native}
+            includeCities={cities}
+            allowCustomLocality
+          />
           <div className="out">
             <div>
               <h3>{t.address}</h3>
-              <p className="address">{deepest ? formatAddress(deepest, lang) : t.none}</p>
+              <p className="address">
+                {deepest
+                  ? [value.customLocality, formatAddress(deepest, lang)].filter(Boolean).join(', ')
+                  : t.none}
+              </p>
             </div>
             <div>
               <h3>{t.value}</h3>
@@ -222,7 +239,7 @@ export function App() {
             <ul className="stats">
               {(Object.keys(t.levels) as Level[]).map((l) => (
                 <li key={l}>
-                  <strong>{meta.counts[`${l === 'locality' ? 'localitie' : l}s` as keyof typeof meta.counts].toLocaleString(lang)}</strong>
+                  <strong>{meta.counts[`${l === 'locality' ? 'localitie' : l}s` as 'regions'].toLocaleString(lang)}</strong>
                   <span>{t.levels[l]}</span>
                 </li>
               ))}

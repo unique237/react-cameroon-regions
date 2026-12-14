@@ -24,6 +24,11 @@ const DATASETS = {
   divisions: { id: /^CM\d{6}$/, slug: true, refs: { regionId: 'regions' } },
   subdivisions: { id: /^CM\d{9}$/, slug: true, refs: { divisionId: 'divisions', regionId: 'regions' } },
   localities: { id: /^CM\d{9}-\d{3,}$/, slug: false, refs: { subdivisionId: 'subdivisions' } },
+  cities: {
+    id: /^[a-z0-9]+(-[a-z0-9]+)*$/,
+    slug: false,
+    refs: { regionId: 'regions', divisionId: 'divisions', subdivisionIds: 'subdivisions' },
+  },
 };
 
 // Expected official totals (update when the State creates or merges units).
@@ -165,6 +170,16 @@ for (const l of data.localities) {
   const key = l.subdivisionId + ':' + norm(l.name.fr ?? '');
   if (perSub.has(key)) err(`localities/${l.id}: same name as ${perSub.get(key)} in the same subdivision`);
   perSub.set(key, l.id);
+}
+// A city's subdivisions belong to its division, and a subdivision belongs to one city at most.
+const inCity = new Map();
+for (const c of data.cities) {
+  if (index.divisions.get(c.divisionId)?.regionId !== c.regionId) err(`cities/${c.id}: regionId does not match its division`);
+  for (const id of c.subdivisionIds ?? []) {
+    if (index.subdivisions.get(id)?.divisionId !== c.divisionId) err(`cities/${c.id}: ${id} is not in division ${c.divisionId}`);
+    if (inCity.has(id)) err(`cities/${c.id}: ${id} is already in city ${inCity.get(id)}`);
+    inCity.set(id, c.id);
+  }
 }
 // Every division has at least one subdivision, every region at least one division.
 const withSubs = new Set(data.subdivisions.map((s) => s.divisionId));

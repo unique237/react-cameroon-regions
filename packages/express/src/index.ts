@@ -16,6 +16,8 @@ import {
   getDivision,
   getDivisions,
   getLevel,
+  getCities,
+  getCity,
   getLocalities,
   getLocality,
   getName,
@@ -80,7 +82,7 @@ function param(req: Request, name: string): string | undefined {
 }
 
 /** Each unit in a response carries `label`: its name in the requested language. */
-const withLabel = <T extends AnyUnit>(unit: T, lang: Lang) => ({ ...unit, label: getName(unit, lang) });
+const withLabel = <T extends { name: { en: string; fr: string } }>(unit: T, lang: Lang) => ({ ...unit, label: getName(unit, lang) });
 
 /** A single unit also carries `path`: the names of its parents, outermost first. */
 const detailed = <T extends AnyUnit>(unit: T, lang: Lang) => ({
@@ -203,6 +205,22 @@ export function cameroonRegions(options: CameroonRegionsOptions = {}): Router {
   get('/subdivisions/:id', (req, lang) => detailed(subdivisionOr404(String(req.params.id)), lang));
   get('/subdivisions/:id/localities', (req, lang) =>
     getLocalities(subdivisionOr404(String(req.params.id)).id, lang).map((l) => withLabel(l, lang)),
+  );
+
+  // Cities divided into several subdivisions (Yaoundé, Douala, …)
+  const cityOr404 = (id: string) => {
+    const c = getCity(id);
+    if (!c) throw notFound(`No city with id "${id}". Cities: ${getCities().map((x) => x.id).join(', ')}`);
+    return c;
+  };
+  get('/cities', (_req, lang) => getCities(undefined, lang).map((c) => withLabel(c, lang)));
+  get('/cities/:id', (req, lang) => {
+    const c = cityOr404(String(req.params.id));
+    const path = [getRegion(c.regionId)!, getDivision(c.divisionId)!].map((u) => getName(u, lang));
+    return { ...withLabel(c, lang), path };
+  });
+  get('/cities/:id/localities', (req, lang) =>
+    getLocalities(cityOr404(String(req.params.id)).id, lang).map((l) => withLabel(l, lang)),
   );
 
   // Localities

@@ -2,6 +2,7 @@
   "json.schemas": [
     { "fileMatch": ["/data/regions.json"], "url": "./data/schema/regions.schema.json" },
     { "fileMatch": ["/data/divisions.json"], "url": "./data/schema/divisions.schema.json" },
+    { "fileMatch": ["/data/cities.json"], "url": "./data/schema/cities.schema.json" },
     { "fileMatch": ["/data/subdivisions.json"], "url": "./data/schema/subdivisions.schema.json" },
     { "fileMatch": ["/data/localities.json"], "url": "./data/schema/localities.schema.json" }
   ]

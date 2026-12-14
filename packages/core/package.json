@@ -1,6 +1,6 @@
 {
   "name": "cameroon-regions",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Cameroon's 10 regions, 58 divisions, 360 subdivisions and their localities, in English and French. Framework-free lookups, search and the raw JSON data.",
   "license": "MIT",
   "author": "mbame (https://github.com/unique237)",
@@ -31,7 +31,10 @@
     "./data/*.json": "./dist/data/*.json",
     "./package.json": "./package.json"
   },
-  "files": ["dist", "README.md", "LICENSE"],
+  "bin": {
+    "cameroon-regions": "./bin/cameroon-regions.mjs"
+  },
+  "files": ["dist", "bin", "README.md", "LICENSE"],
   "scripts": {
     "generate": "node scripts/generate-data.mjs",
     "prebuild": "npm run generate",

@@ -13,6 +13,7 @@ const regions = read('regions');
 const divisions = read('divisions');
 const subdivisions = read('subdivisions');
 const localities = read('localities');
+const cities = read('cities');
 
 const out = join(root, 'src', 'generated');
 mkdirSync(out, { recursive: true });
@@ -28,15 +29,62 @@ const meta = { dataVersion: m.dataVersion, updated: m.updated, counts: m.counts,
 writeFileSync(
   join(out, 'admin.ts'),
   header +
-    "import type { Region, Division, Subdivision, DatasetMeta } from '../types';\n\n" +
+    "import type { Region, Division, Subdivision, City, DatasetMeta } from '../types';\n\n" +
     `export const meta: DatasetMeta = ${JSON.stringify(meta, null, 2)};\n\n` +
     emit('regions', 'Region', regions) +
     emit('divisions', 'Division', divisions) +
-    emit('subdivisions', 'Subdivision', subdivisions),
+    emit('subdivisions', 'Subdivision', subdivisions) +
+    emit('cities', 'City', cities),
 );
-// Localities are the bulk of the data, so they get their own module (and chunk).
+// Localities are the bulk of the data (18k entries), so they get their own module (and chunk), packed:
+// one string per subdivision, "<type><name>|<type><name>|…", entries numbered 001, 002, … in order.
+// Their ids, subdivisionId and English name (same as French) are rebuilt when the module loads.
+// That is ~4x smaller than the plain objects. Entries that do not fit the pattern (other fields,
+// an English name of their own, a gap in the numbering) are stored whole in `extra`; after such an
+// entry, the rest of that subdivision goes to `extra` too, so the numbering stays implicit.
+const TYPE_CODE = { town: 't', quarter: 'q', village: 'v', area: 'a' };
+const packed = {};
+const extra = [];
+const next = {};
+for (const l of localities) {
+  const sub = l.subdivisionId;
+  const n = Number(l.id.slice(l.id.lastIndexOf('-') + 1));
+  const simple =
+    Object.keys(l).every((k) => ['id', 'subdivisionId', 'name', 'type'].includes(k)) &&
+    l.name.en === l.name.fr &&
+    !l.name.fr.includes('|') &&
+    (l.type === undefined || TYPE_CODE[l.type]) &&
+    l.id === `${sub}-${String(n).padStart(3, '0')}` &&
+    n === (next[sub] ?? 1);
+  if (simple) {
+    packed[sub] = (packed[sub] ? packed[sub] + '|' : '') + (l.type ? TYPE_CODE[l.type] : '-') + l.name.fr;
+    next[sub] = n + 1;
+  } else {
+    extra.push(l);
+  }
+}
 writeFileSync(
   join(out, 'localities.ts'),
-  header + "import type { Locality } from '../types';\n\n" + emit('localities', 'Locality', localities),
+  header +
+    "import type { Locality } from '../types';\n\n" +
+    "const TYPES: Record<string, Locality['type']> = { t: 'town', q: 'quarter', v: 'village', a: 'area' };\n\n" +
+    'function unpack(packed: Record<string, string>, extra: Locality[]): readonly Locality[] {\n' +
+    '  const out: Locality[] = [];\n' +
+    '  for (const subdivisionId in packed) {\n' +
+    "    const entries = packed[subdivisionId].split('|');\n" +
+    '    for (let i = 0; i < entries.length; i++) {\n' +
+    '      const name = entries[i].slice(1);\n' +
+    "      const l: Locality = { id: subdivisionId + '-' + String(i + 1).padStart(3, '0'), subdivisionId, name: { en: name, fr: name } };\n" +
+    '      const type = TYPES[entries[i][0]];\n' +
+    '      if (type) l.type = type;\n' +
+    '      out.push(l);\n' +
+    '    }\n' +
+    '  }\n' +
+    '  return out.concat(extra);\n' +
+    '}\n\n' +
+    'export const localities: readonly Locality[] = /*#__PURE__*/ unpack(\n' +
+    `  /*#__PURE__*/ JSON.parse(${JSON.stringify(JSON.stringify(packed))}),\n` +
+    `  /*#__PURE__*/ JSON.parse(${JSON.stringify(JSON.stringify(extra))}),\n` +
+    ');\n',
 );
-console.log('generated src/generated/{admin,localities}.ts', meta.counts);
+console.log('generated src/generated/{admin,localities}.ts', meta.counts, extra.length ? `(${extra.length} unpacked localities)` : '');
