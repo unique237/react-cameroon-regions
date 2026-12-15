@@ -11,6 +11,8 @@ export interface Messages {
   customOption: (text: string) => string;
   /** Label of a city option in SubdivisionSelect with includeCities. */
   cityOption: (name: string) => string;
+  /** LanguageSelect. */
+  language: { label: string; placeholder: string };
 }
 
 export const messages: Record<Lang, Messages> = {
@@ -28,6 +30,7 @@ export const messages: Record<Lang, Messages> = {
     toggle: 'Show options',
     customOption: (text) => `Use “${text}”`,
     cityOption: (name) => `${name} (whole city)`,
+    language: { label: 'Language', placeholder: 'Select a language' },
   },
   fr: {
     label: { region: 'Région', division: 'Département', subdivision: 'Arrondissement', locality: 'Quartier / village' },
@@ -43,5 +46,6 @@ export const messages: Record<Lang, Messages> = {
     toggle: 'Afficher les options',
     customOption: (text) => `Utiliser « ${text} »`,
     cityOption: (name) => `${name} (toute la ville)`,
+    language: { label: 'Langue', placeholder: 'Choisir une langue' },
   },
 };

@@ -1,5 +1,13 @@
 import { useState, type ReactNode } from 'react';
-import { CameroonCascade, DivisionSelect, EMPTY_CASCADE, RegionSelect, type CascadeValue, type Lang } from 'react-cameroon-regions';
+import {
+  CameroonCascade,
+  DivisionSelect,
+  EMPTY_CASCADE,
+  LanguageSelect,
+  RegionSelect,
+  type CascadeValue,
+  type Lang,
+} from 'react-cameroon-regions';
 
 type Text = { en: ReactNode; fr: ReactNode };
 
@@ -26,6 +34,16 @@ function CityPreview() {
     <>
       <CameroonCascade value={value} onChange={setValue} includeCities allowCustomLocality />
       <pre className="preview-out">{JSON.stringify(value)}</pre>
+    </>
+  );
+}
+
+function LanguagePreview() {
+  const [value, setValue] = useState<string | null>(null);
+  return (
+    <>
+      <LanguageSelect scope="cameroon" value={value} onChange={setValue} display="both" />
+      <pre className="preview-out">{JSON.stringify({ language: value })}</pre>
     </>
   );
 }
@@ -151,6 +169,39 @@ export function ProfileForm({ savedId, onSave }: { savedId?: string; onSave: (id
   allowCustomLocality  // not listed? value.customLocality = "what they typed"
 />`,
     preview: CityPreview,
+  },
+  {
+    title: { en: 'A language dropdown', fr: 'Une liste de langues' },
+    body: {
+      en: (
+        <>
+          <code>LanguageSelect</code> lists about 600 languages in alphabetical order: every language of Cameroon
+          (Ewondo, Bulu, Duala, Basaa, Ghomálá', Fulfulde, …), the widely spoken African languages and the world
+          languages. Narrow it with <code>scope</code> (<code>"cameroon"</code>, <code>"africa"</code>,{' '}
+          <code>"world"</code>) or <code>country</code>. It returns the ISO 639-3 code (<code>"ewo"</code>), the
+          standard way to store a language.
+        </>
+      ),
+      fr: (
+        <>
+          <code>LanguageSelect</code> propose environ 600 langues par ordre alphabétique : toutes les langues du
+          Cameroun (éwondo, boulou, douala, bassa, ghomálá', fulfulde, …), les langues africaines les plus parlées et
+          les langues du monde. Limitez-la avec <code>scope</code> (<code>"cameroon"</code>, <code>"africa"</code>,{' '}
+          <code>"world"</code>) ou <code>country</code>. Elle renvoie le code ISO 639-3 (<code>"ewo"</code>), la façon
+          standard d'enregistrer une langue.
+        </>
+      ),
+    },
+    code: `import { LanguageSelect } from 'react-cameroon-regions';
+
+<LanguageSelect
+  scope="cameroon"           // or "africa", "world", ['cameroon', 'world']; default: all
+  display="both"             // "Swahili (Kiswahili)"
+  preferred={['fra', 'eng']} // shown first
+  allowCustom                // a language that is not listed? onChange(null, null, text)
+  onChange={(code, language) => save(code)} // "ewo"
+/>`,
+    preview: LanguagePreview,
   },
   {
     title: { en: 'Use the selects one by one', fr: 'Utiliser les listes séparément' },

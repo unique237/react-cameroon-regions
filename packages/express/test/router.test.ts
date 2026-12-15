@@ -246,3 +246,33 @@ describe('cities', () => {
     await request(app).get('/api/cities/paris').expect(404);
   });
 });
+
+describe('languages', () => {
+  it('lists languages by scope and country, sorted in the requested language', async () => {
+    const cm = await request(app).get('/api/languages?scope=cameroon&lang=fr').expect(200);
+    const labels = cm.body.data.map((l: { label: string }) => l.label);
+    expect(labels.length).toBeGreaterThan(280);
+    expect(labels).toContain('Éwondo');
+    expect(labels).toEqual([...labels].sort(new Intl.Collator('fr', { sensitivity: 'base' }).compare));
+    const world = await request(app).get('/api/languages?scope=world').expect(200);
+    expect(world.body.data).toHaveLength(184);
+    const ng = await request(app).get('/api/languages?country=NG').expect(200);
+    expect(ng.body.data.every((l: { countries: string[] }) => l.countries.includes('NG'))).toBe(true);
+  });
+
+  it('searches with q and returns one language by code or name', async () => {
+    const found = await request(app).get('/api/languages?q=ghomala&limit=3').expect(200);
+    expect(found.body.data[0].id).toBe('bbj');
+    expect(found.body.data.length).toBeLessThanOrEqual(3);
+    const sw = await request(app).get('/api/languages/sw?lang=fr').expect(200);
+    expect(sw.body.data).toMatchObject({ id: 'swa', label: 'Swahili', nativeName: 'Kiswahili' });
+    await request(app).get('/api/languages/Boulou').expect(200);
+    await request(app).get('/api/languages/xyz').expect(404);
+  });
+
+  it('rejects bad parameters', async () => {
+    await request(app).get('/api/languages?scope=europe').expect(400);
+    await request(app).get('/api/languages?country=CMR').expect(400);
+    await request(app).get('/api/languages?q=a&limit=0').expect(400);
+  });
+});

@@ -116,6 +116,29 @@ Each locality has a `type`: `town` (the urban part of a commune, e.g. *Obala Vil
 The accessible combobox used by every select, exported for your own option lists:
 `<SearchableSelect options={[{ value, label, keywords? }]} value={…} onChange={…} />`.
 
+### `LanguageSelect`
+A language dropdown, independent of the cascade: about 600 languages in alphabetical order (in the display language). Every language of Cameroon (Ewondo, Bulu, Duala, Basaa, Ghomálá', Fulfulde, Cameroon Pidgin, …) plus English and French, the widely spoken African languages, and the ISO 639-1 world languages. People can type a name in English, French or the language itself (`kiswahili`), or a code.
+
+```tsx
+<LanguageSelect
+  scope="cameroon"            // 'cameroon' | 'africa' | 'world' | an array of them; default: all
+  display="both"              // 'name' (default) | 'native' | 'both' → "Swahili (Kiswahili)"
+  preferred={['fra', 'eng']}  // shown first
+  allowCustom                 // not listed? onChange(null, null, "what they typed")
+  onChange={(code, language) => save(code)} // ISO 639-3: "ewo", "bum", "fra"
+/>
+```
+
+| Prop | Type | |
+| --- | --- | --- |
+| `value` / `defaultValue` | `string \| null` | ISO 639-3 code; ISO 639-1 codes and tags (`"fr"`, `"fr-CM"`) work too. |
+| `onChange` | `(code, language, custom?) => void` | Always reports the ISO 639-3 code. |
+| `scope` | `LanguageScope \| LanguageScope[]` | Which lists to show. |
+| `country` | `string` | Only languages spoken in this country (`"CM"`, `"NG"`). |
+| `display` | `'name' \| 'native' \| 'both'` | Option labels. |
+| `preferred` | `string[]` | Codes shown first, in order. |
+| `filter`, `getOptionLabel`, `lang`, `allowCustom`, `customValue` | | As on the other selects. |
+
 ### `CameroonRegionsProvider`
 Sets the default language for everything below it, which makes an EN/FR toggle a one-liner:
 
@@ -133,6 +156,7 @@ useDivisions(regionId?, lang?)       // Division[]
 useSubdivisions(divisionId?, lang?)  // Subdivision[]
 useLocalities(subdivisionId?, lang?) // Locality[]
 useCameroonSearch(query, { levels?, lang?, limit?, within? }) // SearchResult[]
+useLanguages({ scope?, country?, lang? }) // Language[] sorted by name
 useCascade({ value?, defaultValue?, onChange?, lang? })
 // → { value, setRegion, setDivision, setSubdivision, setLocality, setFromId, reset,
 //     regions, divisions, subdivisions, localities }
@@ -225,10 +249,11 @@ Data is split per level, so you only ship what you use (minified + gzip, React e
 | `getRegions` from `/core` | < 1 kB |
 | `RegionSelect` | ~4 kB |
 | `DivisionSelect` + `SubdivisionSelect` | ~17 kB |
-| `CameroonCascade` (all levels, incl. localities) | ~46 kB |
+| `CameroonCascade` (all levels, incl. localities) | ~100 kB |
+| `LanguageSelect` (no locality data) | ~23 kB |
 
 ## Data sources and licence
 
-Code: MIT. Data: derived from **OCHA COD-AB Cameroon** (Institut National de Cartographie / OCHA, CC BY-IGO 3.0) for regions, divisions, subdivisions, P-codes and centroids, and **BUCREP, 3e RGPH 2005, Répertoire actualisé des villages du Cameroun** for localities. Please keep this credit when you redistribute the data. Details: [data/SOURCES.md](https://github.com/unique237/react-cameroon-regions/blob/main/data/SOURCES.md).
+Code: MIT. Data: derived from **OCHA COD-AB Cameroon** (Institut National de Cartographie / OCHA, CC BY-IGO 3.0) for regions, divisions, subdivisions, P-codes and centroids, and **BUCREP, 3e RGPH 2005, Répertoire actualisé des villages du Cameroun** for localities. Languages: **Glottolog** (CC BY 4.0), **ISO 639-3** (SIL International), **Unicode CLDR** and **Wikidata** (CC0). Please keep this credit when you redistribute the data. Details: [data/SOURCES.md](https://github.com/unique237/react-cameroon-regions/blob/main/data/SOURCES.md).
 
 Found an error, or a quarter or village that is missing? See [CONTRIBUTING.md](https://github.com/unique237/react-cameroon-regions/blob/main/CONTRIBUTING.md).

@@ -45,6 +45,8 @@ All are `GET` and accept `?lang=en|fr` (default `en`). `lang` sets each unit's `
 | `/cities/:id/localities` | Localities of the whole city |
 | `/localities/:id` | One locality (`CM002007001-001`) |
 | `/search?q=&level=&limit=&within=` | Search across both languages and alternative spellings. `level`: comma-separated `region,division,subdivision,locality`; `limit`: 1–100, default 20; `within`: a region, division or subdivision id |
+| `/languages?scope=&country=&q=&limit=` | Languages sorted by name: every language of Cameroon, widely spoken African languages, ISO 639-1 world languages. `scope`: comma-separated `cameroon,africa,world`; `country`: ISO 3166-1 alpha-2; `q`: search (then ranked, `limit` 1–100, default 20) |
+| `/languages/:id` | One language, by ISO 639-3 code (`ewo`), ISO 639-1 code (`fr`), tag (`fr-CM`) or name (`Boulou`) |
 | `/meta` | Data version, counts, sources and licences |
 | `/openapi.json` | OpenAPI 3.1 description of all of the above |
 
@@ -95,4 +97,4 @@ For CORS rules beyond a single origin, leave `cors` off and put the [`cors`](htt
 
 ## Data sources and licence
 
-Code: MIT. Data: derived from **OCHA COD-AB Cameroon** (Institut National de Cartographie / OCHA, CC BY-IGO 3.0) for regions, divisions, subdivisions, P-codes and centroids, and **BUCREP, 3e RGPH 2005, Répertoire actualisé des villages du Cameroun** for localities. The `/meta` endpoint and the OpenAPI document repeat this credit; please keep it visible when you expose the API publicly. Details: [data/SOURCES.md](https://github.com/unique237/react-cameroon-regions/blob/main/data/SOURCES.md).
+Code: MIT. Data: derived from **OCHA COD-AB Cameroon** (Institut National de Cartographie / OCHA, CC BY-IGO 3.0) for regions, divisions, subdivisions, P-codes and centroids, and **BUCREP, 3e RGPH 2005, Répertoire actualisé des villages du Cameroun** for localities. Languages: **Glottolog** (CC BY 4.0), **ISO 639-3** (SIL International), **Unicode CLDR** and **Wikidata** (CC0). The `/meta` endpoint and the OpenAPI document repeat this credit; please keep it visible when you expose the API publicly. Details: [data/SOURCES.md](https://github.com/unique237/react-cameroon-regions/blob/main/data/SOURCES.md).

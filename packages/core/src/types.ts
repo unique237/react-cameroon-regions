@@ -77,6 +77,30 @@ export interface City {
   aliases?: string[];
 }
 
+/** The lists a language belongs to. */
+export type LanguageScope = 'cameroon' | 'africa' | 'world';
+
+/**
+ * A language. Independent of the administrative units. `id` is the ISO 639-3 code ("ewo" Ewondo,
+ * "eng" English), permanent. `scopes`: "cameroon" = spoken in Cameroon (its ~300 languages plus the
+ * official English and French), "africa" = African languages (all of Cameroon's and the widely spoken
+ * ones), "world" = the ISO 639-1 languages.
+ */
+export interface Language {
+  id: string;
+  /** ISO 639-1 code when there is one ("en", "sw"). */
+  iso6391?: string;
+  name: LocalizedName;
+  /** The language's own name for itself (Kiswahili, Ɓàsàa), when known and different from `name.en`. */
+  nativeName?: string;
+  scopes: LanguageScope[];
+  /** ISO 3166-1 alpha-2 codes of the countries where it is a first language. */
+  countries?: string[];
+  /** Glottolog id: https://glottolog.org/resource/languoid/id/<glottocode> */
+  glottocode?: string;
+  aliases?: string[];
+}
+
 export type Level = 'region' | 'division' | 'subdivision' | 'locality';
 
 export type AnyUnit = Region | Division | Subdivision | Locality;
@@ -91,7 +115,7 @@ export interface DataSource {
 export interface DatasetMeta {
   dataVersion: string;
   updated: string;
-  counts: { regions: number; divisions: number; subdivisions: number; localities: number; cities?: number };
+  counts: { regions: number; divisions: number; subdivisions: number; localities: number; cities?: number; languages?: number };
   sources: DataSource[];
 }
 

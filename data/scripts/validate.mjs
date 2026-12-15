@@ -29,6 +29,8 @@ const DATASETS = {
     slug: false,
     refs: { regionId: 'regions', divisionId: 'divisions', subdivisionIds: 'subdivisions' },
   },
+  // Independent of the hierarchy. Ids are ISO 639-3 codes.
+  languages: { id: /^[a-z]{3}$/, slug: false, refs: {} },
 };
 
 // Expected official totals (update when the State creates or merges units).
@@ -181,6 +183,30 @@ for (const c of data.cities) {
     inCity.set(id, c.id);
   }
 }
+// Languages: codes, scopes and unique names (a dropdown must not show the same label twice).
+const SCOPES = ['cameroon', 'africa', 'world'];
+const langNames = { en: new Map(), fr: new Map() };
+const iso1 = new Map();
+for (const l of data.languages) {
+  const where = `languages/${l.id}`;
+  if (l.iso6391 !== undefined && !/^[a-z]{2}$/.test(l.iso6391)) err(`${where}: bad iso6391`);
+  if (l.iso6391) {
+    if (iso1.has(l.iso6391)) err(`${where}: iso6391 ${l.iso6391} already used by ${iso1.get(l.iso6391)}`);
+    iso1.set(l.iso6391, l.id);
+  }
+  if (!Array.isArray(l.scopes) || !l.scopes.length || l.scopes.some((x) => !SCOPES.includes(x)) || new Set(l.scopes).size !== l.scopes.length)
+    err(`${where}: scopes must be a non-empty subset of ${SCOPES.join(', ')}`);
+  if (l.scopes?.includes('world') !== !!l.iso6391) err(`${where}: "world" is for the languages with an ISO 639-1 code`);
+  if (l.countries !== undefined && (!Array.isArray(l.countries) || l.countries.some((c) => !/^[A-Z]{2}$/.test(c))))
+    err(`${where}: countries must be ISO 3166-1 alpha-2 codes`);
+  if (l.nativeName !== undefined && (typeof l.nativeName !== 'string' || !l.nativeName.trim())) err(`${where}: empty nativeName`);
+  for (const lang of ['en', 'fr']) {
+    const k = norm(l.name[lang]);
+    if (langNames[lang].has(k)) err(`${where}: name.${lang} "${l.name[lang]}" is also used by ${langNames[lang].get(k)}`);
+    langNames[lang].set(k, l.id);
+  }
+}
+
 // Every division has at least one subdivision, every region at least one division.
 const withSubs = new Set(data.subdivisions.map((s) => s.divisionId));
 const withDivs = new Set(data.divisions.map((d) => d.regionId));

@@ -5,14 +5,14 @@ Guidance for developers working in this repository.
 ## What this project is
 
 Open-source developer tools for Cameroon's administrative divisions, in the spirit of `react-country-state-city`:
-**region (10) › division / département (58) › subdivision / arrondissement (360) › locality (town / quarter / village / area)**, plus cities split into subdivisions (Yaoundé I–VII, …), bilingual EN/FR.
+**region (10) › division / département (58) › subdivision / arrondissement (360) › locality (town / quarter / village / area)**, plus cities split into subdivisions (Yaoundé I–VII, …), bilingual EN/FR. Also an independent language list (`data/languages.json`, ~600: every language of Cameroon, major African languages, ISO 639-1 world languages).
 
-npm packages (v0.1 published on npm; v0.2 ready in the repo):
+npm packages (v0.2 published on npm; v0.3, languages, ready in the repo):
 - `cameroon-regions` (`packages/core`): framework-free helpers, types and the raw JSON. The others depend on it.
 - `react-cameroon-regions` (`packages/react`): components and hooks. `react-cameroon-regions/core` re-exports `cameroon-regions`.
 - `express-cameroon-regions` (`packages/express`): Express 4/5 router (REST API + OpenAPI).
 
-Next, in this order: a Python package (PyPI), a Java package (Maven Central). All of them must reuse the files in `data/`; never fork the data.
+Next, after the v0.3 npm release, in this order: a Python package (PyPI), a Java package (Maven Central). All of them must reuse the files in `data/`; never fork the data.
 
 The maintainer (James, [@unique237](https://github.com/unique237) on GitHub, `mbame` on npm) owns the GitHub repository and publishes releases. Support: Mobile Money details on the demo's Support page (`demo/src/supportConfig.ts`).
 
@@ -38,7 +38,7 @@ Node 20.19+ (CI tests 20 and 22). Tooling versions are pinned to majors that wor
 ```
 data/                         THE source of truth, one JSON array per file (see data/README.md)
   meta.json                   dataVersion, updated, sources, counts per file
-  regions.json divisions.json subdivisions.json localities.json
+  regions.json divisions.json subdivisions.json localities.json cities.json languages.json
   schema/*.schema.json        one JSON Schema per file + common.schema.json
   scripts/validate.mjs        integrity checks, zero dependencies; DATASETS registry; totals 10/58/360 asserted
   scripts/build_from_sources.py  one-off provenance script for v1 (do not use for edits)
@@ -98,7 +98,7 @@ demo/                         Vite app (hash tabs: #/ demo, #/tutorial, #/suppor
 
 1. ~~Shared core package~~ done (`packages/core`, `cameroon-regions`).
 2. ~~Express~~ done (`packages/express`). Possible follow-ups: `Accept-Language` fallback for `lang`, slug lookup for divisions/subdivisions, a small standalone server/Docker image.
-3. **Python** (`packages/python`, PyPI `cameroon-regions`): pure-Python API mirroring core (`get_regions(lang)`, `get_divisions(region_id)`, `search(...)`), dataclasses, `data/*.json` bundled as package data, pytest, optional Django/FastAPI helpers later. Build with hatchling.
+3. **Python** (`packages/python`, PyPI `cameroon-regions`): pure-Python API mirroring core (`get_regions(lang)`, `get_divisions(region_id)`, `search(...)`, `get_languages(scope=...)`), dataclasses, `data/*.json` bundled as package data, pytest, optional Django/FastAPI helpers later. Build with hatchling.
 4. **Java** (`packages/java`, Maven Central `io.github.<owner>:cameroon-regions`): Java 17, records for the model, Jackson-free JSON loading (or Jackson as an optional dependency), JUnit 5. Spring Boot starter later.
 5. Each non-npm package: a copy/sync step for `data/*.json` that CI verifies (fail if a copy differs), its own tag prefix and publish workflow.
 
@@ -108,6 +108,7 @@ demo/                         Vite app (hash tabs: #/ demo, #/tutorial, #/suppor
 
 - Tribes / ethnic groups as an independent dataset (`data/tribes.json`), see data/README.md. Needs a citable source and licence.
 - ~~More localities~~ done in 0.2: 17,943 localities for all 360 subdivisions from the BUCREP 2005 PDF (`extract_bucrep_pdf.py` + `import_bucrep_localities.mjs`, idempotent, keeps ids). Shipped packed (see `generate-data.mjs`), ~100 kB gzipped in LocalitySelect. The 2005 population per locality is in the extraction output and could become a field.
+- ~~Languages~~ done in 0.3: `languages.json` (595, ISO 639-3 ids, `scopes` cameroon/africa/world) from Glottolog + ISO 639-3 + CLDR + Wikidata (`build_languages.mjs`, idempotent, sources in gitignored `sources/languages/`). Follow-ups: native names for more Cameroonian languages, speaker review of French names, link languages to regions (Glottolog coordinates), a multi-select (`LanguageSelect multiple`).
 - Locality coordinates are not set yet (`type` is: town / quarter / village / area).
 - Review the BUCREP locality spellings with local contributors (they are converted from UPPER CASE census lists).
 - Watch for administrative changes (new arrondissements by decree) and update with a source.

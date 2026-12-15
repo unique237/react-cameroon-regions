@@ -1,4 +1,8 @@
 import {
+  getLanguage,
+  getLanguageLabel,
+  getLanguages,
+  searchLanguages,
   data,
   formatAddress,
   getAncestors,
@@ -245,5 +249,57 @@ describe('cities', () => {
   it('works with getCascadeValue and formatAddress', () => {
     expect(getCascadeValue('yaounde')).toEqual({ regionId: 'CM002', divisionId: 'CM002007', subdivisionId: 'yaounde', localityId: null });
     expect(formatAddress('douala', 'fr')).toBe('Douala, Wouri, Littoral');
+  });
+});
+
+describe('languages', () => {
+  it('lists Cameroonian, African and world languages, sorted by name', () => {
+    const all = getLanguages();
+    expect(all.length).toBeGreaterThan(550);
+    const cm = getLanguages({ scope: 'cameroon' });
+    expect(cm.length).toBeGreaterThan(280);
+    for (const id of ['ewo', 'bum', 'dua', 'bas', 'bbj', 'fub', 'wes', 'eng', 'fra']) expect(cm.some((l) => l.id === id)).toBe(true);
+    expect(getLanguages({ scope: 'world' })).toHaveLength(184);
+    const fr = getLanguages({ lang: 'fr', scope: 'cameroon' }).map((l) => l.name.fr);
+    expect(fr).toEqual([...fr].sort(new Intl.Collator('fr', { sensitivity: 'base' }).compare));
+  });
+
+  it('filters by several scopes and by country', () => {
+    const africa = getLanguages({ scope: 'africa' });
+    expect(africa.some((l) => l.id === 'yor')).toBe(true);
+    expect(africa.some((l) => l.id === 'eng')).toBe(false);
+    const both = getLanguages({ scope: ['cameroon', 'world'] });
+    expect(both.some((l) => l.id === 'deu') && both.some((l) => l.id === 'ewo')).toBe(true);
+    const ng = getLanguages({ country: 'ng' });
+    expect(ng.every((l) => l.countries?.includes('NG'))).toBe(true);
+    expect(ng.some((l) => l.id === 'hau')).toBe(true);
+  });
+
+  it('finds a language by code, language tag or name', () => {
+    expect(getLanguage('ewo')?.name.fr).toBe('Éwondo');
+    expect(getLanguage('sw')?.id).toBe('swa');
+    expect(getLanguage('fr-CM')?.id).toBe('fra');
+    expect(getLanguage('Boulou')?.id).toBe('bum');
+    expect(getLanguage('Kiswahili')?.id).toBe('swa');
+    expect(getLanguage('ga')?.name.en).toBe('Irish');
+    expect(getLanguage('Ga')?.id).toBe('gaa');
+    expect(getLanguage('xx-unknown')).toBeUndefined();
+    expect(getLanguage(null)).toBeUndefined();
+  });
+
+  it('builds labels with the native name', () => {
+    const sw = getLanguage('sw')!;
+    expect(getLanguageLabel(sw)).toBe('Swahili');
+    expect(getLanguageLabel(sw, 'en', 'native')).toBe('Kiswahili');
+    expect(getLanguageLabel(sw, 'fr', 'both')).toBe('Swahili (Kiswahili)');
+    expect(getLanguageLabel(getLanguage('ewo')!, 'en', 'both')).toBe('Ewondo');
+  });
+
+  it('searches names, aliases and codes without accents', () => {
+    expect(searchLanguages('ghomala')[0].id).toBe('bbj');
+    expect(searchLanguages('ewondo')[0].id).toBe('ewo');
+    expect(searchLanguages('yor')[0].id).toBe('yor');
+    expect(searchLanguages('arab', { scope: 'cameroon' }).map((l) => l.id)).toContain('shu');
+    expect(searchLanguages('  ')).toEqual([]);
   });
 });

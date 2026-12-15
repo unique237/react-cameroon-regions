@@ -1,10 +1,25 @@
 {
   "name": "cameroon-regions",
-  "version": "0.2.0",
-  "description": "Cameroon's 10 regions, 58 divisions, 360 subdivisions and their localities, in English and French. Framework-free lookups, search and the raw JSON data.",
+  "version": "0.3.0",
+  "description": "Cameroon's 10 regions, 58 divisions, 360 subdivisions and their localities, plus ~600 languages (every language of Cameroon, major African and world languages), in English and French. Framework-free lookups, search and the raw JSON data.",
   "license": "MIT",
   "author": "mbame (https://github.com/unique237)",
-  "keywords": ["cameroon", "cameroun", "regions", "divisions", "subdivisions", "arrondissements", "departements", "address", "geography", "p-code"],
+  "keywords": [
+    "cameroon",
+    "cameroun",
+    "regions",
+    "divisions",
+    "subdivisions",
+    "arrondissements",
+    "departements",
+    "address",
+    "geography",
+    "p-code",
+    "languages",
+    "langues",
+    "african-languages",
+    "iso-639"
+  ],
   "homepage": "https://github.com/unique237/react-cameroon-regions/tree/main/packages/core#readme",
   "repository": {
     "type": "git",
@@ -32,9 +47,14 @@
     "./package.json": "./package.json"
   },
   "bin": {
-    "cameroon-regions": "./bin/cameroon-regions.mjs"
+    "cameroon-regions": "bin/cameroon-regions.mjs"
   },
-  "files": ["dist", "bin", "README.md", "LICENSE"],
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "generate": "node scripts/generate-data.mjs",
     "prebuild": "npm run generate",

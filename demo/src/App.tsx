@@ -12,6 +12,7 @@ import {
 } from 'react-cameroon-regions';
 import { SupportBanner, SupportPage } from './Support';
 import { TutorialPage } from './Tutorial';
+import { LanguageDemo } from './LanguageDemo';
 
 type Page = 'demo' | 'tutorial' | 'support';
 
@@ -56,6 +57,7 @@ const T = {
     levels: { region: 'Regions', division: 'Divisions', subdivision: 'Subdivisions', locality: 'Localities' } as Record<Level, string>,
     note: 'Every subdivision has its towns, quarters and villages from the 2005 census. Missing a quarter? Type it: the select accepts free text. The data is open: corrections welcome.',
     cities: 'Offer whole cities (Yaoundé, Douala, …)',
+    languages: 'Languages',
     nav: { demo: 'Demo', tutorial: 'Tutorial', support: 'Support' } as Record<Page, string>,
     supportLink: 'Support the project',
   },
@@ -76,6 +78,7 @@ const T = {
     levels: { region: 'Régions', division: 'Départements', subdivision: 'Arrondissements', locality: 'Localités' } as Record<Level, string>,
     note: 'Chaque arrondissement a ses villes, quartiers et villages du recensement de 2005. Un quartier manque ? Saisissez-le : la liste accepte le texte libre. Les données sont ouvertes : corrections bienvenues.',
     cities: 'Proposer les villes entières (Yaoundé, Douala, …)',
+    languages: 'Langues',
     nav: { demo: 'Démo', tutorial: 'Tutoriel', support: 'Soutenir' } as Record<Page, string>,
     supportLink: 'Soutenir le projet',
   },
@@ -227,6 +230,8 @@ export function App() {
           )}
         </section>
 
+        <LanguageDemo lang={lang} native={native} />
+
         <section className="grid">
           <div className="card">
             <h2>{t.install}</h2>
@@ -243,6 +248,10 @@ export function App() {
                   <span>{t.levels[l]}</span>
                 </li>
               ))}
+              <li>
+                <strong>{(meta.counts.languages ?? 0).toLocaleString(lang)}</strong>
+                <span>{t.languages}</span>
+              </li>
             </ul>
             <p className="note">{t.note}</p>
           </div>
@@ -251,7 +260,7 @@ export function App() {
         )}
 
         <footer>
-          MIT · Data: OCHA COD-AB Cameroon (CC BY-IGO 3.0), BUCREP RGPH 2005 · v{meta.dataVersion} ({meta.updated}) ·{' '}
+          MIT · Data: OCHA COD-AB Cameroon (CC BY-IGO 3.0), BUCREP RGPH 2005; languages: Glottolog (CC BY 4.0), ISO 639-3 (SIL), Unicode CLDR, Wikidata · v{meta.dataVersion} ({meta.updated}) ·{' '}
           <a href="https://github.com/unique237/react-cameroon-regions" target="_blank" rel="noreferrer">
             GitHub
           </a>{' '}

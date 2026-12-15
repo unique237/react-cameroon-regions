@@ -2,24 +2,26 @@
 
 Open data and developer tools for Cameroon's administrative divisions:
 **10 regions › 58 divisions (départements) › 360 subdivisions (arrondissements) › localities (towns, quarters and villages)**, in English and French.
+Plus an independent **language list**: every language of Cameroon (Ewondo, Bulu, Duala, Basaa, Ghomálá', Fulfulde, …), the widely spoken African languages and the world languages, ~600 in all.
 
 | Package | Status | Install |
 | --- | --- | --- |
-| [`cameroon-regions`](packages/core) (framework-free data + helpers, npm) | v0.2 | `npm install cameroon-regions` |
-| [`react-cameroon-regions`](packages/react) | v0.2 | `npm install react-cameroon-regions` |
-| [`express-cameroon-regions`](packages/express) (REST API router, OpenAPI) | v0.2 | `npm install express-cameroon-regions` |
+| [`cameroon-regions`](packages/core) (framework-free data + helpers, npm) | v0.3 | `npm install cameroon-regions` |
+| [`react-cameroon-regions`](packages/react) | v0.3 | `npm install react-cameroon-regions` |
+| [`express-cameroon-regions`](packages/express) (REST API router, OpenAPI) | v0.3 | `npm install express-cameroon-regions` |
 | `cameroon-regions` for Python (PyPI) | planned | |
 | `cameroon-regions` for Java (Maven Central) | planned | |
 
-All packages are generated from one canonical dataset in [`data/`](data): `regions.json`, `divisions.json`, `subdivisions.json`, `localities.json` and `meta.json`.
+All packages are generated from one canonical dataset in [`data/`](data): `regions.json`, `divisions.json`, `subdivisions.json`, `localities.json`, `cities.json`, `languages.json` and `meta.json`.
 
 **[Live demo](https://unique237.github.io/react-cameroon-regions/)**
 
 ```tsx
-import { CameroonCascade } from 'react-cameroon-regions';
+import { CameroonCascade, LanguageSelect } from 'react-cameroon-regions';
 import 'react-cameroon-regions/theme.css';
 
 <CameroonCascade lang="fr" onChange={(value) => console.log(value)} />;
+<LanguageSelect scope="cameroon" onChange={(code) => console.log(code)} />; // "ewo", "bum", "dua", …
 ```
 
 Full React documentation: [packages/react/README.md](packages/react/README.md).

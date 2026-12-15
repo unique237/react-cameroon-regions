@@ -1,10 +1,26 @@
 {
   "name": "react-cameroon-regions",
-  "version": "0.2.0",
-  "description": "Cascading, searchable, bilingual (EN/FR) selects for Cameroon's regions, divisions, subdivisions and localities. Hooks and plain helpers included.",
+  "version": "0.3.0",
+  "description": "Cascading, searchable, bilingual (EN/FR) selects for Cameroon's regions, divisions, subdivisions and localities, and a language select with every Cameroonian language plus major African and world languages. Hooks and plain helpers included.",
   "license": "MIT",
   "author": "mbame (https://github.com/unique237)",
-  "keywords": ["cameroon", "cameroun", "regions", "divisions", "subdivisions", "arrondissements", "departements", "react", "select", "address", "form"],
+  "keywords": [
+    "cameroon",
+    "cameroun",
+    "regions",
+    "divisions",
+    "subdivisions",
+    "arrondissements",
+    "departements",
+    "react",
+    "select",
+    "address",
+    "form",
+    "languages",
+    "langues",
+    "african-languages",
+    "iso-639"
+  ],
   "homepage": "https://github.com/unique237/react-cameroon-regions#readme",
   "repository": {
     "type": "git",
@@ -13,7 +29,9 @@
   },
   "bugs": "https://github.com/unique237/react-cameroon-regions/issues",
   "type": "module",
-  "sideEffects": ["*.css"],
+  "sideEffects": [
+    "*.css"
+  ],
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -41,7 +59,11 @@
     "./theme.css": "./dist/theme.css",
     "./package.json": "./package.json"
   },
-  "files": ["dist", "README.md", "LICENSE"],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "tsup && node scripts/copy-assets.mjs",
     "pretest": "npm run generate -w cameroon-regions",
@@ -52,7 +74,7 @@
     "prepublishOnly": "npm run typecheck && npm test && npm run build -w cameroon-regions && npm run build"
   },
   "dependencies": {
-    "cameroon-regions": "^0.2.0"
+    "cameroon-regions": "^0.3.0"
   },
   "peerDependencies": {
     "react": ">=17.0.0",

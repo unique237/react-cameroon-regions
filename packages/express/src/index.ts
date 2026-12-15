@@ -6,7 +6,8 @@
  *   import { cameroonRegions } from 'express-cameroon-regions';
  *   app.use('/api/cameroon', cameroonRegions());
  *
- * Data: OCHA COD-AB Cameroon (CC BY-IGO 3.0) and BUCREP RGPH 2005, see data/SOURCES.md.
+ * Data: OCHA COD-AB Cameroon (CC BY-IGO 3.0), BUCREP RGPH 2005, and for languages Glottolog (CC BY 4.0),
+ * ISO 639-3 (SIL), Unicode CLDR and Wikidata; see data/SOURCES.md.
  */
 import { createHash } from 'node:crypto';
 import express from 'express';
@@ -18,6 +19,9 @@ import {
   getLevel,
   getCities,
   getCity,
+  getLanguage,
+  getLanguageLabel,
+  getLanguages,
   getLocalities,
   getLocality,
   getName,
@@ -28,8 +32,11 @@ import {
   getSubdivisionsOfRegion,
   meta,
   search,
+  searchLanguages,
   type AnyUnit,
   type Lang,
+  type Language,
+  type LanguageScope,
   type Level,
 } from 'cameroon-regions';
 import { openApiDocument } from './openapi';
@@ -59,6 +66,7 @@ export interface CameroonRegionsOptions {
 
 const LANGS: readonly Lang[] = ['en', 'fr'];
 const LEVELS: readonly Level[] = ['region', 'division', 'subdivision', 'locality'];
+const SCOPES: readonly LanguageScope[] = ['cameroon', 'africa', 'world'];
 
 /** Thrown inside handlers; turned into a JSON error response. */
 class HttpError extends Error {
@@ -98,7 +106,8 @@ const detailed = <T extends AnyUnit>(unit: T, lang: Lang) => ({
  * /regions, /regions/:id, /regions/:id/divisions, /regions/:id/subdivisions,
  * /divisions, /divisions/:id, /divisions/:id/subdivisions,
  * /subdivisions, /subdivisions/:id, /subdivisions/:id/localities,
- * /localities/:id, /search?q=&level=&limit=&within=, /meta, /openapi.json
+ * /localities/:id, /search?q=&level=&limit=&within=,
+ * /languages?scope=&country=&q=&limit=, /languages/:id, /meta, /openapi.json
  */
 export function cameroonRegions(options: CameroonRegionsOptions = {}): Router {
   const {
@@ -267,6 +276,38 @@ export function cameroonRegions(options: CameroonRegionsOptions = {}): Router {
       score: r.score,
       item: r.item,
     }));
+  });
+
+  // Languages (independent of the administrative units)
+  const limitOf = (req: Request, fallback: number) => {
+    const v = param(req, 'limit');
+    if (v === undefined) return fallback;
+    const n = Number(v);
+    if (!Number.isInteger(n) || n < 1 || n > maxSearchLimit) throw badRequest(`limit must be an integer between 1 and ${maxSearchLimit}`);
+    return n;
+  };
+  const withLanguageLabel = (l: Language, lang: Lang) => ({ ...l, label: getLanguageLabel(l, lang) });
+  get('/languages', (req, lang) => {
+    let scope: LanguageScope[] | undefined;
+    const scopeParam = param(req, 'scope');
+    if (scopeParam) {
+      scope = scopeParam.split(',').map((s) => s.trim()) as LanguageScope[];
+      const bad = scope.find((s) => !SCOPES.includes(s));
+      if (bad) throw badRequest(`scope must be a comma-separated list of ${SCOPES.join(', ')} (got "${bad}")`);
+    }
+    const country = param(req, 'country') || undefined;
+    if (country !== undefined && !/^[a-z]{2}$/i.test(country)) throw badRequest('country must be an ISO 3166-1 alpha-2 code (e.g. CM)');
+    const q = param(req, 'q')?.trim();
+    const list = q
+      ? searchLanguages(q, { lang, scope, country, limit: limitOf(req, 20) })
+      : getLanguages({ lang, scope, country });
+    return list.map((l) => withLanguageLabel(l, lang));
+  });
+  get('/languages/:id', (req, lang) => {
+    const key = String(req.params.id);
+    const l = getLanguage(key);
+    if (!l) throw notFound(`No language "${key}". Use an ISO 639-3 code (ewo), ISO 639-1 code (fr) or a name.`);
+    return withLanguageLabel(l, lang);
   });
 
   // Dataset information and API description

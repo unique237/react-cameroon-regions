@@ -1,7 +1,7 @@
 {
   "$schema": "./schema/meta.schema.json",
-  "dataVersion": "1.1.0",
-  "updated": "2026-12-14",
+  "dataVersion": "1.2.0",
+  "updated": "2026-12-15",
   "country": {
     "iso": "CM",
     "name": {
@@ -9,7 +9,7 @@
       "fr": "Cameroun"
     }
   },
-  "idScheme": "Regions, divisions and subdivisions use OCHA COD-AB P-codes (CMrrr, CMrrrddd, CMrrrdddsss). Localities use <subdivisionId>-<nnn>. IDs are stable and never reused.",
+  "idScheme": "Regions, divisions and subdivisions use OCHA COD-AB P-codes (CMrrr, CMrrrddd, CMrrrdddsss). Localities use <subdivisionId>-<nnn>. IDs are stable and never reused. Languages use ISO 639-3 codes.",
   "sources": [
     {
       "name": "OCHA COD-AB Cameroon (Institut National de Cartographie / OCHA)",
@@ -24,6 +24,24 @@
       "url": "https://ireda.ceped.org/"
     },
     {
+      "name": "Glottolog (Hammarström, Forkel, Haspelmath, Bank), glottolog-cldf",
+      "use": "Languages: which languages are spoken in Cameroon and in Africa, countries, Glottocodes",
+      "license": "CC BY 4.0",
+      "url": "https://glottolog.org/"
+    },
+    {
+      "name": "ISO 639-3 code tables (SIL International, registration authority)",
+      "use": "Language codes (ISO 639-3 and 639-1), reference names, living status, macrolanguages",
+      "license": "Free use under the SIL terms of use",
+      "url": "https://iso639-3.sil.org/"
+    },
+    {
+      "name": "Unicode CLDR and Wikidata",
+      "use": "English, French and native language names; speaker counts used to pick widely spoken African languages",
+      "license": "Unicode License v3 (CLDR), CC0 (Wikidata)",
+      "url": "https://cldr.unicode.org/"
+    },
+    {
       "name": "cameroon-locations (MIT), used as the machine-readable intermediate for the OCHA data",
       "use": "Extraction of the OCHA P-codes and names (v1)",
       "license": "MIT",
@@ -35,6 +53,7 @@
     "divisions": 58,
     "subdivisions": 360,
     "localities": 17943,
-    "cities": 14
+    "cities": 14,
+    "languages": 595
   }
 }

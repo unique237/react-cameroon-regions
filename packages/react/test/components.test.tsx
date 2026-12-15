@@ -5,6 +5,8 @@ import {
   CameroonCascade,
   CameroonRegionsProvider,
   DivisionSelect,
+  LanguageSelect,
+  useLanguages,
   LocalitySelect,
   RegionSelect,
   SubdivisionSelect,
@@ -292,5 +294,56 @@ describe('hooks', () => {
     expect(result.current.subdivisions.map((s) => s.name.fr)).toContain('Bafia');
     act(() => result.current.reset());
     expect(result.current.value.regionId).toBeNull();
+  });
+});
+
+describe('LanguageSelect', () => {
+  it('lists Cameroonian languages alphabetically in the display language', async () => {
+    const user = userEvent.setup();
+    render(<LanguageSelect scope="cameroon" lang="fr" />);
+    expect(screen.getByRole('combobox')).toHaveAccessibleName('Langue');
+    await user.click(screen.getByRole('combobox'));
+    const labels = options();
+    expect(labels.length).toBeGreaterThan(280);
+    expect(labels).toEqual([...labels].sort(new Intl.Collator('fr', { sensitivity: 'base' }).compare));
+    expect(labels).toContain('Éwondo');
+    expect(labels).toContain('Anglais');
+  });
+
+  it('finds a language by its other names and codes, and reports the ISO 639-3 code', async () => {
+    const user = userEvent.setup();
+    const onChange = vi.fn();
+    render(<LanguageSelect onChange={onChange} display="both" />);
+    const input = screen.getByRole('combobox');
+    await user.click(input);
+    await user.type(input, 'kiswahili');
+    expect(options()[0]).toBe('Swahili (Kiswahili)');
+    await user.keyboard('{Enter}');
+    expect(onChange).toHaveBeenCalledWith('swa', expect.objectContaining({ iso6391: 'sw' }));
+    await user.clear(input);
+    await user.type(input, 'boulou');
+    expect(options()[0]).toBe('Bulu');
+  });
+
+  it('accepts ISO 639-1 values, shows preferred languages first and allows free text', async () => {
+    const user = userEvent.setup();
+    const onChange = vi.fn();
+    const { rerender } = render(<LanguageSelect value="fr" preferred={['fra', 'eng']} allowCustom onChange={onChange} />);
+    const input = screen.getByRole('combobox');
+    expect(input).toHaveValue('French');
+    rerender(<LanguageSelect value={null} preferred={['fra', 'eng']} allowCustom onChange={onChange} />);
+    await user.click(input);
+    expect(options().slice(0, 2)).toEqual(['French', 'English']);
+    await user.type(input, 'Camfranglais');
+    await user.keyboard('{End}{Enter}');
+    expect(onChange).toHaveBeenLastCalledWith(null, null, 'Camfranglais');
+  });
+
+  it('useLanguages filters by scope and country', () => {
+    const { result } = renderHook(() => useLanguages({ scope: 'world', lang: 'fr' }));
+    expect(result.current).toHaveLength(184);
+    expect(result.current[0].name.fr).toBe('Abkhaze');
+    const ng = renderHook(() => useLanguages({ country: 'NG' })).result.current;
+    expect(ng.some((l) => l.id === 'yor')).toBe(true);
   });
 });

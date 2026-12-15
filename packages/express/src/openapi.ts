@@ -106,7 +106,7 @@ export function openApiDocument(options: OpenApiOptions = {}) {
         'Region, division and subdivision ids are OCHA COD-AB P-codes; a child id starts with its parent id. Ids are permanent.\n\n' +
         'Data sources (keep this credit when you redistribute the data):\n' +
         credit,
-      license: { name: 'Code: MIT. Data: CC BY-IGO 3.0 (OCHA COD-AB) and BUCREP RGPH 2005, see data/SOURCES.md.' },
+      license: { name: 'Code: MIT. Data: CC BY-IGO 3.0 (OCHA COD-AB), BUCREP RGPH 2005, CC BY 4.0 (Glottolog) and the other sources in data/SOURCES.md.' },
     },
     servers: [{ url: serverUrl }],
     tags: [
@@ -116,6 +116,7 @@ export function openApiDocument(options: OpenApiOptions = {}) {
       { name: 'Cities' },
       { name: 'Localities' },
       { name: 'Search' },
+      { name: 'Languages' },
       { name: 'Dataset' },
     ],
     paths: {
@@ -168,6 +169,34 @@ export function openApiDocument(options: OpenApiOptions = {}) {
           responses: { 200: json(listOf('SearchResult')), 304: notModified, 400: error('Invalid parameter') },
         },
       },
+      '/languages': {
+        get: {
+          summary: 'Languages, sorted by name: every language of Cameroon, widely spoken African languages and the ISO 639-1 world languages',
+          tags: ['Languages'],
+          parameters: [
+            {
+              name: 'scope',
+              in: 'query',
+              description: 'Comma-separated lists: cameroon, africa, world. Default: all languages.',
+              schema: { type: 'string' },
+              example: 'cameroon',
+            },
+            { name: 'country', in: 'query', description: 'ISO 3166-1 alpha-2 country code', schema: { type: 'string' }, example: 'CM' },
+            { name: 'q', in: 'query', description: 'Search names, native names, aliases and codes; results are then ranked', schema: { type: 'string' } },
+            {
+              name: 'limit',
+              in: 'query',
+              description: 'Maximum results when q is set',
+              schema: { type: 'integer', minimum: 1, maximum: maxSearchLimit, default: 20 },
+            },
+            langParam,
+          ],
+          responses: { 200: json(listOf('Language')), 304: notModified, 400: error('Invalid parameter') },
+        },
+      },
+      '/languages/{id}': itemOp('One language, by ISO 639-3 code, ISO 639-1 code or name', 'Language', 'Languages', [
+        idParam('ISO 639-3 code (ewo), ISO 639-1 code (fr), language tag (fr-CM) or name', 'ewo'),
+      ]),
       '/meta': {
         get: {
           summary: 'Dataset version, counts and sources',
@@ -223,6 +252,21 @@ export function openApiDocument(options: OpenApiOptions = {}) {
           subdivisionId: { type: 'string' },
           type: { type: 'string', enum: ['quarter', 'village', 'town', 'area'] },
         }),
+        Language: {
+          type: 'object',
+          required: ['id', 'name', 'label', 'scopes'],
+          properties: {
+            id: { type: 'string', pattern: '^[a-z]{3}$', description: 'ISO 639-3 code', examples: ['ewo'] },
+            iso6391: { type: 'string', description: 'ISO 639-1 code, when there is one', examples: ['sw'] },
+            name,
+            label: { type: 'string', description: 'Name in the requested language' },
+            nativeName: { type: 'string', description: 'The language’s own name', examples: ['Kiswahili'] },
+            scopes: { type: 'array', items: { type: 'string', enum: ['cameroon', 'africa', 'world'] } },
+            countries: { type: 'array', items: { type: 'string' }, description: 'ISO 3166-1 alpha-2 codes', examples: [['CM']] },
+            glottocode: { type: 'string', examples: ['ewon1239'] },
+            aliases: { type: 'array', items: { type: 'string' } },
+          },
+        },
         SearchResult: {
           type: 'object',
           required: ['level', 'id', 'label', 'path', 'score', 'item'],

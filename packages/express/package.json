@@ -1,10 +1,26 @@
 {
   "name": "express-cameroon-regions",
-  "version": "0.2.0",
-  "description": "Express router serving Cameroon's regions, divisions, subdivisions and localities as a bilingual (EN/FR) REST API, with search, caching headers and an OpenAPI document.",
+  "version": "0.3.0",
+  "description": "Express router serving Cameroon's regions, divisions, subdivisions, localities and ~600 languages as a bilingual (EN/FR) REST API, with search, caching headers and an OpenAPI document.",
   "license": "MIT",
   "author": "mbame (https://github.com/unique237)",
-  "keywords": ["cameroon", "cameroun", "regions", "divisions", "subdivisions", "arrondissements", "express", "router", "rest", "api", "openapi"],
+  "keywords": [
+    "cameroon",
+    "cameroun",
+    "regions",
+    "divisions",
+    "subdivisions",
+    "arrondissements",
+    "express",
+    "router",
+    "rest",
+    "api",
+    "openapi",
+    "languages",
+    "langues",
+    "african-languages",
+    "iso-639"
+  ],
   "homepage": "https://github.com/unique237/react-cameroon-regions/tree/main/packages/express#readme",
   "repository": {
     "type": "git",
@@ -30,7 +46,11 @@
     },
     "./package.json": "./package.json"
   },
-  "files": ["dist", "README.md", "LICENSE"],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "engines": {
     "node": ">=20.19"
   },
@@ -43,7 +63,7 @@
     "prepublishOnly": "npm run typecheck && npm test && npm run build -w cameroon-regions && npm run build"
   },
   "dependencies": {
-    "cameroon-regions": "^0.2.0"
+    "cameroon-regions": "^0.3.0"
   },
   "peerDependencies": {
     "express": "^4.21.0 || ^5.0.0"

@@ -6,11 +6,14 @@
  */
 import { cities, divisions, meta, regions, subdivisions } from './generated/admin';
 import { localities } from './generated/localities';
+import { languages } from './generated/languages';
 import type {
   AnyUnit,
   City,
   Division,
   Lang,
+  Language,
+  LanguageScope,
   Level,
   Locality,
   Region,
@@ -327,6 +330,88 @@ export function search(query: string, options: SearchOptions = {}): SearchResult
 }
 
 // ---------------------------------------------------------------------------
+// Languages (independent of the administrative units)
+
+export interface LanguageOptions {
+  /** Display language, for sorting. Default "en". */
+  lang?: Lang;
+  /** Only languages in this list (or in any of these lists). Default: all of them. */
+  scope?: LanguageScope | LanguageScope[];
+  /** Only languages spoken in this country (ISO 3166-1 alpha-2, e.g. "NG"). */
+  country?: string;
+}
+
+function inScope(l: Language, scope: LanguageOptions['scope'], country?: string): boolean {
+  if (scope && !(Array.isArray(scope) ? scope : [scope]).some((s) => l.scopes.includes(s))) return false;
+  if (country && !l.countries?.includes(country.toUpperCase())) return false;
+  return true;
+}
+
+/**
+ * Languages, sorted by name in `lang`: getLanguages({ scope: 'cameroon' }) → Abar, Afade, Aghem, …
+ * About 600 in all: every language of Cameroon, widely spoken African languages, the ISO 639-1 world languages.
+ */
+export function getLanguages(options: LanguageOptions = {}): Language[] {
+  const { lang = 'en', scope, country } = options;
+  return sortByName(scope || country ? languages.filter((l) => inScope(l, scope, country)) : languages, lang);
+}
+
+let languageIndex: Map<string, Language> | undefined;
+const languageMap = () => {
+  if (!languageIndex) {
+    languageIndex = new Map();
+    for (const l of languages) {
+      languageIndex.set(l.id, l);
+      if (l.iso6391) languageIndex.set(l.iso6391, l);
+    }
+  }
+  return languageIndex;
+};
+
+/**
+ * A language by ISO 639-3 code ("ewo"), ISO 639-1 code ("sw"), language tag ("fr-CM") or name in
+ * English, French or its own language ("Boulou", "Kiswahili").
+ */
+export function getLanguage(key: string | null | undefined): Language | undefined {
+  if (!key) return undefined;
+  const byCode = () => languageMap().get(key.toLowerCase().split(/[-_]/)[0]);
+  const byName = () => {
+    const k = normalize(key);
+    return languages.find((l) => [l.name.en, l.name.fr, l.nativeName, ...(l.aliases ?? [])].some((n) => n && normalize(n) === k));
+  };
+  // "ga" is Irish (a code), "Ga" the language of Accra (a name).
+  return /^[a-z]{2,3}([-_]|$)/.test(key) ? (byCode() ?? byName()) : (byName() ?? byCode());
+}
+
+/**
+ * Label for a language: "name" (default) → "Swahili", "native" → "Kiswahili",
+ * "both" → "Swahili (Kiswahili)". Falls back to the name when the native name is unknown or the same.
+ */
+export function getLanguageLabel(language: Language, lang: Lang = 'en', display: 'name' | 'native' | 'both' = 'name'): string {
+  const name = getName(language, lang);
+  const native = language.nativeName;
+  if (display === 'name' || !native || normalize(native) === normalize(name)) return name;
+  return display === 'native' ? native : `${name} (${native})`;
+}
+
+/** Accent-insensitive language search over names, native names, aliases and codes, best matches first. */
+export function searchLanguages(query: string, options: LanguageOptions & { limit?: number } = {}): Language[] {
+  const { lang = 'en', scope, country, limit = 20 } = options;
+  const q = normalize(query);
+  if (!q) return [];
+  const scored: { l: Language; score: number }[] = [];
+  for (const l of languages) {
+    if (!inScope(l, scope, country)) continue;
+    let best = l.id === q || l.iso6391 === q ? 90 : 0;
+    for (const n of [l.name.en, l.name.fr, l.nativeName, ...(l.aliases ?? [])]) if (n) best = Math.max(best, matchScore(q, n));
+    if (best) scored.push({ l, score: best });
+  }
+  const c = collator(lang);
+  scored.sort((a, b) => b.score - a.score || c.compare(getName(a.l, lang), getName(b.l, lang)));
+  return scored.slice(0, limit).map((s) => s.l);
+}
+
+// ---------------------------------------------------------------------------
 // Options for any select library (react-select, MUI, Headless UI, native <select>...)
 
 export interface Option {
@@ -339,4 +424,4 @@ export function toOptions(list: readonly { id: string; name: { en: string; fr: s
 }
 
 /** Raw (unsorted, frozen-by-convention) arrays, for advanced use. */
-export const data = { regions, divisions, subdivisions, localities, cities } as const;
+export const data = { regions, divisions, subdivisions, localities, cities, languages } as const;

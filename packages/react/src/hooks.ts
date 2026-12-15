@@ -2,6 +2,8 @@ import { useCallback, useMemo, useRef, useState } from 'react';
 import {
   getCascadeValue,
   getDivisions,
+  getLanguages,
+  type LanguageOptions,
   getLocalities,
   getRegions,
   getSubdivisions,
@@ -9,12 +11,24 @@ import {
   type SearchOptions,
 } from 'cameroon-regions';
 import { useLang } from './context';
-import type { CascadeValue, Division, Lang, Level, Locality, Region, SearchResult, Subdivision } from 'cameroon-regions';
+import type { CascadeValue, Division, Lang, Language, Level, Locality, Region, SearchResult, Subdivision } from 'cameroon-regions';
 
 /** All regions, sorted in the active language. */
 export function useRegions(lang?: Lang): Region[] {
   const l = useLang(lang);
   return useMemo(() => getRegions(l), [l]);
+}
+
+/**
+ * Languages, sorted in the active language: useLanguages({ scope: 'cameroon' }).
+ * Pass a stable `scope` (a string, or an array kept in a constant or useMemo).
+ */
+export function useLanguages(options: LanguageOptions = {}): Language[] {
+  const l = useLang(options.lang);
+  const { scope, country } = options;
+  const key = Array.isArray(scope) ? scope.join(',') : scope;
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  return useMemo(() => getLanguages({ lang: l, scope, country }), [l, key, country]);
 }
 
 /** Divisions of a region. `undefined` returns all divisions; `null` returns []. */

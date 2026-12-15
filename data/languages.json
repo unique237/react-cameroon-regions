@@ -1,0 +1,10567 @@
+[
+  {
+    "id": "mij",
+    "name": {
+      "en": "Abar",
+      "fr": "Mungbam"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "abar1238"
+  },
+  {
+    "id": "abk",
+    "iso6391": "ab",
+    "name": {
+      "en": "Abkhazian",
+      "fr": "Abkhaze"
+    },
+    "nativeName": "Аԥсуа бызшәа",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "GE",
+      "RU",
+      "TR"
+    ],
+    "glottocode": "abkh1244",
+    "aliases": [
+      "Abkhaz"
+    ]
+  },
+  {
+    "id": "abo",
+    "name": {
+      "en": "Abon",
+      "fr": "Abon"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "abon1238"
+  },
+  {
+    "id": "abr",
+    "name": {
+      "en": "Abron",
+      "fr": "Bono"
+    },
+    "nativeName": "Twi",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "CI",
+      "GH"
+    ],
+    "glottocode": "abro1238"
+  },
+  {
+    "id": "ach",
+    "name": {
+      "en": "Acoli",
+      "fr": "Acoli"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "SS",
+      "UG"
+    ],
+    "glottocode": "acol1236",
+    "aliases": [
+      "Acholi"
+    ]
+  },
+  {
+    "id": "fub",
+    "name": {
+      "en": "Adamawa Fulfulde",
+      "fr": "Peul de l'Adamaoua"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "ER",
+      "ET",
+      "NG",
+      "SD",
+      "TD"
+    ],
+    "glottocode": "adam1253",
+    "aliases": [
+      "Adamaua-Fulfulde"
+    ]
+  },
+  {
+    "id": "ada",
+    "name": {
+      "en": "Adangme",
+      "fr": "Adangme"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "GH"
+    ],
+    "glottocode": "adan1247",
+    "aliases": [
+      "Dangme"
+    ]
+  },
+  {
+    "id": "aal",
+    "name": {
+      "en": "Afade",
+      "fr": "Afade"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "afad1236"
+  },
+  {
+    "id": "aar",
+    "iso6391": "aa",
+    "name": {
+      "en": "Afar",
+      "fr": "Afar"
+    },
+    "nativeName": "'Afar Af",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "DJ",
+      "ER",
+      "ET"
+    ],
+    "glottocode": "afar1241"
+  },
+  {
+    "id": "afr",
+    "iso6391": "af",
+    "name": {
+      "en": "Afrikaans",
+      "fr": "Afrikaans"
+    },
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "BW",
+      "MZ",
+      "NA",
+      "ZA",
+      "ZM",
+      "ZW"
+    ],
+    "glottocode": "afri1274"
+  },
+  {
+    "id": "agq",
+    "name": {
+      "en": "Aghem",
+      "fr": "Aghem"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "aghe1239"
+  },
+  {
+    "id": "ajg",
+    "name": {
+      "en": "Aja",
+      "fr": "Aja-gbe"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "BJ",
+      "TG"
+    ],
+    "glottocode": "ajab1235",
+    "aliases": [
+      "Aja (Benin)",
+      "Adja"
+    ]
+  },
+  {
+    "id": "muc",
+    "name": {
+      "en": "Ajumbu",
+      "fr": "Ajumbu"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mbuu1238",
+    "aliases": [
+      "Mbu'"
+    ]
+  },
+  {
+    "id": "aka",
+    "iso6391": "ak",
+    "name": {
+      "en": "Akan",
+      "fr": "Akan"
+    },
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "GH",
+      "TG"
+    ],
+    "glottocode": "akan1250"
+  },
+  {
+    "id": "bss",
+    "name": {
+      "en": "Akoose",
+      "fr": "Akoose"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "akoo1248",
+    "aliases": [
+      "Kose"
+    ]
+  },
+  {
+    "id": "aku",
+    "name": {
+      "en": "Akum",
+      "fr": "Akum"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "akum1238"
+  },
+  {
+    "id": "sqi",
+    "iso6391": "sq",
+    "name": {
+      "en": "Albanian",
+      "fr": "Albanais"
+    },
+    "nativeName": "Shqip",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AL",
+      "BG",
+      "GR",
+      "IT",
+      "ME",
+      "MK",
+      "RO",
+      "RS"
+    ]
+  },
+  {
+    "id": "arq",
+    "name": {
+      "en": "Algerian Arabic",
+      "fr": "Arabe algérien"
+    },
+    "nativeName": "الجزائرية",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "DZ",
+      "MA",
+      "TN"
+    ],
+    "glottocode": "alge1239"
+  },
+  {
+    "id": "ael",
+    "name": {
+      "en": "Ambele",
+      "fr": "Ambele"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "ambe1247"
+  },
+  {
+    "id": "amh",
+    "iso6391": "am",
+    "name": {
+      "en": "Amharic",
+      "fr": "Amharique"
+    },
+    "nativeName": "አማርኛ",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "DJ",
+      "ET"
+    ],
+    "glottocode": "amha1245"
+  },
+  {
+    "id": "ara",
+    "iso6391": "ar",
+    "name": {
+      "en": "Arabic",
+      "fr": "Arabe"
+    },
+    "nativeName": "العربية",
+    "scopes": [
+      "cameroon",
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "AE",
+      "AF",
+      "BH",
+      "CF",
+      "CM",
+      "CY",
+      "DJ",
+      "DZ",
+      "EG",
+      "EH",
+      "ER",
+      "ET",
+      "IL",
+      "IQ",
+      "IR",
+      "JO",
+      "KM",
+      "KW",
+      "LB",
+      "LY",
+      "MA",
+      "NE",
+      "NG",
+      "OM",
+      "PS",
+      "QA",
+      "SA",
+      "SD",
+      "SO",
+      "SS",
+      "SY",
+      "TD",
+      "TJ",
+      "TN",
+      "TR",
+      "TZ",
+      "UZ",
+      "YE"
+    ]
+  },
+  {
+    "id": "arg",
+    "iso6391": "an",
+    "name": {
+      "en": "Aragonese",
+      "fr": "Aragonais"
+    },
+    "nativeName": "Aragonés",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "ES",
+      "FR"
+    ],
+    "glottocode": "arag1245"
+  },
+  {
+    "id": "hye",
+    "iso6391": "hy",
+    "name": {
+      "en": "Armenian",
+      "fr": "Arménien"
+    },
+    "nativeName": "Հայերեն",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AM",
+      "AZ",
+      "GE",
+      "IR",
+      "SY",
+      "TR"
+    ],
+    "glottocode": "nucl1235",
+    "aliases": [
+      "Eastern Armenian"
+    ]
+  },
+  {
+    "id": "asm",
+    "iso6391": "as",
+    "name": {
+      "en": "Assamese",
+      "fr": "Assamais"
+    },
+    "nativeName": "অসমীয়া",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BD",
+      "BT",
+      "IN"
+    ],
+    "glottocode": "assa1263"
+  },
+  {
+    "id": "ato",
+    "name": {
+      "en": "Atong",
+      "fr": "Atong"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "aton1242",
+    "aliases": [
+      "Atong (Cameroon)"
+    ]
+  },
+  {
+    "id": "ava",
+    "iso6391": "av",
+    "name": {
+      "en": "Avaric",
+      "fr": "Avar"
+    },
+    "nativeName": "Авар мацI",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AZ",
+      "GE",
+      "RU",
+      "TR"
+    ],
+    "glottocode": "avar1256"
+  },
+  {
+    "id": "ave",
+    "iso6391": "ae",
+    "name": {
+      "en": "Avestan",
+      "fr": "Avestique"
+    },
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "glottocode": "aves1237"
+  },
+  {
+    "id": "azo",
+    "name": {
+      "en": "Awing",
+      "fr": "Awing"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "awin1248"
+  },
+  {
+    "id": "aym",
+    "iso6391": "ay",
+    "name": {
+      "en": "Aymara",
+      "fr": "Aymara"
+    },
+    "nativeName": "Aymar aru",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AR",
+      "BO",
+      "CL",
+      "PE"
+    ]
+  },
+  {
+    "id": "aze",
+    "iso6391": "az",
+    "name": {
+      "en": "Azerbaijani",
+      "fr": "Azerbaïdjanais"
+    },
+    "nativeName": "Azərbaycan",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AF",
+      "AM",
+      "AZ",
+      "GE",
+      "IQ",
+      "IR",
+      "RU",
+      "TR"
+    ],
+    "aliases": [
+      "azéri"
+    ]
+  },
+  {
+    "id": "bbw",
+    "name": {
+      "en": "Baba",
+      "fr": "Baba"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "baba1264",
+    "aliases": [
+      "Papia"
+    ]
+  },
+  {
+    "id": "bbk",
+    "name": {
+      "en": "Babanki",
+      "fr": "Babanki"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "baba1266"
+  },
+  {
+    "id": "bfj",
+    "name": {
+      "en": "Bafanji",
+      "fr": "Bafanji"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bafa1249"
+  },
+  {
+    "id": "bwt",
+    "name": {
+      "en": "Bafaw-Balong",
+      "fr": "Bafaw-Balong"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bafa1247"
+  },
+  {
+    "id": "ksf",
+    "name": {
+      "en": "Bafia",
+      "fr": "Bafia"
+    },
+    "nativeName": "Rikpa",
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bafi1243"
+  },
+  {
+    "id": "bfd",
+    "name": {
+      "en": "Bafut",
+      "fr": "Bafut"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bafu1246",
+    "aliases": [
+      "Fut"
+    ]
+  },
+  {
+    "id": "bkc",
+    "name": {
+      "en": "Baka",
+      "fr": "Baka"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CF",
+      "CG",
+      "CM",
+      "GA"
+    ],
+    "glottocode": "baka1272",
+    "aliases": [
+      "Baka (Cameroon)"
+    ]
+  },
+  {
+    "id": "bqz",
+    "name": {
+      "en": "Bakaka",
+      "fr": "Bakaka"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "baka1273"
+  },
+  {
+    "id": "bkh",
+    "name": {
+      "en": "Bakoko",
+      "fr": "Bakoko"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bako1249",
+    "aliases": [
+      "Kogo"
+    ]
+  },
+  {
+    "id": "kme",
+    "name": {
+      "en": "Bakole",
+      "fr": "Bakole"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bako1250"
+  },
+  {
+    "id": "bdn",
+    "name": {
+      "en": "Baldemu",
+      "fr": "Baldamu"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bald1241"
+  },
+  {
+    "id": "bqo",
+    "name": {
+      "en": "Balo",
+      "fr": "Balo"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "balo1264"
+  },
+  {
+    "id": "bbq",
+    "name": {
+      "en": "Bamali",
+      "fr": "Bamali"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bama1251"
+  },
+  {
+    "id": "bmo",
+    "name": {
+      "en": "Bambalang",
+      "fr": "Bambalang"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bamb1265"
+  },
+  {
+    "id": "bam",
+    "iso6391": "bm",
+    "name": {
+      "en": "Bambara",
+      "fr": "Bambara"
+    },
+    "nativeName": "Bamanakan",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "CI",
+      "GN",
+      "ML",
+      "SN"
+    ],
+    "glottocode": "bamb1269"
+  },
+  {
+    "id": "baw",
+    "name": {
+      "en": "Bambili-Bambui",
+      "fr": "Bambili-Bambui"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bamb1266",
+    "aliases": [
+      "Mbili-Mbui"
+    ]
+  },
+  {
+    "id": "bce",
+    "name": {
+      "en": "Bamenyam",
+      "fr": "Mengambo"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bame1260"
+  },
+  {
+    "id": "bqt",
+    "name": {
+      "en": "Bamukumbit",
+      "fr": "Bamunkumbit"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bamu1254"
+  },
+  {
+    "id": "bax",
+    "name": {
+      "en": "Bamun",
+      "fr": "Bamoun"
+    },
+    "nativeName": "Shüpamom",
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bamu1253",
+    "aliases": [
+      "Bamum"
+    ]
+  },
+  {
+    "id": "bvm",
+    "name": {
+      "en": "Bamunka",
+      "fr": "Bamunka"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bamu1256",
+    "aliases": [
+      "Munka"
+    ]
+  },
+  {
+    "id": "bcw",
+    "name": {
+      "en": "Bana",
+      "fr": "Bana"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bana1305"
+  },
+  {
+    "id": "bgf",
+    "name": {
+      "en": "Bangandu",
+      "fr": "Bangandu"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CG",
+      "CM"
+    ],
+    "glottocode": "bang1347",
+    "aliases": [
+      "Ngombe-Bangandu"
+    ]
+  },
+  {
+    "id": "ben",
+    "iso6391": "bn",
+    "name": {
+      "en": "Bangla",
+      "fr": "Bengali"
+    },
+    "nativeName": "বাংলা",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BD",
+      "IN",
+      "NP"
+    ],
+    "glottocode": "beng1280"
+  },
+  {
+    "id": "bgj",
+    "name": {
+      "en": "Bangolan",
+      "fr": "Bangolan"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bang1356"
+  },
+  {
+    "id": "abb",
+    "name": {
+      "en": "Bankon",
+      "fr": "Bankon"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bank1256"
+  },
+  {
+    "id": "bci",
+    "name": {
+      "en": "Baoulé",
+      "fr": "Baoulé"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "CI"
+    ],
+    "glottocode": "baou1238"
+  },
+  {
+    "id": "bbi",
+    "name": {
+      "en": "Barombi",
+      "fr": "Barombi"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "baro1252",
+    "aliases": [
+      "Rombi"
+    ]
+  },
+  {
+    "id": "bas",
+    "name": {
+      "en": "Basaa",
+      "fr": "Bassa"
+    },
+    "nativeName": "Ɓàsàa",
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "basa1284",
+    "aliases": [
+      "Basa (Cameroon)",
+      "Basa"
+    ]
+  },
+  {
+    "id": "bak",
+    "iso6391": "ba",
+    "name": {
+      "en": "Bashkir",
+      "fr": "Bachkir"
+    },
+    "nativeName": "Башҡорт",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "KZ",
+      "RU",
+      "UA"
+    ],
+    "glottocode": "bash1264"
+  },
+  {
+    "id": "eus",
+    "iso6391": "eu",
+    "name": {
+      "en": "Basque",
+      "fr": "Basque"
+    },
+    "nativeName": "Euskara",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "ES",
+      "FR"
+    ],
+    "glottocode": "basq1248"
+  },
+  {
+    "id": "bsi",
+    "name": {
+      "en": "Bassossi",
+      "fr": "Bassossi"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bass1260",
+    "aliases": [
+      "Sosi"
+    ]
+  },
+  {
+    "id": "bta",
+    "name": {
+      "en": "Bata",
+      "fr": "Bata"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "bata1314"
+  },
+  {
+    "id": "bnm",
+    "name": {
+      "en": "Batanga",
+      "fr": "Batanga"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "GQ"
+    ],
+    "glottocode": "bata1285",
+    "aliases": [
+      "Noho"
+    ]
+  },
+  {
+    "id": "btc",
+    "name": {
+      "en": "Bati",
+      "fr": "Bati"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bati1251",
+    "aliases": [
+      "Bati (Cameroon)"
+    ]
+  },
+  {
+    "id": "btu",
+    "name": {
+      "en": "Batu",
+      "fr": "Batu"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "batu1255"
+  },
+  {
+    "id": "bfp",
+    "name": {
+      "en": "Beba",
+      "fr": "Beba"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "beba1238"
+  },
+  {
+    "id": "beb",
+    "name": {
+      "en": "Bebele",
+      "fr": "Bebele"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bebe1248"
+  },
+  {
+    "id": "bxp",
+    "name": {
+      "en": "Bebil",
+      "fr": "Bebil"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bebi1242"
+  },
+  {
+    "id": "bnz",
+    "name": {
+      "en": "Beezen",
+      "fr": "Beezen"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "beez1238"
+  },
+  {
+    "id": "bby",
+    "name": {
+      "en": "Befang",
+      "fr": "Befang"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "befa1241",
+    "aliases": [
+      "Menchum"
+    ]
+  },
+  {
+    "id": "bej",
+    "name": {
+      "en": "Beja",
+      "fr": "Bedja"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "EG",
+      "ER",
+      "SD"
+    ],
+    "glottocode": "beja1238"
+  },
+  {
+    "id": "bkw",
+    "name": {
+      "en": "Bekwel",
+      "fr": "Bekwel"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CG",
+      "CM",
+      "GA"
+    ],
+    "glottocode": "bekw1242",
+    "aliases": [
+      "Bekwil"
+    ]
+  },
+  {
+    "id": "bel",
+    "iso6391": "be",
+    "name": {
+      "en": "Belarusian",
+      "fr": "Biélorusse"
+    },
+    "nativeName": "Беларуская",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BY",
+      "LT",
+      "LV",
+      "PL",
+      "RU",
+      "UA"
+    ],
+    "glottocode": "bela1254"
+  },
+  {
+    "id": "bem",
+    "name": {
+      "en": "Bemba",
+      "fr": "Bemba"
+    },
+    "nativeName": "Ichibemba",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "BW",
+      "CD",
+      "MW",
+      "ZM"
+    ],
+    "glottocode": "bemb1257",
+    "aliases": [
+      "Bemba (Zambia)"
+    ]
+  },
+  {
+    "id": "byb",
+    "name": {
+      "en": "Bikya",
+      "fr": "Bikya"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "biky1238"
+  },
+  {
+    "id": "bin",
+    "name": {
+      "en": "Bini",
+      "fr": "Bini"
+    },
+    "nativeName": "Ẹ̀dó",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "NG"
+    ],
+    "glottocode": "bini1246"
+  },
+  {
+    "id": "bwh",
+    "name": {
+      "en": "Bishuo",
+      "fr": "Bishuo"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bish1246"
+  },
+  {
+    "id": "bis",
+    "iso6391": "bi",
+    "name": {
+      "en": "Bislama",
+      "fr": "Bichelamar"
+    },
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "NC",
+      "VU"
+    ],
+    "glottocode": "bisl1239"
+  },
+  {
+    "id": "brt",
+    "name": {
+      "en": "Bitare",
+      "fr": "Bitare"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "bita1251"
+  },
+  {
+    "id": "bky",
+    "name": {
+      "en": "Bokyi",
+      "fr": "Boki"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "boky1238"
+  },
+  {
+    "id": "bmw",
+    "name": {
+      "en": "Bomwali",
+      "fr": "Bomwali"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CG",
+      "CM"
+    ],
+    "glottocode": "bomw1238"
+  },
+  {
+    "id": "bvg",
+    "name": {
+      "en": "Bonkeng",
+      "fr": "Bonkeng"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bonk1243"
+  },
+  {
+    "id": "bos",
+    "iso6391": "bs",
+    "name": {
+      "en": "Bosnian",
+      "fr": "Bosniaque"
+    },
+    "nativeName": "Bosanski",
+    "scopes": [
+      "world"
+    ],
+    "aliases": [
+      "bosnien"
+    ]
+  },
+  {
+    "id": "bre",
+    "iso6391": "br",
+    "name": {
+      "en": "Breton",
+      "fr": "Breton"
+    },
+    "nativeName": "Brezhoneg",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "FR"
+    ],
+    "glottocode": "bret1244"
+  },
+  {
+    "id": "bbx",
+    "name": {
+      "en": "Bubia",
+      "fr": "Bubia"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bubi1249",
+    "aliases": [
+      "Wovea"
+    ]
+  },
+  {
+    "id": "bdm",
+    "name": {
+      "en": "Buduma",
+      "fr": "Buduma"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG",
+      "TD"
+    ],
+    "glottocode": "budu1265",
+    "aliases": [
+      "Yedina"
+    ]
+  },
+  {
+    "id": "buz",
+    "name": {
+      "en": "Bukwen",
+      "fr": "Bukwen"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "bukw1238"
+  },
+  {
+    "id": "bul",
+    "iso6391": "bg",
+    "name": {
+      "en": "Bulgarian",
+      "fr": "Bulgare"
+    },
+    "nativeName": "Български",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BG",
+      "GR",
+      "MD",
+      "MK",
+      "RO",
+      "RS",
+      "TR",
+      "UA"
+    ],
+    "glottocode": "bulg1262"
+  },
+  {
+    "id": "bum",
+    "name": {
+      "en": "Bulu",
+      "fr": "Boulou"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bulu1251",
+    "aliases": [
+      "Bulu (Cameroon)"
+    ]
+  },
+  {
+    "id": "bmv",
+    "name": {
+      "en": "Bum",
+      "fr": "Bum"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bumm1238"
+  },
+  {
+    "id": "bqd",
+    "name": {
+      "en": "Bung",
+      "fr": "Bung"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bung1259"
+  },
+  {
+    "id": "mya",
+    "iso6391": "my",
+    "name": {
+      "en": "Burmese",
+      "fr": "Birman"
+    },
+    "nativeName": "မြန်မာ",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BD",
+      "MM",
+      "TH"
+    ],
+    "glottocode": "nucl1310"
+  },
+  {
+    "id": "bxs",
+    "name": {
+      "en": "Busam",
+      "fr": "Busam"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "busa1251"
+  },
+  {
+    "id": "bju",
+    "name": {
+      "en": "Busuu",
+      "fr": "Busuu"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "busu1244"
+  },
+  {
+    "id": "lfb",
+    "name": {
+      "en": "Buu",
+      "fr": "Buu"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "buuu1246",
+    "aliases": [
+      "Buu (Cameroon)"
+    ]
+  },
+  {
+    "id": "bhs",
+    "name": {
+      "en": "Buwal",
+      "fr": "Buwal"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "buwa1243"
+  },
+  {
+    "id": "mkk",
+    "name": {
+      "en": "Byep",
+      "fr": "Byep"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "byep1241",
+    "aliases": [
+      "Byep-Besep"
+    ]
+  },
+  {
+    "id": "ckx",
+    "name": {
+      "en": "Caka",
+      "fr": "Caka"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "caka1240"
+  },
+  {
+    "id": "mcu",
+    "name": {
+      "en": "Cameroon Mambila",
+      "fr": "Mambila du Cameroun"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "came1252",
+    "aliases": [
+      "Donga Mambila"
+    ]
+  },
+  {
+    "id": "wes",
+    "name": {
+      "en": "Cameroon Pidgin",
+      "fr": "Pidgin camerounais"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "came1254"
+  },
+  {
+    "id": "cat",
+    "iso6391": "ca",
+    "name": {
+      "en": "Catalan",
+      "fr": "Catalan"
+    },
+    "nativeName": "Català",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AD",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "glottocode": "stan1289"
+  },
+  {
+    "id": "tzm",
+    "name": {
+      "en": "Central Atlas Tamazight",
+      "fr": "Amazighe de l'Atlas central"
+    },
+    "nativeName": "Tamaziɣt n laṭlaṣ",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "DZ",
+      "MA"
+    ],
+    "glottocode": "cent2194",
+    "aliases": [
+      "tamazight du Maroc central",
+      "Central Moroccan Berber"
+    ]
+  },
+  {
+    "id": "knc",
+    "name": {
+      "en": "Central Kanuri",
+      "fr": "Kanouri central"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NE",
+      "NG",
+      "SD",
+      "TD"
+    ],
+    "glottocode": "cent2050",
+    "aliases": [
+      "Kanuri",
+      "kanouri"
+    ]
+  },
+  {
+    "id": "shu",
+    "name": {
+      "en": "Chadian Arabic",
+      "fr": "Arabe tchadien"
+    },
+    "nativeName": "لهجة تشادية",
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NE",
+      "NG",
+      "TD"
+    ],
+    "glottocode": "chad1249",
+    "aliases": [
+      "Shuwa"
+    ]
+  },
+  {
+    "id": "cha",
+    "iso6391": "ch",
+    "name": {
+      "en": "Chamorro",
+      "fr": "Chamorro"
+    },
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "GU",
+      "MP"
+    ],
+    "glottocode": "cham1312"
+  },
+  {
+    "id": "che",
+    "iso6391": "ce",
+    "name": {
+      "en": "Chechen",
+      "fr": "Tchétchène"
+    },
+    "nativeName": "Нохчийн",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "GE",
+      "KZ",
+      "RU"
+    ],
+    "glottocode": "chec1245"
+  },
+  {
+    "id": "cgg",
+    "name": {
+      "en": "Chiga",
+      "fr": "Kiga"
+    },
+    "nativeName": "Rukiga",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "CD",
+      "RW",
+      "UG"
+    ],
+    "glottocode": "chig1238"
+  },
+  {
+    "id": "zho",
+    "iso6391": "zh",
+    "name": {
+      "en": "Chinese",
+      "fr": "Chinois"
+    },
+    "nativeName": "中文",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "CN",
+      "KP",
+      "LA",
+      "MM",
+      "MN",
+      "RU",
+      "TW",
+      "VN"
+    ]
+  },
+  {
+    "id": "cjk",
+    "name": {
+      "en": "Chokwe",
+      "fr": "Tchokwé"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "AO",
+      "CD",
+      "NA",
+      "ZM"
+    ],
+    "glottocode": "chok1245"
+  },
+  {
+    "id": "cnq",
+    "name": {
+      "en": "Chung",
+      "fr": "Chungmboko"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "cung1238"
+  },
+  {
+    "id": "chu",
+    "iso6391": "cu",
+    "name": {
+      "en": "Church Slavic",
+      "fr": "Slavon d'église"
+    },
+    "nativeName": "Словѣньскъ",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "RU"
+    ],
+    "glottocode": "chur1257",
+    "aliases": [
+      "Church Slavonic"
+    ]
+  },
+  {
+    "id": "chv",
+    "iso6391": "cv",
+    "name": {
+      "en": "Chuvash",
+      "fr": "Tchouvache"
+    },
+    "nativeName": "Чӑваш чӗлхи",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "EE",
+      "KZ",
+      "RU"
+    ],
+    "glottocode": "chuv1255"
+  },
+  {
+    "id": "swc",
+    "name": {
+      "en": "Congo Swahili",
+      "fr": "Swahili du Congo"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "CD"
+    ],
+    "glottocode": "cong1236"
+  },
+  {
+    "id": "cor",
+    "iso6391": "kw",
+    "name": {
+      "en": "Cornish",
+      "fr": "Cornique"
+    },
+    "nativeName": "Kernewek",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "glottocode": "corn1251"
+  },
+  {
+    "id": "cos",
+    "iso6391": "co",
+    "name": {
+      "en": "Corsican",
+      "fr": "Corse"
+    },
+    "nativeName": "Corsu",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "FR",
+      "IT"
+    ],
+    "glottocode": "cors1241"
+  },
+  {
+    "id": "cre",
+    "iso6391": "cr",
+    "name": {
+      "en": "Cree",
+      "fr": "Cree"
+    },
+    "nativeName": "Nēhiyawēwin",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "CA",
+      "US"
+    ],
+    "aliases": [
+      "cri"
+    ]
+  },
+  {
+    "id": "hrv",
+    "iso6391": "hr",
+    "name": {
+      "en": "Croatian",
+      "fr": "Croate"
+    },
+    "nativeName": "Hrvatski",
+    "scopes": [
+      "world"
+    ]
+  },
+  {
+    "id": "cuv",
+    "name": {
+      "en": "Cuvok",
+      "fr": "Cuvok"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "cuvo1236"
+  },
+  {
+    "id": "ces",
+    "iso6391": "cs",
+    "name": {
+      "en": "Czech",
+      "fr": "Tchèque"
+    },
+    "nativeName": "Čeština",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AT",
+      "CZ",
+      "PL",
+      "SK"
+    ],
+    "glottocode": "czec1258"
+  },
+  {
+    "id": "dbq",
+    "name": {
+      "en": "Daba",
+      "fr": "Daba"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "nucl1683"
+  },
+  {
+    "id": "dag",
+    "name": {
+      "en": "Dagbani",
+      "fr": "Dagbanli"
+    },
+    "nativeName": "Dagbanli",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "GH",
+      "TG"
+    ],
+    "glottocode": "dagb1246"
+  },
+  {
+    "id": "dmm",
+    "name": {
+      "en": "Dama",
+      "fr": "Dama"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "dama1267",
+    "aliases": [
+      "Dama (Cameroon)"
+    ]
+  },
+  {
+    "id": "dan",
+    "iso6391": "da",
+    "name": {
+      "en": "Danish",
+      "fr": "Danois"
+    },
+    "nativeName": "Dansk",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "DE",
+      "DK",
+      "FO",
+      "GL"
+    ],
+    "glottocode": "dani1285"
+  },
+  {
+    "id": "anv",
+    "name": {
+      "en": "Denya",
+      "fr": "Denya"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "deny1238"
+  },
+  {
+    "id": "dgh",
+    "name": {
+      "en": "Dghwede",
+      "fr": "Dghwede"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "dghw1239"
+  },
+  {
+    "id": "luo",
+    "name": {
+      "en": "Dholuo",
+      "fr": "Dholuo"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "KE",
+      "TZ"
+    ],
+    "glottocode": "luok1236",
+    "aliases": [
+      "Luo (Kenya and Tanzania)",
+      "Luo"
+    ]
+  },
+  {
+    "id": "dur",
+    "name": {
+      "en": "Dii",
+      "fr": "Dii"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "diii1241"
+  },
+  {
+    "id": "dii",
+    "name": {
+      "en": "Dimbong",
+      "fr": "Dimbong"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "dimb1238",
+    "aliases": [
+      "Kaalong"
+    ]
+  },
+  {
+    "id": "din",
+    "name": {
+      "en": "Dinka",
+      "fr": "Dinka"
+    },
+    "nativeName": "Jieng",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "SD",
+      "SS"
+    ]
+  },
+  {
+    "id": "div",
+    "iso6391": "dv",
+    "name": {
+      "en": "Divehi",
+      "fr": "Maldivien"
+    },
+    "nativeName": "ދިވެހި",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "IN",
+      "MV"
+    ],
+    "glottocode": "dhiv1236",
+    "aliases": [
+      "Dhivehi",
+      "Maldivian"
+    ]
+  },
+  {
+    "id": "dow",
+    "name": {
+      "en": "Doyayo",
+      "fr": "Dowayo"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "doya1240"
+  },
+  {
+    "id": "dua",
+    "name": {
+      "en": "Duala",
+      "fr": "Douala"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "dual1243"
+  },
+  {
+    "id": "ndu",
+    "name": {
+      "en": "Dugun",
+      "fr": "Dugun"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "dugu1248"
+  },
+  {
+    "id": "dme",
+    "name": {
+      "en": "Dugwor",
+      "fr": "Dugvor"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "dugw1239",
+    "aliases": [
+      "Ɗugwor"
+    ]
+  },
+  {
+    "id": "krp",
+    "name": {
+      "en": "Durop",
+      "fr": "Korop"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "koro1304"
+  },
+  {
+    "id": "nld",
+    "iso6391": "nl",
+    "name": {
+      "en": "Dutch",
+      "fr": "Néerlandais"
+    },
+    "nativeName": "Nederlands",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AW",
+      "BE",
+      "BQ",
+      "BR",
+      "CW",
+      "DE",
+      "GF",
+      "GY",
+      "NL",
+      "SR",
+      "SX"
+    ],
+    "glottocode": "dutc1256"
+  },
+  {
+    "id": "dae",
+    "name": {
+      "en": "Duupa",
+      "fr": "Duupa"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "duup1238"
+  },
+  {
+    "id": "dyu",
+    "name": {
+      "en": "Dyula",
+      "fr": "Dioula"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "BF",
+      "CI",
+      "ML"
+    ],
+    "glottocode": "dyul1238"
+  },
+  {
+    "id": "dzo",
+    "iso6391": "dz",
+    "name": {
+      "en": "Dzongkha",
+      "fr": "Dzongkha"
+    },
+    "nativeName": "རྫོང་ཁ",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BT",
+      "CN",
+      "IN",
+      "NP"
+    ],
+    "glottocode": "dzon1239"
+  },
+  {
+    "id": "emk",
+    "name": {
+      "en": "Eastern Maninkakan",
+      "fr": "Maninka oriental"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "CI",
+      "GN",
+      "LR",
+      "ML",
+      "SL"
+    ],
+    "glottocode": "east2426",
+    "aliases": [
+      "Mandingo",
+      "mandingue",
+      "maninkakan de l'Est"
+    ]
+  },
+  {
+    "id": "hae",
+    "name": {
+      "en": "Eastern Oromo",
+      "fr": "Oromo de l'Est"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "ET"
+    ],
+    "glottocode": "east2652"
+  },
+  {
+    "id": "efa",
+    "name": {
+      "en": "Efai",
+      "fr": "Efai"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "efai1241"
+  },
+  {
+    "id": "efi",
+    "name": {
+      "en": "Efik",
+      "fr": "Éfik"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "efik1245"
+  },
+  {
+    "id": "arz",
+    "name": {
+      "en": "Egyptian Arabic",
+      "fr": "Arabe égyptien"
+    },
+    "nativeName": "اللغه المصريه الحديثه",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "EG",
+      "IL",
+      "LY"
+    ],
+    "glottocode": "egyp1253"
+  },
+  {
+    "id": "etu",
+    "name": {
+      "en": "Ejagham",
+      "fr": "Ejagham"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "ejag1239",
+    "aliases": [
+      "Ekoi"
+    ]
+  },
+  {
+    "id": "ekm",
+    "name": {
+      "en": "Elip",
+      "fr": "Elip"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "elip1238"
+  },
+  {
+    "id": "emn",
+    "name": {
+      "en": "Eman",
+      "fr": "Eman"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "eman1238"
+  },
+  {
+    "id": "eng",
+    "iso6391": "en",
+    "name": {
+      "en": "English",
+      "fr": "Anglais"
+    },
+    "scopes": [
+      "cameroon",
+      "world"
+    ],
+    "countries": [
+      "AU",
+      "BM",
+      "BR",
+      "BZ",
+      "CA",
+      "CC",
+      "CK",
+      "CU",
+      "CX",
+      "DO",
+      "FK",
+      "GB",
+      "GG",
+      "GI",
+      "GP",
+      "GS",
+      "GT",
+      "GY",
+      "HN",
+      "IE",
+      "IM",
+      "IO",
+      "JE",
+      "KY",
+      "LR",
+      "MX",
+      "NF",
+      "NZ",
+      "PN",
+      "SH",
+      "SR",
+      "UM",
+      "US",
+      "VE",
+      "ZA"
+    ],
+    "glottocode": "stan1293"
+  },
+  {
+    "id": "ags",
+    "name": {
+      "en": "Esimbi",
+      "fr": "Esimbi"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "esim1238"
+  },
+  {
+    "id": "epo",
+    "iso6391": "eo",
+    "name": {
+      "en": "Esperanto",
+      "fr": "Espéranto"
+    },
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "PL"
+    ],
+    "glottocode": "espe1235"
+  },
+  {
+    "id": "est",
+    "iso6391": "et",
+    "name": {
+      "en": "Estonian",
+      "fr": "Estonien"
+    },
+    "nativeName": "Eesti",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "EE",
+      "LV",
+      "RU"
+    ]
+  },
+  {
+    "id": "eto",
+    "name": {
+      "en": "Eton",
+      "fr": "Eton"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "eton1253",
+    "aliases": [
+      "Eton (Cameroon)",
+      "Eton-Mengisa"
+    ]
+  },
+  {
+    "id": "bzz",
+    "name": {
+      "en": "Evant",
+      "fr": "Evant"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "evan1238"
+  },
+  {
+    "id": "ewe",
+    "iso6391": "ee",
+    "name": {
+      "en": "Ewe",
+      "fr": "Éwé"
+    },
+    "nativeName": "Eʋegbe",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "GH",
+      "TG"
+    ],
+    "glottocode": "ewee1241"
+  },
+  {
+    "id": "ewo",
+    "name": {
+      "en": "Ewondo",
+      "fr": "Éwondo"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "ewon1239"
+  },
+  {
+    "id": "fli",
+    "name": {
+      "en": "Fali",
+      "fr": "Fali"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "fali1285"
+  },
+  {
+    "id": "fak",
+    "name": {
+      "en": "Fang (Cameroon)",
+      "fr": "Fang (Cameroun)"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "fang1248",
+    "aliases": [
+      "Fang"
+    ]
+  },
+  {
+    "id": "fan",
+    "name": {
+      "en": "Fang (Equatorial Guinea)",
+      "fr": "Fang (Guinée équatoriale)"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CG",
+      "CM",
+      "GA",
+      "GQ"
+    ],
+    "glottocode": "fang1246",
+    "aliases": [
+      "Fang"
+    ]
+  },
+  {
+    "id": "fat",
+    "name": {
+      "en": "Fanti",
+      "fr": "Fanti"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "aliases": [
+      "Akan",
+      "Fante"
+    ]
+  },
+  {
+    "id": "fao",
+    "iso6391": "fo",
+    "name": {
+      "en": "Faroese",
+      "fr": "Féroïen"
+    },
+    "nativeName": "Føroyskt",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "DK",
+      "FO"
+    ],
+    "glottocode": "faro1244"
+  },
+  {
+    "id": "fmp",
+    "name": {
+      "en": "Fe'fe'",
+      "fr": "Nufi"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "fefe1239"
+  },
+  {
+    "id": "fij",
+    "iso6391": "fj",
+    "name": {
+      "en": "Fijian",
+      "fr": "Fidjien"
+    },
+    "nativeName": "Vosa Vakaviti",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "FJ"
+    ],
+    "glottocode": "fiji1243"
+  },
+  {
+    "id": "tgl",
+    "iso6391": "tl",
+    "name": {
+      "en": "Filipino",
+      "fr": "Filipino"
+    },
+    "nativeName": "Wikang Tagalog",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "PH"
+    ],
+    "glottocode": "taga1270",
+    "aliases": [
+      "Tagalog"
+    ]
+  },
+  {
+    "id": "fin",
+    "iso6391": "fi",
+    "name": {
+      "en": "Finnish",
+      "fr": "Finnois"
+    },
+    "nativeName": "Suomi",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "EE",
+      "FI",
+      "NO",
+      "RU",
+      "SE"
+    ],
+    "glottocode": "finn1318"
+  },
+  {
+    "id": "fon",
+    "name": {
+      "en": "Fon",
+      "fr": "Fon-gbe"
+    },
+    "nativeName": "Fɔ̀ngbè",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "BJ",
+      "TG"
+    ],
+    "glottocode": "fonn1241"
+  },
+  {
+    "id": "gur",
+    "name": {
+      "en": "Frafra",
+      "fr": "Gurenne"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "BF",
+      "GH"
+    ],
+    "glottocode": "fare1241",
+    "aliases": [
+      "Farefare"
+    ]
+  },
+  {
+    "id": "fra",
+    "iso6391": "fr",
+    "name": {
+      "en": "French",
+      "fr": "Français"
+    },
+    "nativeName": "Français",
+    "scopes": [
+      "cameroon",
+      "world"
+    ],
+    "countries": [
+      "AD",
+      "BE",
+      "CA",
+      "CH",
+      "FR",
+      "GF",
+      "IT",
+      "LU",
+      "MC",
+      "PM",
+      "TF",
+      "US"
+    ],
+    "glottocode": "stan1290"
+  },
+  {
+    "id": "ful",
+    "iso6391": "ff",
+    "name": {
+      "en": "Fula",
+      "fr": "Peul"
+    },
+    "nativeName": "Pulaar",
+    "scopes": [
+      "cameroon",
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "BF",
+      "BJ",
+      "CF",
+      "CI",
+      "CM",
+      "ER",
+      "ET",
+      "GH",
+      "GM",
+      "GN",
+      "GW",
+      "ML",
+      "MR",
+      "NE",
+      "NG",
+      "SD",
+      "SL",
+      "SN",
+      "TD"
+    ],
+    "aliases": [
+      "Fulah"
+    ]
+  },
+  {
+    "id": "fvr",
+    "name": {
+      "en": "Fur",
+      "fr": "Four"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "CF",
+      "SD",
+      "TD"
+    ],
+    "glottocode": "furr1244"
+  },
+  {
+    "id": "gaa",
+    "name": {
+      "en": "Ga",
+      "fr": "Ga"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "GH"
+    ],
+    "glottocode": "gaaa1244"
+  },
+  {
+    "id": "glg",
+    "iso6391": "gl",
+    "name": {
+      "en": "Galician",
+      "fr": "Galicien"
+    },
+    "nativeName": "Galego",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "ES",
+      "PT"
+    ],
+    "glottocode": "gali1258"
+  },
+  {
+    "id": "lug",
+    "iso6391": "lg",
+    "name": {
+      "en": "Ganda",
+      "fr": "Ganda"
+    },
+    "nativeName": "Luganda",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "UG"
+    ],
+    "glottocode": "gand1255"
+  },
+  {
+    "id": "gou",
+    "name": {
+      "en": "Gavar",
+      "fr": "Gawar"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "gava1241"
+  },
+  {
+    "id": "gmm",
+    "name": {
+      "en": "Gbaya-Mbodomo",
+      "fr": "Gbaya-Mbodomo"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CF",
+      "CM"
+    ],
+    "glottocode": "gbay1281",
+    "aliases": [
+      "Mbodomo"
+    ]
+  },
+  {
+    "id": "kat",
+    "iso6391": "ka",
+    "name": {
+      "en": "Georgian",
+      "fr": "Géorgien"
+    },
+    "nativeName": "Ქართული",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AM",
+      "AZ",
+      "GE",
+      "IR",
+      "RU",
+      "TR"
+    ],
+    "glottocode": "nucl1302"
+  },
+  {
+    "id": "deu",
+    "iso6391": "de",
+    "name": {
+      "en": "German",
+      "fr": "Allemand"
+    },
+    "nativeName": "Deutsch",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AT",
+      "BE",
+      "CH",
+      "CZ",
+      "DE",
+      "DK",
+      "FR",
+      "HU",
+      "IT",
+      "LI",
+      "LU",
+      "NL",
+      "PL",
+      "RO",
+      "SI",
+      "SK"
+    ],
+    "glottocode": "stan1295"
+  },
+  {
+    "id": "gpe",
+    "name": {
+      "en": "Ghanaian Pidgin English",
+      "fr": "Pidgin ghanéen"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "GH"
+    ],
+    "glottocode": "ghan1244"
+  },
+  {
+    "id": "bbj",
+    "name": {
+      "en": "Ghomálá'",
+      "fr": "Ghomálá'"
+    },
+    "nativeName": "Ghɔmálá'",
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "ghom1247"
+  },
+  {
+    "id": "gid",
+    "name": {
+      "en": "Gidar",
+      "fr": "Gidar"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "TD"
+    ],
+    "glottocode": "gida1247"
+  },
+  {
+    "id": "kmp",
+    "name": {
+      "en": "Gimme",
+      "fr": "Gimme"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "gimm1241"
+  },
+  {
+    "id": "gmn",
+    "name": {
+      "en": "Gimnime",
+      "fr": "Gimnime"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "gimn1238"
+  },
+  {
+    "id": "glw",
+    "name": {
+      "en": "Glavda",
+      "fr": "Glavda"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "glav1244"
+  },
+  {
+    "id": "gog",
+    "name": {
+      "en": "Gogo",
+      "fr": "Gogo"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "TZ"
+    ],
+    "glottocode": "gogo1263"
+  },
+  {
+    "id": "ell",
+    "iso6391": "el",
+    "name": {
+      "en": "Greek",
+      "fr": "Grec"
+    },
+    "nativeName": "Ελληνικά",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AL",
+      "BG",
+      "CY",
+      "EG",
+      "GR",
+      "IT",
+      "MK",
+      "RO",
+      "TR",
+      "UA"
+    ],
+    "glottocode": "mode1248",
+    "aliases": [
+      "Modern Greek (1453-)",
+      "Modern Greek",
+      "grec moderne"
+    ]
+  },
+  {
+    "id": "grn",
+    "iso6391": "gn",
+    "name": {
+      "en": "Guarani",
+      "fr": "Guarani"
+    },
+    "nativeName": "Avañe'ẽ",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AR",
+      "BO",
+      "BR",
+      "PY",
+      "UY"
+    ]
+  },
+  {
+    "id": "gde",
+    "name": {
+      "en": "Gude",
+      "fr": "Gude"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "gude1246"
+  },
+  {
+    "id": "gdf",
+    "name": {
+      "en": "Guduf-Gava",
+      "fr": "Guduf-Gava"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "gudu1252"
+  },
+  {
+    "id": "guj",
+    "iso6391": "gu",
+    "name": {
+      "en": "Gujarati",
+      "fr": "Goudjarati"
+    },
+    "nativeName": "ગુજરાતી",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BD",
+      "IN",
+      "PK"
+    ],
+    "glottocode": "guja1252"
+  },
+  {
+    "id": "guw",
+    "name": {
+      "en": "Gun",
+      "fr": "Gun-gbe"
+    },
+    "nativeName": "Gungbe",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "BJ",
+      "NG"
+    ],
+    "glottocode": "gunn1250"
+  },
+  {
+    "id": "gdi",
+    "name": {
+      "en": "Gundi",
+      "fr": "Gundi"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CF",
+      "CM"
+    ],
+    "glottocode": "gund1247"
+  },
+  {
+    "id": "guz",
+    "name": {
+      "en": "Gusii",
+      "fr": "Gusii"
+    },
+    "nativeName": "Ekegusii",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "KE",
+      "TZ"
+    ],
+    "glottocode": "gusi1247"
+  },
+  {
+    "id": "ngs",
+    "name": {
+      "en": "Gvoko",
+      "fr": "Gvoko"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "gvok1239"
+  },
+  {
+    "id": "gyi",
+    "name": {
+      "en": "Gyele",
+      "fr": "Gyele"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "GQ"
+    ],
+    "glottocode": "gyel1242"
+  },
+  {
+    "id": "hdy",
+    "name": {
+      "en": "Hadiyya",
+      "fr": "Hadiyya"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "ET"
+    ],
+    "glottocode": "hadi1240"
+  },
+  {
+    "id": "hat",
+    "iso6391": "ht",
+    "name": {
+      "en": "Haitian Creole",
+      "fr": "Créole haïtien"
+    },
+    "nativeName": "Kreyòl ayisyen",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "DO",
+      "HT"
+    ],
+    "glottocode": "hait1244",
+    "aliases": [
+      "Haitian"
+    ]
+  },
+  {
+    "id": "mey",
+    "name": {
+      "en": "Hassaniyya",
+      "fr": "Hassanya"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "DZ",
+      "EH",
+      "MA",
+      "ML",
+      "MR",
+      "NE",
+      "SN"
+    ],
+    "glottocode": "hass1238",
+    "aliases": [
+      "Hassaniya Arabic"
+    ]
+  },
+  {
+    "id": "hau",
+    "iso6391": "ha",
+    "name": {
+      "en": "Hausa",
+      "fr": "Haoussa"
+    },
+    "scopes": [
+      "cameroon",
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "BF",
+      "BJ",
+      "CM",
+      "NE",
+      "NG",
+      "TD"
+    ],
+    "glottocode": "haus1257"
+  },
+  {
+    "id": "hay",
+    "name": {
+      "en": "Haya",
+      "fr": "Haya"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "TZ",
+      "UG"
+    ],
+    "glottocode": "haya1250"
+  },
+  {
+    "id": "xed",
+    "name": {
+      "en": "Hdi",
+      "fr": "Hidé"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "hdii1240"
+  },
+  {
+    "id": "heb",
+    "iso6391": "he",
+    "name": {
+      "en": "Hebrew",
+      "fr": "Hébreu"
+    },
+    "nativeName": "עברית",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "IL",
+      "JO",
+      "LB",
+      "PS",
+      "SY"
+    ],
+    "glottocode": "hebr1245",
+    "aliases": [
+      "Modern Hebrew",
+      "hébreu moderne"
+    ]
+  },
+  {
+    "id": "hed",
+    "name": {
+      "en": "Herdé",
+      "fr": "Herdé"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "TD"
+    ],
+    "glottocode": "herd1236"
+  },
+  {
+    "id": "her",
+    "iso6391": "hz",
+    "name": {
+      "en": "Herero",
+      "fr": "Héréro"
+    },
+    "nativeName": "Otjiherero",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "AO",
+      "BW",
+      "NA"
+    ],
+    "glottocode": "here1253"
+  },
+  {
+    "id": "hij",
+    "name": {
+      "en": "Hijuk",
+      "fr": "Hijuk"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "hiju1238"
+  },
+  {
+    "id": "hin",
+    "iso6391": "hi",
+    "name": {
+      "en": "Hindi",
+      "fr": "Hindi"
+    },
+    "nativeName": "हिन्दी",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BD",
+      "BT",
+      "IN",
+      "NP"
+    ],
+    "glottocode": "hind1269"
+  },
+  {
+    "id": "hmo",
+    "iso6391": "ho",
+    "name": {
+      "en": "Hiri Motu",
+      "fr": "Hiri Motu"
+    },
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "PG"
+    ],
+    "glottocode": "hiri1237",
+    "aliases": [
+      "hiri motou"
+    ]
+  },
+  {
+    "id": "hun",
+    "iso6391": "hu",
+    "name": {
+      "en": "Hungarian",
+      "fr": "Hongrois"
+    },
+    "nativeName": "Magyar",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AT",
+      "HR",
+      "HU",
+      "RO",
+      "RS",
+      "SI",
+      "SK",
+      "UA"
+    ],
+    "glottocode": "hung1274"
+  },
+  {
+    "id": "hya",
+    "name": {
+      "en": "Hya",
+      "fr": "Hya"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "hyaa1239"
+  },
+  {
+    "id": "ibb",
+    "name": {
+      "en": "Ibibio",
+      "fr": "Ibibio"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "NG"
+    ],
+    "glottocode": "ibib1240"
+  },
+  {
+    "id": "isl",
+    "iso6391": "is",
+    "name": {
+      "en": "Icelandic",
+      "fr": "Islandais"
+    },
+    "nativeName": "Íslenska",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "IS"
+    ],
+    "glottocode": "icel1247"
+  },
+  {
+    "id": "bec",
+    "name": {
+      "en": "Iceve-Maci",
+      "fr": "Iceve-Maci"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "icev1238",
+    "aliases": [
+      "Ceve"
+    ]
+  },
+  {
+    "id": "ido",
+    "iso6391": "io",
+    "name": {
+      "en": "Ido",
+      "fr": "Ido"
+    },
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "FR"
+    ],
+    "glottocode": "idoo1234"
+  },
+  {
+    "id": "idu",
+    "name": {
+      "en": "Idoma",
+      "fr": "Idoma"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "NG"
+    ],
+    "glottocode": "idom1241"
+  },
+  {
+    "id": "igl",
+    "name": {
+      "en": "Igala",
+      "fr": "Igala"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "NG"
+    ],
+    "glottocode": "igal1242"
+  },
+  {
+    "id": "ibo",
+    "iso6391": "ig",
+    "name": {
+      "en": "Igbo",
+      "fr": "Igbo"
+    },
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "NG"
+    ],
+    "glottocode": "nucl1417"
+  },
+  {
+    "id": "ind",
+    "iso6391": "id",
+    "name": {
+      "en": "Indonesian",
+      "fr": "Indonésien"
+    },
+    "nativeName": "Indonesia",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "ID",
+      "NL",
+      "PH",
+      "SA",
+      "SG",
+      "US"
+    ],
+    "glottocode": "indo1316",
+    "aliases": [
+      "Standard Indonesian"
+    ]
+  },
+  {
+    "id": "ina",
+    "iso6391": "ia",
+    "name": {
+      "en": "Interlingua",
+      "fr": "Interlingua"
+    },
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "FR"
+    ],
+    "glottocode": "inte1239",
+    "aliases": [
+      "Interlingua (IALA)",
+      "Interlingua (International Auxiliary Language Association)"
+    ]
+  },
+  {
+    "id": "ile",
+    "iso6391": "ie",
+    "name": {
+      "en": "Interlingue",
+      "fr": "Interlingue"
+    },
+    "scopes": [
+      "world"
+    ],
+    "glottocode": "inte1260",
+    "aliases": [
+      "occidental",
+      "Interlingue (Occidental)"
+    ]
+  },
+  {
+    "id": "iku",
+    "iso6391": "iu",
+    "name": {
+      "en": "Inuktitut",
+      "fr": "Inuktitut"
+    },
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "CA"
+    ],
+    "aliases": [
+      "Canadian Inuktut"
+    ]
+  },
+  {
+    "id": "ipk",
+    "iso6391": "ik",
+    "name": {
+      "en": "Inupiaq",
+      "fr": "Inupiaq"
+    },
+    "nativeName": "Iñupiatun",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "CA",
+      "US"
+    ]
+  },
+  {
+    "id": "ass",
+    "name": {
+      "en": "Ipulo",
+      "fr": "Ipulo"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "ipul1238",
+    "aliases": [
+      "Ipulo-Olulu"
+    ]
+  },
+  {
+    "id": "gle",
+    "iso6391": "ga",
+    "name": {
+      "en": "Irish",
+      "fr": "Irlandais"
+    },
+    "nativeName": "Gaeilge",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "GB",
+      "IE"
+    ],
+    "glottocode": "iris1253"
+  },
+  {
+    "id": "isu",
+    "name": {
+      "en": "Isu",
+      "fr": "Isu"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "isum1240",
+    "aliases": [
+      "Isu (Menchum Division)"
+    ]
+  },
+  {
+    "id": "szv",
+    "name": {
+      "en": "Isubu",
+      "fr": "Isubu"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "isuf1235",
+    "aliases": [
+      "Suwu",
+      "isu",
+      "Isu (Fako Division)"
+    ]
+  },
+  {
+    "id": "ita",
+    "iso6391": "it",
+    "name": {
+      "en": "Italian",
+      "fr": "Italien"
+    },
+    "nativeName": "Italiano",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AT",
+      "CH",
+      "FR",
+      "HR",
+      "IT",
+      "SI",
+      "SM",
+      "VA"
+    ],
+    "glottocode": "ital1282"
+  },
+  {
+    "id": "yko",
+    "name": {
+      "en": "Iyasa",
+      "fr": "Yassa"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "GA",
+      "GQ"
+    ],
+    "glottocode": "yasa1242",
+    "aliases": [
+      "Yasa"
+    ]
+  },
+  {
+    "id": "uiv",
+    "name": {
+      "en": "Iyive",
+      "fr": "Iyive"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "iyiv1238"
+  },
+  {
+    "id": "ijc",
+    "name": {
+      "en": "Izon",
+      "fr": "Izon"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "NG"
+    ],
+    "glottocode": "izon1238"
+  },
+  {
+    "id": "jpn",
+    "iso6391": "ja",
+    "name": {
+      "en": "Japanese",
+      "fr": "Japonais"
+    },
+    "nativeName": "日本語",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "JP"
+    ],
+    "glottocode": "nucl1643"
+  },
+  {
+    "id": "jav",
+    "iso6391": "jv",
+    "name": {
+      "en": "Javanese",
+      "fr": "Javanais"
+    },
+    "nativeName": "Jawa",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "ID",
+      "MY"
+    ],
+    "glottocode": "java1254"
+  },
+  {
+    "id": "jie",
+    "name": {
+      "en": "Jilbe",
+      "fr": "Jilbe"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "jilb1238"
+  },
+  {
+    "id": "jim",
+    "name": {
+      "en": "Jimi",
+      "fr": "Jimi"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "jimi1254",
+    "aliases": [
+      "Jimi (Cameroon)"
+    ]
+  },
+  {
+    "id": "jia",
+    "name": {
+      "en": "Jina",
+      "fr": "Jina"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "TD"
+    ],
+    "glottocode": "jina1244"
+  },
+  {
+    "id": "dyo",
+    "name": {
+      "en": "Jola-Fonyi",
+      "fr": "Diola-fogny"
+    },
+    "nativeName": "Joola",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "GM",
+      "GW",
+      "SN"
+    ],
+    "glottocode": "jola1263"
+  },
+  {
+    "id": "jbu",
+    "name": {
+      "en": "Jukun Takum",
+      "fr": "Jukun Takum"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "juku1254"
+  },
+  {
+    "id": "kbp",
+    "name": {
+      "en": "Kabiyè",
+      "fr": "Kabiyè"
+    },
+    "nativeName": "Kabɩyɛ",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "BJ",
+      "GH",
+      "TG"
+    ],
+    "glottocode": "kabi1261"
+  },
+  {
+    "id": "kea",
+    "name": {
+      "en": "Kabuverdianu",
+      "fr": "Capverdien"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "CV"
+    ],
+    "glottocode": "kabu1256",
+    "aliases": [
+      "Cape Verdean Creole",
+      "créole cap-verdien"
+    ]
+  },
+  {
+    "id": "kab",
+    "name": {
+      "en": "Kabyle",
+      "fr": "Kabyle"
+    },
+    "nativeName": "Taqbaylit",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "DZ"
+    ],
+    "glottocode": "kaby1243"
+  },
+  {
+    "id": "kbr",
+    "name": {
+      "en": "Kafa",
+      "fr": "Kafa"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "ET"
+    ],
+    "glottocode": "kafa1242"
+  },
+  {
+    "id": "kkj",
+    "name": {
+      "en": "Kako",
+      "fr": "Kako"
+    },
+    "nativeName": "Kakɔ",
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CF",
+      "CG",
+      "CM"
+    ],
+    "glottocode": "kako1242"
+  },
+  {
+    "id": "kal",
+    "iso6391": "kl",
+    "name": {
+      "en": "Kalaallisut",
+      "fr": "Groenlandais"
+    },
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "DK",
+      "GL"
+    ],
+    "glottocode": "kala1399",
+    "aliases": [
+      "Greenlandic"
+    ]
+  },
+  {
+    "id": "kln",
+    "name": {
+      "en": "Kalenjin",
+      "fr": "Kalendjin"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "KE",
+      "TZ",
+      "UG"
+    ],
+    "aliases": [
+      "langues kalenjin"
+    ]
+  },
+  {
+    "id": "kam",
+    "name": {
+      "en": "Kamba",
+      "fr": "Kamba"
+    },
+    "nativeName": "Kikamba",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "KE"
+    ],
+    "glottocode": "kamb1297",
+    "aliases": [
+      "Kamba (Kenya)"
+    ]
+  },
+  {
+    "id": "hig",
+    "name": {
+      "en": "Kamwe",
+      "fr": "Kamwe"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "kamw1239"
+  },
+  {
+    "id": "kan",
+    "iso6391": "kn",
+    "name": {
+      "en": "Kannada",
+      "fr": "Kannada"
+    },
+    "nativeName": "ಕನ್ನಡ",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "IN"
+    ],
+    "glottocode": "nucl1305",
+    "aliases": [
+      "kannara"
+    ]
+  },
+  {
+    "id": "kau",
+    "iso6391": "kr",
+    "name": {
+      "en": "Kanuri",
+      "fr": "Kanouri"
+    },
+    "scopes": [
+      "cameroon",
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "CM",
+      "NE",
+      "NG",
+      "SD",
+      "TD"
+    ]
+  },
+  {
+    "id": "klo",
+    "name": {
+      "en": "Kapya",
+      "fr": "Kapya"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "kapy1238"
+  },
+  {
+    "id": "kzr",
+    "name": {
+      "en": "Karang",
+      "fr": "Karang"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "TD"
+    ],
+    "glottocode": "kara1478"
+  },
+  {
+    "id": "kbn",
+    "name": {
+      "en": "Kare",
+      "fr": "Kare"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CF",
+      "CM"
+    ],
+    "glottocode": "kare1338",
+    "aliases": [
+      "Kare (Central African Republic)"
+    ]
+  },
+  {
+    "id": "kai",
+    "name": {
+      "en": "Karekare",
+      "fr": "Karekare"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "NG"
+    ],
+    "glottocode": "kare1348",
+    "aliases": [
+      "Karai-karai"
+    ]
+  },
+  {
+    "id": "kas",
+    "iso6391": "ks",
+    "name": {
+      "en": "Kashmiri",
+      "fr": "Cachemiri"
+    },
+    "nativeName": "کٲشُر",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "IN",
+      "PK"
+    ],
+    "glottocode": "kash1277"
+  },
+  {
+    "id": "kaz",
+    "iso6391": "kk",
+    "name": {
+      "en": "Kazakh",
+      "fr": "Kazakh"
+    },
+    "nativeName": "Қазақ тілі",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AF",
+      "CN",
+      "IR",
+      "KG",
+      "KZ",
+      "MN",
+      "RU",
+      "TJ",
+      "TM",
+      "UZ"
+    ],
+    "glottocode": "kaza1248"
+  },
+  {
+    "id": "dmo",
+    "name": {
+      "en": "Kemedzung",
+      "fr": "Kemedzung"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "keme1240",
+    "aliases": [
+      "Kemezung"
+    ]
+  },
+  {
+    "id": "kvm",
+    "name": {
+      "en": "Kendem",
+      "fr": "Kendem"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "kend1252"
+  },
+  {
+    "id": "ndb",
+    "name": {
+      "en": "Kenswei Nsei",
+      "fr": "Kenswei Nsei"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "kens1251",
+    "aliases": [
+      "Nsei"
+    ]
+  },
+  {
+    "id": "ken",
+    "name": {
+      "en": "Kenyang",
+      "fr": "Kényang"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "keny1279"
+  },
+  {
+    "id": "ker",
+    "name": {
+      "en": "Kera",
+      "fr": "Kéra"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "TD"
+    ],
+    "glottocode": "kera1255"
+  },
+  {
+    "id": "khm",
+    "iso6391": "km",
+    "name": {
+      "en": "Khmer",
+      "fr": "Khmer"
+    },
+    "nativeName": "ខ្មែរ",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "KH",
+      "LA",
+      "TH",
+      "VN"
+    ],
+    "glottocode": "cent1989",
+    "aliases": [
+      "Central Khmer"
+    ]
+  },
+  {
+    "id": "kik",
+    "iso6391": "ki",
+    "name": {
+      "en": "Kikuyu",
+      "fr": "Kikuyu"
+    },
+    "nativeName": "Gikuyu",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "KE"
+    ],
+    "glottocode": "kiku1240"
+  },
+  {
+    "id": "kmb",
+    "name": {
+      "en": "Kimbundu",
+      "fr": "Kimboundou"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "AO",
+      "CD"
+    ],
+    "glottocode": "kimb1241"
+  },
+  {
+    "id": "kin",
+    "iso6391": "rw",
+    "name": {
+      "en": "Kinyarwanda",
+      "fr": "Kinyarwanda"
+    },
+    "nativeName": "Ikinyarwanda",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "BI",
+      "CD",
+      "RW",
+      "TZ",
+      "UG"
+    ],
+    "glottocode": "kiny1244"
+  },
+  {
+    "id": "ktu",
+    "name": {
+      "en": "Kituba",
+      "fr": "Kituba"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "CD"
+    ],
+    "glottocode": "kitu1246",
+    "aliases": [
+      "Kituba (Democratic Republic of Congo)"
+    ]
+  },
+  {
+    "id": "biw",
+    "name": {
+      "en": "Kol",
+      "fr": "Kol"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "kolc1235",
+    "aliases": [
+      "Kol (Cameroon)"
+    ]
+  },
+  {
+    "id": "klc",
+    "name": {
+      "en": "Kolbila",
+      "fr": "Kolbila"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "kolb1240"
+  },
+  {
+    "id": "bkm",
+    "name": {
+      "en": "Kom",
+      "fr": "Kom"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "komc1235",
+    "aliases": [
+      "Kom (Cameroon)"
+    ]
+  },
+  {
+    "id": "kmy",
+    "name": {
+      "en": "Koma",
+      "fr": "Koma"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "koma1266",
+    "aliases": [
+      "Koma Ndera"
+    ]
+  },
+  {
+    "id": "kom",
+    "iso6391": "kv",
+    "name": {
+      "en": "Komi",
+      "fr": "Komi"
+    },
+    "nativeName": "Коми кыв",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "RU"
+    ]
+  },
+  {
+    "id": "kon",
+    "iso6391": "kg",
+    "name": {
+      "en": "Kongo",
+      "fr": "Kikongo"
+    },
+    "nativeName": "Kikongo",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "AO",
+      "CD",
+      "CG"
+    ]
+  },
+  {
+    "id": "ozm",
+    "name": {
+      "en": "Koonzime",
+      "fr": "Koonzime"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "koon1245",
+    "aliases": [
+      "Nzime"
+    ]
+  },
+  {
+    "id": "kor",
+    "iso6391": "ko",
+    "name": {
+      "en": "Korean",
+      "fr": "Coréen"
+    },
+    "nativeName": "한국어",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "CN",
+      "KP",
+      "KR",
+      "RU"
+    ],
+    "glottocode": "kore1280"
+  },
+  {
+    "id": "kid",
+    "name": {
+      "en": "Koshin",
+      "fr": "Koshin"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "kosh1246"
+  },
+  {
+    "id": "khq",
+    "name": {
+      "en": "Koyra Chiini",
+      "fr": "Koyra Chiini"
+    },
+    "nativeName": "Koyra ciini",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "ML",
+      "MR"
+    ],
+    "glottocode": "koyr1240",
+    "aliases": [
+      "Koyra Chiini Songhay"
+    ]
+  },
+  {
+    "id": "ses",
+    "name": {
+      "en": "Koyraboro Senni",
+      "fr": "Koyraboro Senni"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "ML",
+      "NE"
+    ],
+    "glottocode": "koyr1242",
+    "aliases": [
+      "Koyraboro Senni Songhai"
+    ]
+  },
+  {
+    "id": "kpe",
+    "name": {
+      "en": "Kpelle",
+      "fr": "Kpellé"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "GN",
+      "LR"
+    ]
+  },
+  {
+    "id": "kri",
+    "name": {
+      "en": "Krio",
+      "fr": "Krio"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "GM",
+      "GN",
+      "SL",
+      "SN",
+      "US"
+    ],
+    "glottocode": "krio1253"
+  },
+  {
+    "id": "kua",
+    "iso6391": "kj",
+    "name": {
+      "en": "Kuanyama",
+      "fr": "Kuanyama"
+    },
+    "nativeName": "Kwanyama",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "AO",
+      "NA"
+    ],
+    "glottocode": "kuan1247"
+  },
+  {
+    "id": "kfn",
+    "name": {
+      "en": "Kuk",
+      "fr": "Kuk"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "kukk1239"
+  },
+  {
+    "id": "kfl",
+    "name": {
+      "en": "Kung",
+      "fr": "Kung"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "kung1260"
+  },
+  {
+    "id": "xuo",
+    "name": {
+      "en": "Kuo",
+      "fr": "Kuo"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "TD"
+    ],
+    "glottocode": "kuoo1238"
+  },
+  {
+    "id": "kur",
+    "iso6391": "ku",
+    "name": {
+      "en": "Kurdish",
+      "fr": "Kurde"
+    },
+    "nativeName": "Kurdî (kurmancî)",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AM",
+      "AZ",
+      "IQ",
+      "IR",
+      "JO",
+      "KW",
+      "SY",
+      "TM",
+      "TR"
+    ]
+  },
+  {
+    "id": "kub",
+    "name": {
+      "en": "Kutep",
+      "fr": "Kutep"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "kute1248",
+    "aliases": [
+      "Kuteb"
+    ]
+  },
+  {
+    "id": "bko",
+    "name": {
+      "en": "Kwa'",
+      "fr": "Kwa'"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "kwaa1265",
+    "aliases": [
+      "Nsiteu-Kwa'"
+    ]
+  },
+  {
+    "id": "kdz",
+    "name": {
+      "en": "Kwaja",
+      "fr": "Kwaja"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "kwaj1242",
+    "aliases": [
+      "Kwaja-Ndaktup"
+    ]
+  },
+  {
+    "id": "kwu",
+    "name": {
+      "en": "Kwakum",
+      "fr": "Kwakum"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "kwak1266"
+  },
+  {
+    "id": "knp",
+    "name": {
+      "en": "Kwanja",
+      "fr": "Kwanja"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "kwan1276"
+  },
+  {
+    "id": "nmg",
+    "name": {
+      "en": "Kwasio",
+      "fr": "Ngoumba"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "GQ"
+    ],
+    "glottocode": "kwas1243"
+  },
+  {
+    "id": "kir",
+    "iso6391": "ky",
+    "name": {
+      "en": "Kyrgyz",
+      "fr": "Kirghize"
+    },
+    "nativeName": "Кыргызча",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AF",
+      "CN",
+      "KG",
+      "KZ",
+      "TJ",
+      "UZ"
+    ],
+    "glottocode": "kirg1245",
+    "aliases": [
+      "Kirghiz"
+    ]
+  },
+  {
+    "id": "lbi",
+    "name": {
+      "en": "La'bi",
+      "fr": "La'bi"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "labi1244"
+  },
+  {
+    "id": "kot",
+    "name": {
+      "en": "Lagwan",
+      "fr": "Lagwan"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG",
+      "TD"
+    ],
+    "glottocode": "lagw1237"
+  },
+  {
+    "id": "lmx",
+    "name": {
+      "en": "Laimbue",
+      "fr": "Laimbue"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "laim1240"
+  },
+  {
+    "id": "lns",
+    "name": {
+      "en": "Lamnso'",
+      "fr": "Lamnso'"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "lamn1239",
+    "aliases": [
+      "Nso"
+    ]
+  },
+  {
+    "id": "laj",
+    "name": {
+      "en": "Lango",
+      "fr": "Lango"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "UG"
+    ],
+    "glottocode": "lang1324",
+    "aliases": [
+      "Lango (Uganda)"
+    ]
+  },
+  {
+    "id": "lao",
+    "iso6391": "lo",
+    "name": {
+      "en": "Lao",
+      "fr": "Lao"
+    },
+    "nativeName": "ລາວ",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "KH",
+      "LA",
+      "TH"
+    ],
+    "glottocode": "laoo1244"
+  },
+  {
+    "id": "lat",
+    "iso6391": "la",
+    "name": {
+      "en": "Latin",
+      "fr": "Latin"
+    },
+    "nativeName": "Lingua latina",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "VA"
+    ],
+    "glottocode": "lati1261"
+  },
+  {
+    "id": "lav",
+    "iso6391": "lv",
+    "name": {
+      "en": "Latvian",
+      "fr": "Letton"
+    },
+    "nativeName": "Latviešu",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BY",
+      "EE",
+      "LT",
+      "LV",
+      "RU"
+    ],
+    "glottocode": "latv1249"
+  },
+  {
+    "id": "lfa",
+    "name": {
+      "en": "Lefa",
+      "fr": "Lefa"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "lefa1242",
+    "aliases": [
+      "Fa'"
+    ]
+  },
+  {
+    "id": "leo",
+    "name": {
+      "en": "Leti",
+      "fr": "Leti"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "leti1245",
+    "aliases": [
+      "Leti (Cameroon)"
+    ]
+  },
+  {
+    "id": "ayl",
+    "name": {
+      "en": "Libyan Arabic",
+      "fr": "Arabe libyen"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "EG",
+      "LY",
+      "NE"
+    ],
+    "glottocode": "liby1240"
+  },
+  {
+    "id": "add",
+    "name": {
+      "en": "Lidzonka",
+      "fr": "Dzodinka"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "dzod1238"
+  },
+  {
+    "id": "lmp",
+    "name": {
+      "en": "Limbum",
+      "fr": "Limbum"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "limb1268"
+  },
+  {
+    "id": "lim",
+    "iso6391": "li",
+    "name": {
+      "en": "Limburgish",
+      "fr": "Limbourgeois"
+    },
+    "nativeName": "Lèmbörgs",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BE",
+      "DE",
+      "NL"
+    ],
+    "glottocode": "limb1263",
+    "aliases": [
+      "Limburgan",
+      "limbourgeoise"
+    ]
+  },
+  {
+    "id": "lin",
+    "iso6391": "ln",
+    "name": {
+      "en": "Lingala",
+      "fr": "Lingala"
+    },
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "CD",
+      "CF",
+      "CG"
+    ],
+    "glottocode": "ling1263",
+    "aliases": [
+      "Kinshasa Lingala"
+    ]
+  },
+  {
+    "id": "lit",
+    "iso6391": "lt",
+    "name": {
+      "en": "Lithuanian",
+      "fr": "Lituanien"
+    },
+    "nativeName": "Lietuvių",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BY",
+      "LT",
+      "LV",
+      "PL",
+      "RU"
+    ],
+    "glottocode": "lith1251"
+  },
+  {
+    "id": "wok",
+    "name": {
+      "en": "Longto",
+      "fr": "Longto"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "long1387",
+    "aliases": [
+      "Voko"
+    ]
+  },
+  {
+    "id": "loz",
+    "name": {
+      "en": "Lozi",
+      "fr": "Lozi"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "BW",
+      "NA",
+      "ZM",
+      "ZW"
+    ],
+    "glottocode": "lozi1239"
+  },
+  {
+    "id": "lub",
+    "iso6391": "lu",
+    "name": {
+      "en": "Luba-Katanga",
+      "fr": "Luba-Katanga"
+    },
+    "nativeName": "Tshiluba",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "CD"
+    ],
+    "glottocode": "luba1250",
+    "aliases": [
+      "luba-katanga (kiluba)"
+    ]
+  },
+  {
+    "id": "lua",
+    "name": {
+      "en": "Luba-Lulua",
+      "fr": "Luba-kasaï"
+    },
+    "nativeName": "Tshiluba",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "AO",
+      "CD"
+    ],
+    "glottocode": "luba1249",
+    "aliases": [
+      "luba-kasaï (ciluba)"
+    ]
+  },
+  {
+    "id": "lun",
+    "name": {
+      "en": "Lunda",
+      "fr": "Lunda"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "AO",
+      "CD",
+      "ZM"
+    ],
+    "glottocode": "lund1266"
+  },
+  {
+    "id": "luw",
+    "name": {
+      "en": "Luo (Cameroon)",
+      "fr": "Luo (Cameroun)"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "luoc1235",
+    "aliases": [
+      "Luo"
+    ]
+  },
+  {
+    "id": "ltz",
+    "iso6391": "lb",
+    "name": {
+      "en": "Luxembourgish",
+      "fr": "Luxembourgeois"
+    },
+    "nativeName": "Lëtzebuergesch",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BE",
+      "DE",
+      "FR",
+      "LU"
+    ],
+    "glottocode": "luxe1241",
+    "aliases": [
+      "Moselle Franconian"
+    ]
+  },
+  {
+    "id": "luy",
+    "name": {
+      "en": "Luyia",
+      "fr": "Luyia"
+    },
+    "nativeName": "Luluhia",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "KE",
+      "TZ",
+      "UG"
+    ],
+    "aliases": [
+      "Luhya",
+      "langues luyia"
+    ]
+  },
+  {
+    "id": "ffm",
+    "name": {
+      "en": "Maasina Fulfulde",
+      "fr": "Peul de Maasina"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "BF",
+      "CI",
+      "GH",
+      "ML",
+      "MR",
+      "NE"
+    ],
+    "glottocode": "maas1239"
+  },
+  {
+    "id": "mkd",
+    "iso6391": "mk",
+    "name": {
+      "en": "Macedonian",
+      "fr": "Macédonien"
+    },
+    "nativeName": "Македонски",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AL",
+      "BG",
+      "GR",
+      "MK",
+      "RS"
+    ],
+    "glottocode": "mace1250"
+  },
+  {
+    "id": "mxu",
+    "name": {
+      "en": "Mada",
+      "fr": "Mada"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mada1293",
+    "aliases": [
+      "Mada (Cameroon)",
+      "Maɗa"
+    ]
+  },
+  {
+    "id": "maf",
+    "name": {
+      "en": "Mafa",
+      "fr": "Mafa"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "mafa1239"
+  },
+  {
+    "id": "xmj",
+    "name": {
+      "en": "Majera",
+      "fr": "Majera"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "TD"
+    ],
+    "glottocode": "maje1243"
+  },
+  {
+    "id": "mcp",
+    "name": {
+      "en": "Makaa",
+      "fr": "Maka"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "maka1304"
+  },
+  {
+    "id": "vmw",
+    "name": {
+      "en": "Makhuwa",
+      "fr": "Macua"
+    },
+    "nativeName": "Emakhuwa",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "MZ"
+    ],
+    "glottocode": "makh1264",
+    "aliases": [
+      "makua"
+    ]
+  },
+  {
+    "id": "kde",
+    "name": {
+      "en": "Makonde",
+      "fr": "Makondé"
+    },
+    "nativeName": "Chimakonde",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "MZ",
+      "TZ"
+    ],
+    "glottocode": "mako1251"
+  },
+  {
+    "id": "mlg",
+    "iso6391": "mg",
+    "name": {
+      "en": "Malagasy",
+      "fr": "Malgache"
+    },
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "MG"
+    ]
+  },
+  {
+    "id": "msa",
+    "iso6391": "ms",
+    "name": {
+      "en": "Malay",
+      "fr": "Malais"
+    },
+    "nativeName": "Melayu",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AU",
+      "BN",
+      "CC",
+      "ID",
+      "MY",
+      "NL",
+      "PH",
+      "SA",
+      "SG",
+      "TH",
+      "US"
+    ],
+    "aliases": [
+      "Malay (macrolanguage)"
+    ]
+  },
+  {
+    "id": "mal",
+    "iso6391": "ml",
+    "name": {
+      "en": "Malayalam",
+      "fr": "Malayalam"
+    },
+    "nativeName": "മലയാളം",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "IN"
+    ],
+    "glottocode": "mala1464"
+  },
+  {
+    "id": "mxf",
+    "name": {
+      "en": "Malgbe",
+      "fr": "Malgbe"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "TD"
+    ],
+    "glottocode": "malg1250"
+  },
+  {
+    "id": "mzd",
+    "name": {
+      "en": "Malimba",
+      "fr": "Malimba"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mali1280",
+    "aliases": [
+      "Limba"
+    ]
+  },
+  {
+    "id": "mlt",
+    "iso6391": "mt",
+    "name": {
+      "en": "Maltese",
+      "fr": "Maltais"
+    },
+    "nativeName": "Malti",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "MT"
+    ],
+    "glottocode": "malt1254"
+  },
+  {
+    "id": "mcs",
+    "name": {
+      "en": "Mambai",
+      "fr": "Mambay"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "TD"
+    ],
+    "glottocode": "mamb1294",
+    "aliases": [
+      "Mangbai"
+    ]
+  },
+  {
+    "id": "man",
+    "name": {
+      "en": "Mandingo",
+      "fr": "Mandingue"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "CI",
+      "GM",
+      "GN",
+      "GW",
+      "LR",
+      "ML",
+      "MR",
+      "SL",
+      "SN"
+    ],
+    "aliases": [
+      "Manding",
+      "langues mandingues"
+    ]
+  },
+  {
+    "id": "mnk",
+    "name": {
+      "en": "Mandinka",
+      "fr": "Mandinka"
+    },
+    "nativeName": "Mandinka kaŋo",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "GM",
+      "GN",
+      "GW",
+      "SN"
+    ],
+    "glottocode": "mand1436"
+  },
+  {
+    "id": "myg",
+    "name": {
+      "en": "Manta",
+      "fr": "Manta"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mant1267"
+  },
+  {
+    "id": "glv",
+    "iso6391": "gv",
+    "name": {
+      "en": "Manx",
+      "fr": "Mannois"
+    },
+    "nativeName": "Gaelg",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "GB",
+      "IM"
+    ],
+    "glottocode": "manx1243"
+  },
+  {
+    "id": "mri",
+    "iso6391": "mi",
+    "name": {
+      "en": "Māori",
+      "fr": "Māori"
+    },
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "NZ"
+    ],
+    "glottocode": "maor1246"
+  },
+  {
+    "id": "mar",
+    "iso6391": "mr",
+    "name": {
+      "en": "Marathi",
+      "fr": "Marathi"
+    },
+    "nativeName": "मराठी",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "IN"
+    ],
+    "glottocode": "mara1378"
+  },
+  {
+    "id": "mah",
+    "iso6391": "mh",
+    "name": {
+      "en": "Marshallese",
+      "fr": "Marshallais"
+    },
+    "nativeName": "Kajin Aelōñ Kein",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "MH"
+    ],
+    "glottocode": "mars1254"
+  },
+  {
+    "id": "mas",
+    "name": {
+      "en": "Masai",
+      "fr": "Maasaï"
+    },
+    "nativeName": "Maa",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "KE",
+      "TZ"
+    ],
+    "glottocode": "masa1300"
+  },
+  {
+    "id": "mcn",
+    "name": {
+      "en": "Masana",
+      "fr": "Massa"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "TD"
+    ],
+    "glottocode": "masa1322"
+  },
+  {
+    "id": "msv",
+    "name": {
+      "en": "Maslam",
+      "fr": "Maslam"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "TD"
+    ],
+    "glottocode": "masl1241"
+  },
+  {
+    "id": "mfh",
+    "name": {
+      "en": "Matal",
+      "fr": "Mouktélé"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mata1306"
+  },
+  {
+    "id": "dkx",
+    "name": {
+      "en": "Mazagway",
+      "fr": "Mazagway"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "maza1304"
+  },
+  {
+    "id": "mtk",
+    "name": {
+      "en": "Mbe'",
+      "fr": "Mbe'"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mbee1250"
+  },
+  {
+    "id": "emz",
+    "name": {
+      "en": "Mbessa",
+      "fr": "Mbessa"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mbes1239"
+  },
+  {
+    "id": "mbo",
+    "name": {
+      "en": "Mbo",
+      "fr": "Mbo"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mboc1235",
+    "aliases": [
+      "Mbo (Cameroon)"
+    ]
+  },
+  {
+    "id": "xmb",
+    "name": {
+      "en": "Mbonga",
+      "fr": "Mbonga"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mbon1252",
+    "aliases": [
+      "Mboa"
+    ]
+  },
+  {
+    "id": "bgu",
+    "name": {
+      "en": "Mbongno",
+      "fr": "Kamkam"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "mbon1253"
+  },
+  {
+    "id": "xmd",
+    "name": {
+      "en": "Mbudum",
+      "fr": "Mbudum"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mbed1242",
+    "aliases": [
+      "Mbedam"
+    ]
+  },
+  {
+    "id": "bpc",
+    "name": {
+      "en": "Mbuk",
+      "fr": "Mbuk"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mbuk1244"
+  },
+  {
+    "id": "mqb",
+    "name": {
+      "en": "Mbuko",
+      "fr": "Mbuko"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mbuk1243"
+  },
+  {
+    "id": "mlb",
+    "name": {
+      "en": "Mbule",
+      "fr": "Mbule"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mbul1262"
+  },
+  {
+    "id": "mdd",
+    "name": {
+      "en": "Mbum",
+      "fr": "Mboum"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CF",
+      "CM"
+    ],
+    "glottocode": "mbum1254"
+  },
+  {
+    "id": "byv",
+    "name": {
+      "en": "Medumba",
+      "fr": "Médumba"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "medu1238"
+  },
+  {
+    "id": "mfj",
+    "name": {
+      "en": "Mefele",
+      "fr": "Mefele"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mefe1242"
+  },
+  {
+    "id": "mfd",
+    "name": {
+      "en": "Mendankwe-Nkwen",
+      "fr": "Mendankwe-Nkwen"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mend1261"
+  },
+  {
+    "id": "men",
+    "name": {
+      "en": "Mende",
+      "fr": "Mendé"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "GN",
+      "LR",
+      "SL"
+    ],
+    "glottocode": "mend1266",
+    "aliases": [
+      "Mende (Sierra Leone)"
+    ]
+  },
+  {
+    "id": "xmg",
+    "name": {
+      "en": "Mengaka",
+      "fr": "Mengaka"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "meng1264",
+    "aliases": [
+      "Məgaka"
+    ]
+  },
+  {
+    "id": "mea",
+    "name": {
+      "en": "Menka",
+      "fr": "Menka"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "menk1238"
+  },
+  {
+    "id": "meq",
+    "name": {
+      "en": "Merey",
+      "fr": "Merey"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mere1246"
+  },
+  {
+    "id": "mer",
+    "name": {
+      "en": "Meru",
+      "fr": "Meru"
+    },
+    "nativeName": "Kĩmĩrũ",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "KE"
+    ],
+    "glottocode": "meru1245"
+  },
+  {
+    "id": "iyo",
+    "name": {
+      "en": "Mesaka",
+      "fr": "Mesaka"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "mesa1245",
+    "aliases": [
+      "Ugare"
+    ]
+  },
+  {
+    "id": "mgo",
+    "name": {
+      "en": "Meta'",
+      "fr": "Meta'"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "meta1238"
+  },
+  {
+    "id": "nfu",
+    "name": {
+      "en": "Mfumte",
+      "fr": "Mfumte"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "mfum1238",
+    "aliases": [
+      "Southern Mfumte"
+    ]
+  },
+  {
+    "id": "hna",
+    "name": {
+      "en": "Mina",
+      "fr": "Mina"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mina1276",
+    "aliases": [
+      "Mina (Cameroon)",
+      "Hina"
+    ]
+  },
+  {
+    "id": "mmu",
+    "name": {
+      "en": "Mmaala",
+      "fr": "Mmaala"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mmaa1238"
+  },
+  {
+    "id": "bfm",
+    "name": {
+      "en": "Mmen",
+      "fr": "Mmen"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mmen1238"
+  },
+  {
+    "id": "mif",
+    "name": {
+      "en": "Mofu-Gudur",
+      "fr": "Mofu-Gudur"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mofu1248"
+  },
+  {
+    "id": "bri",
+    "name": {
+      "en": "Mokpwe",
+      "fr": "Bakweri"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mokp1239",
+    "aliases": [
+      "Kpwe"
+    ]
+  },
+  {
+    "id": "mlw",
+    "name": {
+      "en": "Moloko",
+      "fr": "Moloko"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "molo1266"
+  },
+  {
+    "id": "ver",
+    "name": {
+      "en": "Mom Jango",
+      "fr": "Mom Jango"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "momj1237",
+    "aliases": [
+      "Vere"
+    ]
+  },
+  {
+    "id": "mon",
+    "iso6391": "mn",
+    "name": {
+      "en": "Mongolian",
+      "fr": "Mongol"
+    },
+    "nativeName": "Монгол",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "CN",
+      "MN",
+      "RU"
+    ]
+  },
+  {
+    "id": "mru",
+    "name": {
+      "en": "Mono",
+      "fr": "Mono"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mono1269",
+    "aliases": [
+      "Mono (Cameroon)"
+    ]
+  },
+  {
+    "id": "mfe",
+    "name": {
+      "en": "Morisyen",
+      "fr": "Créole mauricien"
+    },
+    "nativeName": "Kreol morisien",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "MU"
+    ],
+    "glottocode": "mori1278",
+    "aliases": [
+      "Mauritian Creole"
+    ]
+  },
+  {
+    "id": "ary",
+    "name": {
+      "en": "Moroccan Arabic",
+      "fr": "Arabe marocain"
+    },
+    "nativeName": "الداريجة",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "DZ",
+      "EH",
+      "MA"
+    ],
+    "glottocode": "moro1292"
+  },
+  {
+    "id": "mos",
+    "name": {
+      "en": "Mossi",
+      "fr": "Moré"
+    },
+    "nativeName": "Mòoré",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "BF",
+      "CI",
+      "GH",
+      "ML",
+      "TG"
+    ],
+    "glottocode": "moss1236"
+  },
+  {
+    "id": "mpi",
+    "name": {
+      "en": "Mpade",
+      "fr": "Makari"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG",
+      "TD"
+    ],
+    "glottocode": "mpad1242"
+  },
+  {
+    "id": "mcx",
+    "name": {
+      "en": "Mpiemo",
+      "fr": "Mpiemo"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CF",
+      "CG",
+      "CM"
+    ],
+    "glottocode": "mpie1238"
+  },
+  {
+    "id": "mgg",
+    "name": {
+      "en": "Mpumpong",
+      "fr": "Mpumpong"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CG",
+      "CM"
+    ],
+    "glottocode": "mpon1254",
+    "aliases": [
+      "Mpongmpong"
+    ]
+  },
+  {
+    "id": "kqx",
+    "name": {
+      "en": "Mser",
+      "fr": "Mser"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "TD"
+    ],
+    "glottocode": "mser1242"
+  },
+  {
+    "id": "boe",
+    "name": {
+      "en": "Mundabli-Mufu",
+      "fr": "Mundabli"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mund1328"
+  },
+  {
+    "id": "mua",
+    "name": {
+      "en": "Mundang",
+      "fr": "Moundang"
+    },
+    "nativeName": "Mundaŋ",
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "TD"
+    ],
+    "glottocode": "mund1325"
+  },
+  {
+    "id": "mnf",
+    "name": {
+      "en": "Mundani",
+      "fr": "Mundani"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mund1327"
+  },
+  {
+    "id": "mhk",
+    "name": {
+      "en": "Mungaka",
+      "fr": "Mungaka"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "mung1266",
+    "aliases": [
+      "Nga'ka"
+    ]
+  },
+  {
+    "id": "mse",
+    "name": {
+      "en": "Musey",
+      "fr": "Moussey"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "TD"
+    ],
+    "glottocode": "muse1242"
+  },
+  {
+    "id": "mug",
+    "name": {
+      "en": "Musgu",
+      "fr": "Mousgoum"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "TD"
+    ],
+    "glottocode": "musg1254"
+  },
+  {
+    "id": "muy",
+    "name": {
+      "en": "Muyang",
+      "fr": "Muyang"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "muya1243"
+  },
+  {
+    "id": "nqo",
+    "name": {
+      "en": "N'Ko",
+      "fr": "N'Ko"
+    },
+    "nativeName": "ߒߞߏ",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "BF",
+      "CI",
+      "GM",
+      "GN",
+      "GW",
+      "LR",
+      "ML",
+      "SL",
+      "SN"
+    ],
+    "glottocode": "nkoa1234"
+  },
+  {
+    "id": "bzv",
+    "name": {
+      "en": "Naami",
+      "fr": "Naami"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "bebe1250",
+    "aliases": [
+      "Bebe"
+    ]
+  },
+  {
+    "id": "mff",
+    "name": {
+      "en": "Naki",
+      "fr": "Naki"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "naki1238"
+  },
+  {
+    "id": "naq",
+    "name": {
+      "en": "Nama",
+      "fr": "Nama"
+    },
+    "nativeName": "Khoekhoegowab",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "BW",
+      "NA",
+      "ZA"
+    ],
+    "glottocode": "nama1264",
+    "aliases": [
+      "Khoekhoe",
+      "Nama (Namibia)"
+    ]
+  },
+  {
+    "id": "nau",
+    "iso6391": "na",
+    "name": {
+      "en": "Nauru",
+      "fr": "Nauruan"
+    },
+    "nativeName": "Dorerin Naoero",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "NR"
+    ],
+    "glottocode": "naur1243"
+  },
+  {
+    "id": "nav",
+    "iso6391": "nv",
+    "name": {
+      "en": "Navajo",
+      "fr": "Navajo"
+    },
+    "nativeName": "Diné",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "US"
+    ],
+    "glottocode": "nava1243"
+  },
+  {
+    "id": "ncr",
+    "name": {
+      "en": "Ncane",
+      "fr": "Ncane"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "ncan1245",
+    "aliases": [
+      "Ncane-Mungong"
+    ]
+  },
+  {
+    "id": "nnz",
+    "name": {
+      "en": "Nda'nda'",
+      "fr": "Nda'nda'"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "ndan1241"
+  },
+  {
+    "id": "gke",
+    "name": {
+      "en": "Ndai",
+      "fr": "Ndai"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "ndai1238"
+  },
+  {
+    "id": "ndc",
+    "name": {
+      "en": "Ndau",
+      "fr": "Ndau"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "MZ",
+      "ZW"
+    ],
+    "glottocode": "ndau1241"
+  },
+  {
+    "id": "nml",
+    "name": {
+      "en": "Ndemli",
+      "fr": "Ndemli"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "ndem1249"
+  },
+  {
+    "id": "ndo",
+    "iso6391": "ng",
+    "name": {
+      "en": "Ndonga",
+      "fr": "Ndonga"
+    },
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "AO",
+      "NA"
+    ],
+    "glottocode": "ndon1254"
+  },
+  {
+    "id": "ndr",
+    "name": {
+      "en": "Ndoola",
+      "fr": "Ndoola"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "ndoo1241",
+    "aliases": [
+      "Ndoro"
+    ]
+  },
+  {
+    "id": "nep",
+    "iso6391": "ne",
+    "name": {
+      "en": "Nepali",
+      "fr": "Népalais"
+    },
+    "nativeName": "नेपाली",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "NP"
+    ],
+    "aliases": [
+      "Nepali (macrolanguage)"
+    ]
+  },
+  {
+    "id": "nbv",
+    "name": {
+      "en": "Ngamambo",
+      "fr": "Ngamambo"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "ngam1267"
+  },
+  {
+    "id": "sba",
+    "name": {
+      "en": "Ngambay",
+      "fr": "Ngambay"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG",
+      "TD"
+    ],
+    "glottocode": "ngam1268"
+  },
+  {
+    "id": "nge",
+    "name": {
+      "en": "Ngemba",
+      "fr": "Ngemba"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "ngem1255",
+    "aliases": [
+      "Mankon"
+    ]
+  },
+  {
+    "id": "ngj",
+    "name": {
+      "en": "Ngie",
+      "fr": "Ngie"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "ngie1242"
+  },
+  {
+    "id": "nnh",
+    "name": {
+      "en": "Ngiemboon",
+      "fr": "Ngiemboon"
+    },
+    "nativeName": "Shwóŋò ngiembɔɔn",
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "ngie1241"
+  },
+  {
+    "id": "jgo",
+    "name": {
+      "en": "Ngomba",
+      "fr": "Ngomba"
+    },
+    "nativeName": "Ndaꞌa",
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "ngom1272"
+  },
+  {
+    "id": "nla",
+    "name": {
+      "en": "Ngombale",
+      "fr": "Ngombale"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "ngom1271"
+  },
+  {
+    "id": "nsh",
+    "name": {
+      "en": "Ngoshie",
+      "fr": "Ngoshie"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "ngos1238"
+  },
+  {
+    "id": "ndn",
+    "name": {
+      "en": "Ngundi",
+      "fr": "Ngundi"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CF",
+      "CG",
+      "CM"
+    ],
+    "glottocode": "ngun1270",
+    "aliases": [
+      "Ngondi"
+    ]
+  },
+  {
+    "id": "nwe",
+    "name": {
+      "en": "Ngwe",
+      "fr": "Ngwe"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "ngwe1238"
+  },
+  {
+    "id": "ngn",
+    "name": {
+      "en": "Ngwo",
+      "fr": "Ngwo"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "ngwo1241"
+  },
+  {
+    "id": "mzk",
+    "name": {
+      "en": "Nigeria Mambila",
+      "fr": "Mambila du Nigeria"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "nige1255",
+    "aliases": [
+      "Western Mambila"
+    ]
+  },
+  {
+    "id": "fuv",
+    "name": {
+      "en": "Nigerian Fulfulde",
+      "fr": "Peul Nigérian"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG",
+      "TD"
+    ],
+    "glottocode": "nige1253",
+    "aliases": [
+      "Hausa States Fulfulde"
+    ]
+  },
+  {
+    "id": "pcm",
+    "name": {
+      "en": "Nigerian Pidgin",
+      "fr": "Pidgin Nigérian"
+    },
+    "nativeName": "Naijíriá Píjin",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "NG"
+    ],
+    "glottocode": "nige1257"
+  },
+  {
+    "id": "njj",
+    "name": {
+      "en": "Njen",
+      "fr": "Njen"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "njen1238"
+  },
+  {
+    "id": "njy",
+    "name": {
+      "en": "Njyem",
+      "fr": "Ndjem"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CG",
+      "CM"
+    ],
+    "glottocode": "njye1238",
+    "aliases": [
+      "Njem"
+    ]
+  },
+  {
+    "id": "nkc",
+    "name": {
+      "en": "Nkongho",
+      "fr": "Nkongho"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "nkon1247"
+  },
+  {
+    "id": "lem",
+    "name": {
+      "en": "Nomaande",
+      "fr": "Nomaande"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "noma1260",
+    "aliases": [
+      "Mandi"
+    ]
+  },
+  {
+    "id": "nhu",
+    "name": {
+      "en": "Noone",
+      "fr": "Noone"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "noon1243",
+    "aliases": [
+      "Noni"
+    ]
+  },
+  {
+    "id": "fll",
+    "name": {
+      "en": "North Fali",
+      "fr": "North Fali"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "nort2770"
+  },
+  {
+    "id": "gis",
+    "name": {
+      "en": "North Giziga",
+      "fr": "Guiziga du Nord"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "nort3047"
+  },
+  {
+    "id": "mfk",
+    "name": {
+      "en": "North Mofu",
+      "fr": "Mofu du Nord"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "nort3046"
+  },
+  {
+    "id": "nde",
+    "iso6391": "nd",
+    "name": {
+      "en": "North Ndebele",
+      "fr": "Ndébélé du Nord"
+    },
+    "nativeName": "IsiNdebele",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "BW",
+      "ZM",
+      "ZW"
+    ],
+    "glottocode": "nort2795",
+    "aliases": [
+      "Northern Ndebele",
+      "sindebele",
+      "Zimbabwean Ndebele"
+    ]
+  },
+  {
+    "id": "sme",
+    "iso6391": "se",
+    "name": {
+      "en": "Northern Sami",
+      "fr": "Same du Nord"
+    },
+    "nativeName": "Davvisámegiella",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "FI",
+      "NO",
+      "RU",
+      "SE"
+    ],
+    "glottocode": "nort2671",
+    "aliases": [
+      "North Saami"
+    ]
+  },
+  {
+    "id": "nso",
+    "name": {
+      "en": "Northern Sotho",
+      "fr": "Sotho du Nord"
+    },
+    "nativeName": "Sesotho sa Leboa",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "BW",
+      "ZA"
+    ],
+    "glottocode": "pedi1238",
+    "aliases": [
+      "Pedi"
+    ]
+  },
+  {
+    "id": "gya",
+    "name": {
+      "en": "Northwest Gbaya",
+      "fr": "Gbaya"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CF",
+      "CG",
+      "CM",
+      "NG"
+    ],
+    "glottocode": "nort2775",
+    "aliases": [
+      "Yaayuwee"
+    ]
+  },
+  {
+    "id": "nor",
+    "iso6391": "no",
+    "name": {
+      "en": "Norwegian",
+      "fr": "Norvégien"
+    },
+    "nativeName": "Norsk",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "FI",
+      "NO",
+      "RU",
+      "SE",
+      "SJ"
+    ],
+    "glottocode": "norw1258"
+  },
+  {
+    "id": "nob",
+    "iso6391": "nb",
+    "name": {
+      "en": "Norwegian Bokmål",
+      "fr": "Norvégien Bokmål"
+    },
+    "nativeName": "Norsk bokmål",
+    "scopes": [
+      "world"
+    ],
+    "aliases": [
+      "Bokmål"
+    ]
+  },
+  {
+    "id": "nno",
+    "iso6391": "nn",
+    "name": {
+      "en": "Norwegian Nynorsk",
+      "fr": "Norvégien Nynorsk"
+    },
+    "nativeName": "Norsk nynorsk",
+    "scopes": [
+      "world"
+    ],
+    "aliases": [
+      "Nynorsk"
+    ]
+  },
+  {
+    "id": "baf",
+    "name": {
+      "en": "Nubaca",
+      "fr": "Baca"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "nuba1241"
+  },
+  {
+    "id": "nus",
+    "name": {
+      "en": "Nuer",
+      "fr": "Nuer"
+    },
+    "nativeName": "Thok Nath",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "ET",
+      "SS"
+    ],
+    "glottocode": "nuer1246"
+  },
+  {
+    "id": "yas",
+    "name": {
+      "en": "Nugunu",
+      "fr": "Nugunu"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "nugu1242",
+    "aliases": [
+      "Nugunu (Cameroon)",
+      "Gunu"
+    ]
+  },
+  {
+    "id": "nup",
+    "name": {
+      "en": "Nupe-Nupe-Tako",
+      "fr": "Nupe"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "NG"
+    ],
+    "glottocode": "nupe1254"
+  },
+  {
+    "id": "nyy",
+    "name": {
+      "en": "Nyakyusa-Ngonde",
+      "fr": "Nyakyusa"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "MW",
+      "TZ"
+    ],
+    "glottocode": "nyak1260"
+  },
+  {
+    "id": "nym",
+    "name": {
+      "en": "Nyamwezi",
+      "fr": "Nyamwezi"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "TZ"
+    ],
+    "glottocode": "nyam1276"
+  },
+  {
+    "id": "nya",
+    "iso6391": "ny",
+    "name": {
+      "en": "Nyanja",
+      "fr": "Chewa"
+    },
+    "nativeName": "Chicheŵa",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "MW",
+      "MZ",
+      "SZ",
+      "TZ",
+      "ZM",
+      "ZW"
+    ],
+    "glottocode": "nyan1308"
+  },
+  {
+    "id": "nyn",
+    "name": {
+      "en": "Nyankole",
+      "fr": "Nyankolé"
+    },
+    "nativeName": "Runyankore",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "RW",
+      "TZ",
+      "UG"
+    ],
+    "glottocode": "nyan1307",
+    "aliases": [
+      "Runyankole",
+      "nkore"
+    ]
+  },
+  {
+    "id": "nvo",
+    "name": {
+      "en": "Nyokon",
+      "fr": "Nyokon"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "nyok1243"
+  },
+  {
+    "id": "muo",
+    "name": {
+      "en": "Nyong",
+      "fr": "Nyong"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "nyon1241"
+  },
+  {
+    "id": "nzy",
+    "name": {
+      "en": "Nzakambay",
+      "fr": "Nzakambay"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CF",
+      "CM",
+      "TD"
+    ],
+    "glottocode": "nzak1246"
+  },
+  {
+    "id": "nja",
+    "name": {
+      "en": "Nzanyi",
+      "fr": "Nzanyi"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "nzan1240"
+  },
+  {
+    "id": "nzi",
+    "name": {
+      "en": "Nzima",
+      "fr": "Nzema"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "CI",
+      "GH"
+    ],
+    "glottocode": "nzim1238"
+  },
+  {
+    "id": "obl",
+    "name": {
+      "en": "Oblo",
+      "fr": "Oblo"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "oblo1238"
+  },
+  {
+    "id": "oci",
+    "iso6391": "oc",
+    "name": {
+      "en": "Occitan",
+      "fr": "Occitan"
+    },
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AD",
+      "ES",
+      "FR",
+      "IT",
+      "MC"
+    ],
+    "glottocode": "occi1239",
+    "aliases": [
+      "Occitan (post 1500)"
+    ]
+  },
+  {
+    "id": "ori",
+    "iso6391": "or",
+    "name": {
+      "en": "Odia",
+      "fr": "Odia"
+    },
+    "nativeName": "ଓଡ଼ିଆ",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "IN"
+    ],
+    "aliases": [
+      "Oriya (macrolanguage)",
+      "Oriya",
+      "langues oriya"
+    ]
+  },
+  {
+    "id": "oji",
+    "iso6391": "oj",
+    "name": {
+      "en": "Ojibwa",
+      "fr": "Ojibwa"
+    },
+    "nativeName": "Anishinaabemowin",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "CA",
+      "US"
+    ],
+    "aliases": [
+      "Ojibwe"
+    ]
+  },
+  {
+    "id": "oku",
+    "name": {
+      "en": "Oku",
+      "fr": "Oku"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "okuu1243"
+  },
+  {
+    "id": "olb",
+    "name": {
+      "en": "Oli-Bodiman",
+      "fr": "Oli-Bodiman"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "olib1234",
+    "aliases": [
+      "Oli-Bidiman"
+    ]
+  },
+  {
+    "id": "bdu",
+    "name": {
+      "en": "Oroko",
+      "fr": "Oroko"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "orok1266"
+  },
+  {
+    "id": "orm",
+    "iso6391": "om",
+    "name": {
+      "en": "Oromo",
+      "fr": "Oromo"
+    },
+    "nativeName": "Oromoo",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "ET",
+      "KE",
+      "SD",
+      "SO"
+    ]
+  },
+  {
+    "id": "ost",
+    "name": {
+      "en": "Osatu",
+      "fr": "Osatu"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "osat1238"
+  },
+  {
+    "id": "oss",
+    "iso6391": "os",
+    "name": {
+      "en": "Ossetic",
+      "fr": "Ossète"
+    },
+    "nativeName": "Ирон",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "RU"
+    ],
+    "glottocode": "iron1242",
+    "aliases": [
+      "Iron Ossetic",
+      "Iron dialect",
+      "iron",
+      "Iron Ossetian"
+    ]
+  },
+  {
+    "id": "pli",
+    "iso6391": "pi",
+    "name": {
+      "en": "Pali",
+      "fr": "Pali"
+    },
+    "nativeName": "𑀧𑀸𑀴𑀺",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "IN",
+      "MM"
+    ],
+    "glottocode": "pali1273"
+  },
+  {
+    "id": "pmn",
+    "name": {
+      "en": "Pam",
+      "fr": "Pam"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "pamm1242",
+    "aliases": [
+      "Pam (Cameroon)"
+    ]
+  },
+  {
+    "id": "pnz",
+    "name": {
+      "en": "Pana",
+      "fr": "Pana"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CF",
+      "CM",
+      "NG",
+      "TD"
+    ],
+    "glottocode": "pana1293",
+    "aliases": [
+      "Pana (Central African Republic)"
+    ]
+  },
+  {
+    "id": "pbi",
+    "name": {
+      "en": "Parkwa",
+      "fr": "Paduko"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "park1239"
+  },
+  {
+    "id": "pus",
+    "iso6391": "ps",
+    "name": {
+      "en": "Pashto",
+      "fr": "Pachto"
+    },
+    "nativeName": "پښتو",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AF",
+      "IN",
+      "IR",
+      "PK",
+      "TJ",
+      "TM"
+    ],
+    "aliases": [
+      "Pushto"
+    ]
+  },
+  {
+    "id": "pfe",
+    "name": {
+      "en": "Pere",
+      "fr": "Peere"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "peer1241",
+    "aliases": [
+      "Kutin"
+    ]
+  },
+  {
+    "id": "fas",
+    "iso6391": "fa",
+    "name": {
+      "en": "Persian",
+      "fr": "Persan"
+    },
+    "nativeName": "فارسی",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AF",
+      "AZ",
+      "IQ",
+      "IR",
+      "PK",
+      "TJ",
+      "TM",
+      "TR"
+    ]
+  },
+  {
+    "id": "lme",
+    "name": {
+      "en": "Pévé",
+      "fr": "Pévé"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "TD"
+    ],
+    "glottocode": "peve1243"
+  },
+  {
+    "id": "pny",
+    "name": {
+      "en": "Pinyin",
+      "fr": "Pinyin"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "piny1238"
+  },
+  {
+    "id": "pol",
+    "iso6391": "pl",
+    "name": {
+      "en": "Polish",
+      "fr": "Polonais"
+    },
+    "nativeName": "Polski",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BY",
+      "CZ",
+      "DE",
+      "LT",
+      "PL",
+      "RU",
+      "SK",
+      "UA"
+    ],
+    "glottocode": "poli1260"
+  },
+  {
+    "id": "pmm",
+    "name": {
+      "en": "Pomo",
+      "fr": "Pol"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CG",
+      "CM"
+    ],
+    "glottocode": "pomo1271"
+  },
+  {
+    "id": "por",
+    "iso6391": "pt",
+    "name": {
+      "en": "Portuguese",
+      "fr": "Portugais"
+    },
+    "nativeName": "Português",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AD",
+      "AR",
+      "BO",
+      "BR",
+      "CO",
+      "ES",
+      "FR",
+      "GF",
+      "GY",
+      "PE",
+      "PT",
+      "PY",
+      "SR",
+      "UY",
+      "VE"
+    ],
+    "glottocode": "port1283"
+  },
+  {
+    "id": "kvj",
+    "name": {
+      "en": "Psikye",
+      "fr": "Psikye"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "psik1239",
+    "aliases": [
+      "Psikyɛ"
+    ]
+  },
+  {
+    "id": "fuc",
+    "name": {
+      "en": "Pulaar",
+      "fr": "Pulaar"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "GM",
+      "GN",
+      "GW",
+      "ML",
+      "MR",
+      "SN"
+    ],
+    "glottocode": "pula1263",
+    "aliases": [
+      "Fula",
+      "peul"
+    ]
+  },
+  {
+    "id": "fuf",
+    "name": {
+      "en": "Pular",
+      "fr": "Pular"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "GN",
+      "GW",
+      "ML",
+      "SL",
+      "SN"
+    ],
+    "glottocode": "pula1262"
+  },
+  {
+    "id": "pan",
+    "iso6391": "pa",
+    "name": {
+      "en": "Punjabi",
+      "fr": "Pendjabi"
+    },
+    "nativeName": "ਪੰਜਾਬੀ",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BD",
+      "IN",
+      "PK"
+    ],
+    "glottocode": "panj1256",
+    "aliases": [
+      "Panjabi",
+      "Eastern Panjabi"
+    ]
+  },
+  {
+    "id": "que",
+    "iso6391": "qu",
+    "name": {
+      "en": "Quechua",
+      "fr": "Quechua"
+    },
+    "nativeName": "Runasimi",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AR",
+      "BO",
+      "CL",
+      "CO",
+      "EC",
+      "PE"
+    ]
+  },
+  {
+    "id": "rif",
+    "name": {
+      "en": "Riffian",
+      "fr": "Rifain"
+    },
+    "nativeName": "Tarifit",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "DZ",
+      "ES",
+      "MA"
+    ],
+    "glottocode": "tari1263",
+    "aliases": [
+      "Tarifiyt-Beni-Iznasen-Eastern Middle Atlas Berber"
+    ]
+  },
+  {
+    "id": "ron",
+    "iso6391": "ro",
+    "name": {
+      "en": "Romanian",
+      "fr": "Roumain"
+    },
+    "nativeName": "Română",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BG",
+      "HU",
+      "MD",
+      "RO",
+      "RS",
+      "UA"
+    ],
+    "glottocode": "roma1327"
+  },
+  {
+    "id": "roh",
+    "iso6391": "rm",
+    "name": {
+      "en": "Romansh",
+      "fr": "Romanche"
+    },
+    "nativeName": "Rumantsch",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AT",
+      "CH",
+      "IT"
+    ],
+    "glottocode": "roma1326"
+  },
+  {
+    "id": "run",
+    "iso6391": "rn",
+    "name": {
+      "en": "Rundi",
+      "fr": "Roundi"
+    },
+    "nativeName": "Ikirundi",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "BI",
+      "CD",
+      "RW",
+      "TZ",
+      "UG"
+    ],
+    "glottocode": "rund1242",
+    "aliases": [
+      "Kirundi"
+    ]
+  },
+  {
+    "id": "rus",
+    "iso6391": "ru",
+    "name": {
+      "en": "Russian",
+      "fr": "Russe"
+    },
+    "nativeName": "Русский",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BY",
+      "CN",
+      "EE",
+      "FI",
+      "GE",
+      "KG",
+      "KP",
+      "KZ",
+      "LT",
+      "LV",
+      "MD",
+      "MN",
+      "NO",
+      "PL",
+      "RO",
+      "RU",
+      "SJ",
+      "TM",
+      "UA",
+      "UZ"
+    ],
+    "glottocode": "russ1263"
+  },
+  {
+    "id": "aec",
+    "name": {
+      "en": "Saidi Arabic",
+      "fr": "Arabe Saïdi"
+    },
+    "nativeName": "صعيدي",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "EG",
+      "SD"
+    ],
+    "glottocode": "said1239",
+    "aliases": [
+      "Sa'idi Arabic"
+    ]
+  },
+  {
+    "id": "ccg",
+    "name": {
+      "en": "Samba Daka",
+      "fr": "Daka Samba"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "samb1311",
+    "aliases": [
+      "Sama Mum"
+    ]
+  },
+  {
+    "id": "ndi",
+    "name": {
+      "en": "Samba Leko",
+      "fr": "Samba Leko"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "samb1305",
+    "aliases": [
+      "Chamba Leko"
+    ]
+  },
+  {
+    "id": "smo",
+    "iso6391": "sm",
+    "name": {
+      "en": "Samoan",
+      "fr": "Samoan"
+    },
+    "nativeName": "Gagana fa'a Sāmoa",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AS",
+      "WS"
+    ],
+    "glottocode": "samo1305"
+  },
+  {
+    "id": "sag",
+    "iso6391": "sg",
+    "name": {
+      "en": "Sango",
+      "fr": "Sango"
+    },
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "CD",
+      "CF",
+      "CG",
+      "TD"
+    ],
+    "glottocode": "sang1328"
+  },
+  {
+    "id": "san",
+    "iso6391": "sa",
+    "name": {
+      "en": "Sanskrit",
+      "fr": "Sanskrit"
+    },
+    "nativeName": "संस्कृत भाषा",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "IN"
+    ],
+    "glottocode": "sans1269"
+  },
+  {
+    "id": "srd",
+    "iso6391": "sc",
+    "name": {
+      "en": "Sardinian",
+      "fr": "Sarde"
+    },
+    "nativeName": "Sardu",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "IT"
+    ]
+  },
+  {
+    "id": "asj",
+    "name": {
+      "en": "Sari",
+      "fr": "Sari"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "nsar1238",
+    "aliases": [
+      "Saari",
+      "Nsari"
+    ]
+  },
+  {
+    "id": "gla",
+    "iso6391": "gd",
+    "name": {
+      "en": "Scottish Gaelic",
+      "fr": "Gaélique écossais"
+    },
+    "nativeName": "Gàidhlig",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "glottocode": "scot1245"
+  },
+  {
+    "id": "sgw",
+    "name": {
+      "en": "Sebat Bet Gurage",
+      "fr": "Sebat Bet Gurage"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "ET"
+    ],
+    "glottocode": "seba1251"
+  },
+  {
+    "id": "syi",
+    "name": {
+      "en": "Seki",
+      "fr": "Seki"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "GA",
+      "GQ"
+    ],
+    "glottocode": "seki1238"
+  },
+  {
+    "id": "seh",
+    "name": {
+      "en": "Sena",
+      "fr": "Cisena"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "MW",
+      "MZ"
+    ],
+    "glottocode": "nucl1396",
+    "aliases": [
+      "Chibarwe",
+      "sena du Mozambique"
+    ]
+  },
+  {
+    "id": "srp",
+    "iso6391": "sr",
+    "name": {
+      "en": "Serbian",
+      "fr": "Serbe"
+    },
+    "nativeName": "Српски",
+    "scopes": [
+      "world"
+    ]
+  },
+  {
+    "id": "hbs",
+    "iso6391": "sh",
+    "name": {
+      "en": "Serbian (Latin)",
+      "fr": "Serbe (latin)"
+    },
+    "nativeName": "Српскохрватски језик",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "RS"
+    ],
+    "glottocode": "sout1528",
+    "aliases": [
+      "Serbo-Croatian",
+      "Serbian",
+      "serbe",
+      "serbo-croate",
+      "Serbian-Croatian-Bosnian"
+    ]
+  },
+  {
+    "id": "srr",
+    "name": {
+      "en": "Serer",
+      "fr": "Sérère"
+    },
+    "nativeName": "Seereer",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "GM",
+      "SN"
+    ],
+    "glottocode": "sere1260",
+    "aliases": [
+      "Sereer"
+    ]
+  },
+  {
+    "id": "crs",
+    "name": {
+      "en": "Seselwa Creole French",
+      "fr": "Créole seychellois"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "SC"
+    ],
+    "glottocode": "sese1246",
+    "aliases": [
+      "Seychellois Creole"
+    ]
+  },
+  {
+    "id": "swq",
+    "name": {
+      "en": "Sharwa",
+      "fr": "Sharwa"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "shar1249"
+  },
+  {
+    "id": "shk",
+    "name": {
+      "en": "Shilluk",
+      "fr": "Shilluk"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "SD",
+      "SS"
+    ],
+    "glottocode": "shil1265"
+  },
+  {
+    "id": "sna",
+    "iso6391": "sn",
+    "name": {
+      "en": "Shona",
+      "fr": "Shona"
+    },
+    "nativeName": "ChiShona",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "BW",
+      "ZA",
+      "ZM",
+      "ZW"
+    ],
+    "glottocode": "shon1251"
+  },
+  {
+    "id": "iii",
+    "iso6391": "ii",
+    "name": {
+      "en": "Sichuan Yi",
+      "fr": "Yi du Sichuan"
+    },
+    "nativeName": "ꆈꌠꉙ",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "CN"
+    ],
+    "glottocode": "sich1238",
+    "aliases": [
+      "Nuosu"
+    ]
+  },
+  {
+    "id": "sid",
+    "name": {
+      "en": "Sidamo",
+      "fr": "Sidamo"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "ET"
+    ],
+    "glottocode": "sida1246",
+    "aliases": [
+      "sidama"
+    ]
+  },
+  {
+    "id": "snd",
+    "iso6391": "sd",
+    "name": {
+      "en": "Sindhi",
+      "fr": "Sindhi"
+    },
+    "nativeName": "سنڌي",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "IN",
+      "PK"
+    ],
+    "glottocode": "sind1272"
+  },
+  {
+    "id": "sin",
+    "iso6391": "si",
+    "name": {
+      "en": "Sinhala",
+      "fr": "Cingalais"
+    },
+    "nativeName": "සිංහල",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "LK"
+    ],
+    "glottocode": "sinh1246",
+    "aliases": [
+      "singhalais"
+    ]
+  },
+  {
+    "id": "slk",
+    "iso6391": "sk",
+    "name": {
+      "en": "Slovak",
+      "fr": "Slovaque"
+    },
+    "nativeName": "Slovenčina",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AT",
+      "CZ",
+      "HU",
+      "PL",
+      "RS",
+      "SK",
+      "UA"
+    ],
+    "glottocode": "slov1269"
+  },
+  {
+    "id": "slv",
+    "iso6391": "sl",
+    "name": {
+      "en": "Slovenian",
+      "fr": "Slovène"
+    },
+    "nativeName": "Slovenščina",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AT",
+      "HR",
+      "HU",
+      "IT",
+      "SI"
+    ],
+    "glottocode": "slov1268"
+  },
+  {
+    "id": "xog",
+    "name": {
+      "en": "Soga",
+      "fr": "Soga"
+    },
+    "nativeName": "Olusoga",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "UG"
+    ],
+    "glottocode": "soga1242"
+  },
+  {
+    "id": "som",
+    "iso6391": "so",
+    "name": {
+      "en": "Somali",
+      "fr": "Somali"
+    },
+    "nativeName": "Soomaali",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "DJ",
+      "ET",
+      "KE",
+      "SO"
+    ],
+    "glottocode": "soma1255"
+  },
+  {
+    "id": "kgt",
+    "name": {
+      "en": "Somyev",
+      "fr": "Somyev"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "somy1238"
+  },
+  {
+    "id": "snk",
+    "name": {
+      "en": "Soninke",
+      "fr": "Soninké"
+    },
+    "nativeName": "Sooninkanxanne",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "GM",
+      "GN",
+      "GW",
+      "ML",
+      "MR",
+      "SN"
+    ],
+    "glottocode": "soni1259"
+  },
+  {
+    "id": "fal",
+    "name": {
+      "en": "South Fali",
+      "fr": "South Fali"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "sout2782"
+  },
+  {
+    "id": "giz",
+    "name": {
+      "en": "South Giziga",
+      "fr": "Guiziga du Sud"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "sout3051"
+  },
+  {
+    "id": "nbl",
+    "iso6391": "nr",
+    "name": {
+      "en": "South Ndebele",
+      "fr": "Ndébélé du Sud"
+    },
+    "nativeName": "IsiNdebele",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "aliases": [
+      "Southern Ndebele"
+    ]
+  },
+  {
+    "id": "dga",
+    "name": {
+      "en": "Southern Dagaare",
+      "fr": "Dagaare"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "BF",
+      "GH"
+    ],
+    "glottocode": "sout2789",
+    "aliases": [
+      "Central Dagaare"
+    ]
+  },
+  {
+    "id": "sot",
+    "iso6391": "st",
+    "name": {
+      "en": "Southern Sotho",
+      "fr": "Sotho du Sud"
+    },
+    "nativeName": "Sesotho",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "LS",
+      "ZA"
+    ],
+    "glottocode": "sout2807"
+  },
+  {
+    "id": "gso",
+    "name": {
+      "en": "Southwest Gbaya",
+      "fr": "Gbaya du Sud-Ouest"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CF",
+      "CM"
+    ],
+    "glottocode": "sout2785",
+    "aliases": [
+      "Biyanda-Buli"
+    ]
+  },
+  {
+    "id": "spa",
+    "iso6391": "es",
+    "name": {
+      "en": "Spanish",
+      "fr": "Espagnol"
+    },
+    "nativeName": "Español",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AD",
+      "AR",
+      "BO",
+      "BR",
+      "BZ",
+      "CL",
+      "CO",
+      "CR",
+      "CU",
+      "DO",
+      "EC",
+      "ES",
+      "FR",
+      "GI",
+      "GT",
+      "GY",
+      "HN",
+      "HT",
+      "MA",
+      "MX",
+      "NI",
+      "PA",
+      "PE",
+      "PR",
+      "PT",
+      "PY",
+      "SV",
+      "US",
+      "UY",
+      "VE"
+    ],
+    "glottocode": "stan1288"
+  },
+  {
+    "id": "zgh",
+    "name": {
+      "en": "Standard Moroccan Tamazight",
+      "fr": "Amazighe standard marocain"
+    },
+    "nativeName": "ⵜⴰⵎⴰⵣⵉⵖⵜ",
+    "scopes": [
+      "africa"
+    ]
+  },
+  {
+    "id": "apd",
+    "name": {
+      "en": "Sudanese Arabic",
+      "fr": "Arabe soudanais"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "CF",
+      "EG",
+      "ER",
+      "ET",
+      "LY",
+      "SD",
+      "TD"
+    ],
+    "glottocode": "suda1236"
+  },
+  {
+    "id": "sgi",
+    "name": {
+      "en": "Suga",
+      "fr": "Suga"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "suga1248",
+    "aliases": [
+      "Nizaa"
+    ]
+  },
+  {
+    "id": "suk",
+    "name": {
+      "en": "Sukuma",
+      "fr": "Soukouma"
+    },
+    "nativeName": "Jìsùgǔmà",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "TZ"
+    ],
+    "glottocode": "suku1261"
+  },
+  {
+    "id": "sun",
+    "iso6391": "su",
+    "name": {
+      "en": "Sundanese",
+      "fr": "Soundanais"
+    },
+    "nativeName": "Basa Sunda",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "ID"
+    ],
+    "glottocode": "sund1252"
+  },
+  {
+    "id": "sus",
+    "name": {
+      "en": "Susu",
+      "fr": "Soussou"
+    },
+    "nativeName": "Sosoxui",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "GN",
+      "GW",
+      "SL",
+      "SN"
+    ],
+    "glottocode": "susu1250"
+  },
+  {
+    "id": "swa",
+    "iso6391": "sw",
+    "name": {
+      "en": "Swahili",
+      "fr": "Swahili"
+    },
+    "nativeName": "Kiswahili",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "BI",
+      "CD",
+      "KE",
+      "MZ",
+      "RW",
+      "SO",
+      "TZ",
+      "UG"
+    ],
+    "aliases": [
+      "Swahili (macrolanguage)"
+    ]
+  },
+  {
+    "id": "ssw",
+    "iso6391": "ss",
+    "name": {
+      "en": "Swati",
+      "fr": "Swati"
+    },
+    "nativeName": "SiSwati",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "LS",
+      "MZ",
+      "SZ",
+      "ZA"
+    ],
+    "glottocode": "swat1243",
+    "aliases": [
+      "Swazi"
+    ]
+  },
+  {
+    "id": "swe",
+    "iso6391": "sv",
+    "name": {
+      "en": "Swedish",
+      "fr": "Suédois"
+    },
+    "nativeName": "Svenska",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AX",
+      "DK",
+      "FI",
+      "NO",
+      "SE"
+    ],
+    "glottocode": "swed1254"
+  },
+  {
+    "id": "sox",
+    "name": {
+      "en": "Swo",
+      "fr": "Swo"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "soca1235",
+    "aliases": [
+      "So (Cameroon)",
+      "So"
+    ]
+  },
+  {
+    "id": "shy",
+    "name": {
+      "en": "Tachawit",
+      "fr": "Chaoui"
+    },
+    "nativeName": "Tacawit",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "DZ",
+      "TN"
+    ],
+    "glottocode": "tach1249",
+    "aliases": [
+      "Shawiya",
+      "Chaouia of the Aures"
+    ]
+  },
+  {
+    "id": "shi",
+    "name": {
+      "en": "Tachelhit",
+      "fr": "Chleuh"
+    },
+    "nativeName": "ⵜⴰⵛⵍⵃⵉⵜ",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "DZ",
+      "MA"
+    ],
+    "glottocode": "tach1250",
+    "aliases": [
+      "Tashelhit"
+    ]
+  },
+  {
+    "id": "tah",
+    "iso6391": "ty",
+    "name": {
+      "en": "Tahitian",
+      "fr": "Tahitien"
+    },
+    "nativeName": "Reo tahiti",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "PF"
+    ],
+    "glottocode": "tahi1242"
+  },
+  {
+    "id": "tgk",
+    "iso6391": "tg",
+    "name": {
+      "en": "Tajik",
+      "fr": "Tadjik"
+    },
+    "nativeName": "Тоҷикӣ",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AF",
+      "CN",
+      "KG",
+      "TJ",
+      "UZ"
+    ],
+    "glottocode": "taji1245"
+  },
+  {
+    "id": "tmh",
+    "name": {
+      "en": "Tamashek",
+      "fr": "Tamacheq"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "BF",
+      "DZ",
+      "LY",
+      "ML",
+      "NE",
+      "NG"
+    ],
+    "aliases": [
+      "Tuareg",
+      "langues touarègues"
+    ]
+  },
+  {
+    "id": "tam",
+    "iso6391": "ta",
+    "name": {
+      "en": "Tamil",
+      "fr": "Tamoul"
+    },
+    "nativeName": "தமிழ்",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "IN",
+      "LK"
+    ],
+    "glottocode": "tami1289"
+  },
+  {
+    "id": "tat",
+    "iso6391": "tt",
+    "name": {
+      "en": "Tatar",
+      "fr": "Tatar"
+    },
+    "nativeName": "Татар",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AZ",
+      "BY",
+      "CN",
+      "EE",
+      "FI",
+      "GE",
+      "KZ",
+      "LT",
+      "LV",
+      "RU",
+      "UA"
+    ],
+    "glottocode": "tata1255"
+  },
+  {
+    "id": "tel",
+    "iso6391": "te",
+    "name": {
+      "en": "Telugu",
+      "fr": "Télougou"
+    },
+    "nativeName": "తెలుగు",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "IN"
+    ],
+    "glottocode": "telu1262"
+  },
+  {
+    "id": "teo",
+    "name": {
+      "en": "Teso",
+      "fr": "Teso"
+    },
+    "nativeName": "Kiteso",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "KE",
+      "UG"
+    ],
+    "glottocode": "teso1249"
+  },
+  {
+    "id": "tha",
+    "iso6391": "th",
+    "name": {
+      "en": "Thai",
+      "fr": "Thaï"
+    },
+    "nativeName": "ไทย",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "KH",
+      "MM",
+      "TH"
+    ],
+    "glottocode": "thai1261"
+  },
+  {
+    "id": "ngy",
+    "name": {
+      "en": "Tibea",
+      "fr": "Tibea"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "tibe1274"
+  },
+  {
+    "id": "bod",
+    "iso6391": "bo",
+    "name": {
+      "en": "Tibetan",
+      "fr": "Tibétain"
+    },
+    "nativeName": "བོད་སྐད་",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BT",
+      "CN",
+      "IN",
+      "NP"
+    ],
+    "glottocode": "tibe1272"
+  },
+  {
+    "id": "nza",
+    "name": {
+      "en": "Tigon Mbembe",
+      "fr": "Mbembe Tigon"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "tigo1236",
+    "aliases": [
+      "Tigon"
+    ]
+  },
+  {
+    "id": "tig",
+    "name": {
+      "en": "Tigre",
+      "fr": "Tigré"
+    },
+    "nativeName": "ትግሬ",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "ER",
+      "SD"
+    ],
+    "glottocode": "tigr1270"
+  },
+  {
+    "id": "tir",
+    "iso6391": "ti",
+    "name": {
+      "en": "Tigrinya",
+      "fr": "Tigrigna"
+    },
+    "nativeName": "ትግርኛ",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "DJ",
+      "ER",
+      "ET",
+      "SD"
+    ],
+    "glottocode": "tigr1271"
+  },
+  {
+    "id": "tik",
+    "name": {
+      "en": "Tikar",
+      "fr": "Tikar"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "tika1246"
+  },
+  {
+    "id": "tem",
+    "name": {
+      "en": "Timne",
+      "fr": "Timné"
+    },
+    "nativeName": "KʌThemnɛ",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "GN",
+      "SL"
+    ],
+    "glottocode": "timn1235",
+    "aliases": [
+      "Temne"
+    ]
+  },
+  {
+    "id": "tiv",
+    "name": {
+      "en": "Tiv",
+      "fr": "Tiv"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "tivv1240"
+  },
+  {
+    "id": "toz",
+    "name": {
+      "en": "To",
+      "fr": "To"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CF",
+      "CM"
+    ],
+    "glottocode": "tooo1238"
+  },
+  {
+    "id": "toi",
+    "name": {
+      "en": "Tonga",
+      "fr": "Chitonga"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "NA",
+      "ZM",
+      "ZW"
+    ],
+    "glottocode": "tong1318",
+    "aliases": [
+      "Tonga (Zambia)"
+    ]
+  },
+  {
+    "id": "ton",
+    "iso6391": "to",
+    "name": {
+      "en": "Tongan",
+      "fr": "Tongien"
+    },
+    "nativeName": "Lea fakatonga",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "TO"
+    ],
+    "glottocode": "tong1325",
+    "aliases": [
+      "Tonga (Tonga Islands)",
+      "Tonga"
+    ]
+  },
+  {
+    "id": "tso",
+    "iso6391": "ts",
+    "name": {
+      "en": "Tsonga",
+      "fr": "Tsonga"
+    },
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "MZ",
+      "SZ",
+      "ZA",
+      "ZW"
+    ],
+    "glottocode": "tson1249"
+  },
+  {
+    "id": "tsh",
+    "name": {
+      "en": "Tsuvan",
+      "fr": "Tsuvan"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "tsuv1243"
+  },
+  {
+    "id": "tsc",
+    "name": {
+      "en": "Tswa",
+      "fr": "Tswa"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "MZ",
+      "ZA",
+      "ZW"
+    ],
+    "glottocode": "tswa1255"
+  },
+  {
+    "id": "tsn",
+    "iso6391": "tn",
+    "name": {
+      "en": "Tswana",
+      "fr": "Tswana"
+    },
+    "nativeName": "Setswana",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "BW",
+      "NA",
+      "ZA",
+      "ZM",
+      "ZW"
+    ],
+    "glottocode": "tswa1253"
+  },
+  {
+    "id": "bag",
+    "name": {
+      "en": "Tuki",
+      "fr": "Tuki"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "tuki1240"
+  },
+  {
+    "id": "tum",
+    "name": {
+      "en": "Tumbuka",
+      "fr": "Tumbuka"
+    },
+    "nativeName": "Chitumbuka",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "MW",
+      "ZM"
+    ],
+    "glottocode": "tumb1250"
+  },
+  {
+    "id": "tvu",
+    "name": {
+      "en": "Tunen",
+      "fr": "Tunen"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "tune1261",
+    "aliases": [
+      "Nen"
+    ]
+  },
+  {
+    "id": "aeb",
+    "name": {
+      "en": "Tunisian Arabic",
+      "fr": "Arabe tunisien"
+    },
+    "nativeName": "تونسي",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "DZ",
+      "LY",
+      "TN"
+    ],
+    "glottocode": "tuni1259"
+  },
+  {
+    "id": "ttf",
+    "name": {
+      "en": "Tuotomb",
+      "fr": "Tuotomb"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "tuot1238"
+  },
+  {
+    "id": "tui",
+    "name": {
+      "en": "Tupuri",
+      "fr": "Tupuri"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "TD"
+    ],
+    "glottocode": "tupu1244"
+  },
+  {
+    "id": "tur",
+    "iso6391": "tr",
+    "name": {
+      "en": "Turkish",
+      "fr": "Turc"
+    },
+    "nativeName": "Türkçe",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AL",
+      "AM",
+      "AZ",
+      "BG",
+      "CY",
+      "GE",
+      "GR",
+      "IQ",
+      "IR",
+      "MK",
+      "SY",
+      "TR"
+    ],
+    "glottocode": "nucl1301"
+  },
+  {
+    "id": "tuk",
+    "iso6391": "tk",
+    "name": {
+      "en": "Turkmen",
+      "fr": "Turkmène"
+    },
+    "nativeName": "Türkmen dili",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AF",
+      "IQ",
+      "IR",
+      "PK",
+      "TJ",
+      "TM",
+      "TR",
+      "UZ"
+    ],
+    "glottocode": "turk1304"
+  },
+  {
+    "id": "twn",
+    "name": {
+      "en": "Twendi",
+      "fr": "Twendi"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "twen1242",
+    "aliases": [
+      "Cambap-Langa"
+    ]
+  },
+  {
+    "id": "twi",
+    "iso6391": "tw",
+    "name": {
+      "en": "Twi",
+      "fr": "Twi"
+    },
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "aliases": [
+      "Akan"
+    ]
+  },
+  {
+    "id": "ukr",
+    "iso6391": "uk",
+    "name": {
+      "en": "Ukrainian",
+      "fr": "Ukrainien"
+    },
+    "nativeName": "Українська",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BY",
+      "HU",
+      "MD",
+      "PL",
+      "RO",
+      "RU",
+      "SK",
+      "UA"
+    ],
+    "glottocode": "ukra1253"
+  },
+  {
+    "id": "umb",
+    "name": {
+      "en": "Umbundu",
+      "fr": "Umbundu"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "AO",
+      "NA"
+    ],
+    "glottocode": "umbu1257"
+  },
+  {
+    "id": "pov",
+    "name": {
+      "en": "Upper Guinea Crioulo",
+      "fr": "Créole de Guinée-Bissau"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "GM",
+      "GW",
+      "SN",
+      "US"
+    ],
+    "glottocode": "uppe1455",
+    "aliases": [
+      "Guinea-Bissau Creole"
+    ]
+  },
+  {
+    "id": "urd",
+    "iso6391": "ur",
+    "name": {
+      "en": "Urdu",
+      "fr": "Ourdou"
+    },
+    "nativeName": "اردو",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AF",
+      "BD",
+      "IN",
+      "PK"
+    ],
+    "glottocode": "urdu1245"
+  },
+  {
+    "id": "urh",
+    "name": {
+      "en": "Urhobo",
+      "fr": "Urhobo"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "NG"
+    ],
+    "glottocode": "urho1239"
+  },
+  {
+    "id": "usk",
+    "name": {
+      "en": "Usaghade",
+      "fr": "Usaghade"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "usag1244"
+  },
+  {
+    "id": "uig",
+    "iso6391": "ug",
+    "name": {
+      "en": "Uyghur",
+      "fr": "Ouïghour"
+    },
+    "nativeName": "ئۇيغۇرچە",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "CN",
+      "IN",
+      "KG",
+      "KZ",
+      "MN",
+      "PK",
+      "UZ"
+    ],
+    "glottocode": "uigh1240",
+    "aliases": [
+      "Uighur"
+    ]
+  },
+  {
+    "id": "uzb",
+    "iso6391": "uz",
+    "name": {
+      "en": "Uzbek",
+      "fr": "Ouzbek"
+    },
+    "nativeName": "O‘zbek",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AF",
+      "CN",
+      "KG",
+      "KZ",
+      "PK",
+      "TJ",
+      "TM",
+      "TR",
+      "UZ"
+    ]
+  },
+  {
+    "id": "vai",
+    "name": {
+      "en": "Vai",
+      "fr": "Vaï"
+    },
+    "nativeName": "ꕙꔤ",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "LR",
+      "SL"
+    ],
+    "glottocode": "vaii1241"
+  },
+  {
+    "id": "mlr",
+    "name": {
+      "en": "Vame",
+      "fr": "Vame"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "vame1236"
+  },
+  {
+    "id": "vem",
+    "name": {
+      "en": "Vemgo-Mabas",
+      "fr": "Vemgo-Mabas"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "vemg1240"
+  },
+  {
+    "id": "ven",
+    "iso6391": "ve",
+    "name": {
+      "en": "Venda",
+      "fr": "Venda"
+    },
+    "nativeName": "TshiVenḓa",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "BW",
+      "ZA",
+      "ZW"
+    ],
+    "glottocode": "vend1245"
+  },
+  {
+    "id": "bav",
+    "name": {
+      "en": "Vengo",
+      "fr": "Babungo"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "veng1238"
+  },
+  {
+    "id": "vie",
+    "iso6391": "vi",
+    "name": {
+      "en": "Vietnamese",
+      "fr": "Vietnamien"
+    },
+    "nativeName": "Tiếng Việt",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "CN",
+      "LA",
+      "VN"
+    ],
+    "glottocode": "viet1252"
+  },
+  {
+    "id": "vol",
+    "iso6391": "vo",
+    "name": {
+      "en": "Volapük",
+      "fr": "Volapük"
+    },
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "DE"
+    ],
+    "glottocode": "vola1234"
+  },
+  {
+    "id": "vut",
+    "name": {
+      "en": "Vute",
+      "fr": "Vute"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "vute1244"
+  },
+  {
+    "id": "wln",
+    "iso6391": "wa",
+    "name": {
+      "en": "Walloon",
+      "fr": "Wallon"
+    },
+    "nativeName": "Walon",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "BE",
+      "FR",
+      "LU"
+    ],
+    "glottocode": "wall1255"
+  },
+  {
+    "id": "mfi",
+    "name": {
+      "en": "Wandala",
+      "fr": "Wandala"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "wand1278"
+  },
+  {
+    "id": "www",
+    "name": {
+      "en": "Wawa",
+      "fr": "Wawa"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "wawa1246"
+  },
+  {
+    "id": "weh",
+    "name": {
+      "en": "Weh",
+      "fr": "Weh"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "wehh1238"
+  },
+  {
+    "id": "cym",
+    "iso6391": "cy",
+    "name": {
+      "en": "Welsh",
+      "fr": "Gallois"
+    },
+    "nativeName": "Cymraeg",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AR",
+      "GB"
+    ],
+    "glottocode": "wels1247"
+  },
+  {
+    "id": "fry",
+    "iso6391": "fy",
+    "name": {
+      "en": "Western Frisian",
+      "fr": "Frison occidental"
+    },
+    "nativeName": "Frysk",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "NL"
+    ],
+    "glottocode": "west2354",
+    "aliases": [
+      "West Frisian"
+    ]
+  },
+  {
+    "id": "wal",
+    "name": {
+      "en": "Wolaytta",
+      "fr": "Walamo"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "ET"
+    ],
+    "glottocode": "wola1242",
+    "aliases": [
+      "Wolayttattuwa",
+      "wolaita"
+    ]
+  },
+  {
+    "id": "wol",
+    "iso6391": "wo",
+    "name": {
+      "en": "Wolof",
+      "fr": "Wolof"
+    },
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "GM",
+      "GW",
+      "ML",
+      "MR",
+      "SN"
+    ],
+    "glottocode": "nucl1347"
+  },
+  {
+    "id": "bqm",
+    "name": {
+      "en": "Wumboko",
+      "fr": "Wumboko"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "wumb1241",
+    "aliases": [
+      "Wumboko-Bubia"
+    ]
+  },
+  {
+    "id": "bse",
+    "name": {
+      "en": "Wushi",
+      "fr": "Wushi"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "wush1238"
+  },
+  {
+    "id": "udl",
+    "name": {
+      "en": "Wuzlam",
+      "fr": "Ouldémé"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "wuzl1236"
+  },
+  {
+    "id": "xho",
+    "iso6391": "xh",
+    "name": {
+      "en": "Xhosa",
+      "fr": "Xhosa"
+    },
+    "nativeName": "IsiXhosa",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "BW",
+      "LS",
+      "ZA"
+    ],
+    "glottocode": "xhos1239"
+  },
+  {
+    "id": "axk",
+    "name": {
+      "en": "Yaka",
+      "fr": "Aka"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CF",
+      "CG",
+      "CM"
+    ],
+    "glottocode": "yaka1272",
+    "aliases": [
+      "Yaka (Central African Republic)"
+    ]
+  },
+  {
+    "id": "yam",
+    "name": {
+      "en": "Yamba",
+      "fr": "Yamba"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "yamb1251"
+  },
+  {
+    "id": "yat",
+    "name": {
+      "en": "Yambeta",
+      "fr": "Yambetta"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "yamb1252"
+  },
+  {
+    "id": "yav",
+    "name": {
+      "en": "Yangben",
+      "fr": "Yangben"
+    },
+    "nativeName": "Nuasue",
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "yang1293"
+  },
+  {
+    "id": "yao",
+    "name": {
+      "en": "Yao",
+      "fr": "Chiyao"
+    },
+    "nativeName": "ChiYao",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "MW",
+      "MZ",
+      "TZ",
+      "ZM"
+    ],
+    "glottocode": "yaoo1241"
+  },
+  {
+    "id": "ybb",
+    "name": {
+      "en": "Yemba",
+      "fr": "Yemba"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "yemb1246"
+  },
+  {
+    "id": "yid",
+    "iso6391": "yi",
+    "name": {
+      "en": "Yiddish",
+      "fr": "Yiddish"
+    },
+    "nativeName": "ייִדיש",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "AR",
+      "AU",
+      "BE",
+      "BY",
+      "CA",
+      "CH",
+      "CR",
+      "DE",
+      "EE",
+      "FR",
+      "HU",
+      "IL",
+      "LT",
+      "LV",
+      "MD",
+      "NL",
+      "PA",
+      "PL",
+      "PR",
+      "RO",
+      "RU",
+      "SE",
+      "UA",
+      "US",
+      "UY",
+      "ZA"
+    ]
+  },
+  {
+    "id": "yor",
+    "iso6391": "yo",
+    "name": {
+      "en": "Yoruba",
+      "fr": "Yoruba"
+    },
+    "nativeName": "Èdè Yorùbá",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "BJ",
+      "NG"
+    ],
+    "glottocode": "yoru1245"
+  },
+  {
+    "id": "ybl",
+    "name": {
+      "en": "Yukuben",
+      "fr": "Yukuben"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "yuku1243"
+  },
+  {
+    "id": "zne",
+    "name": {
+      "en": "Zande",
+      "fr": "Zandé"
+    },
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "CD",
+      "CF",
+      "SS"
+    ],
+    "glottocode": "zand1248",
+    "aliases": [
+      "Zande (individual language)"
+    ]
+  },
+  {
+    "id": "dje",
+    "name": {
+      "en": "Zarma",
+      "fr": "Zarma"
+    },
+    "nativeName": "Zarmaciine",
+    "scopes": [
+      "africa"
+    ],
+    "countries": [
+      "BF",
+      "ML",
+      "NE",
+      "NG"
+    ],
+    "glottocode": "zarm1239",
+    "aliases": [
+      "Zarma-Kaado"
+    ]
+  },
+  {
+    "id": "zhw",
+    "name": {
+      "en": "Zhoa",
+      "fr": "Zhoa"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "zhoa1238"
+  },
+  {
+    "id": "zha",
+    "iso6391": "za",
+    "name": {
+      "en": "Zhuang",
+      "fr": "Zhuang"
+    },
+    "nativeName": "Vahcuengh",
+    "scopes": [
+      "world"
+    ],
+    "countries": [
+      "CN",
+      "VN"
+    ]
+  },
+  {
+    "id": "ziz",
+    "name": {
+      "en": "Zizilivakan",
+      "fr": "Zizilivakan"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM",
+      "NG"
+    ],
+    "glottocode": "zizi1238"
+  },
+  {
+    "id": "gnd",
+    "name": {
+      "en": "Zulgo-Gemzek",
+      "fr": "Zulgo"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "zulg1242"
+  },
+  {
+    "id": "zul",
+    "iso6391": "zu",
+    "name": {
+      "en": "Zulu",
+      "fr": "Zoulou"
+    },
+    "nativeName": "IsiZulu",
+    "scopes": [
+      "africa",
+      "world"
+    ],
+    "countries": [
+      "BW",
+      "LS",
+      "MZ",
+      "SZ",
+      "ZA"
+    ],
+    "glottocode": "zulu1248"
+  },
+  {
+    "id": "zuy",
+    "name": {
+      "en": "Zumaya",
+      "fr": "Zumaya"
+    },
+    "scopes": [
+      "cameroon",
+      "africa"
+    ],
+    "countries": [
+      "CM"
+    ],
+    "glottocode": "zuma1239"
+  }
+]

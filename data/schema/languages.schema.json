@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/unique237/react-cameroon-regions/data/schema/languages.schema.json",
+  "title": "Languages: every language of Cameroon, widely spoken African languages and the ISO 639-1 world languages",
+  "description": "Independent of the administrative datasets. Sorted by English name; helpers sort by the display language.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "name", "scopes"],
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z]{3}$", "description": "ISO 639-3 code, permanent (\"ewo\" Ewondo, \"eng\" English)" },
+      "iso6391": { "type": "string", "pattern": "^[a-z]{2}$", "description": "ISO 639-1 code when the language has one (\"en\", \"sw\")" },
+      "name": { "$ref": "common.schema.json#/$defs/name" },
+      "nativeName": { "type": "string", "minLength": 1, "description": "The language's name for itself (Kiswahili, Ɓàsàa), when known and different from the English name" },
+      "scopes": {
+        "type": "array",
+        "description": "Lists the language belongs to: cameroon (spoken in Cameroon, including the official English and French), africa (African languages), world (ISO 639-1)",
+        "items": { "enum": ["cameroon", "africa", "world"] },
+        "minItems": 1,
+        "uniqueItems": true
+      },
+      "countries": {
+        "type": "array",
+        "description": "ISO 3166-1 alpha-2 codes of the countries where it is spoken as a first language (Glottolog)",
+        "items": { "type": "string", "pattern": "^[A-Z]{2}$" },
+        "uniqueItems": true
+      },
+      "glottocode": { "type": "string", "pattern": "^[a-z0-9]{4}\\d{4}$", "description": "Glottolog id, links to https://glottolog.org/resource/languoid/id/<glottocode>" },
+      "aliases": { "$ref": "common.schema.json#/$defs/aliases" }
+    },
+    "additionalProperties": false
+  }
+}

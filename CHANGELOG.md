@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.3.0 (all three packages; data 1.2.0)
+
+Data
+- New `languages.json`, independent of the administrative units: **595 languages** in English and French, with native names where known. Every living language of Cameroon (304 with English and French: Ewondo, Bulu, Duala, Basaa, Ghomálá', Medumba, Fe'fe', Adamawa Fulfulde, Cameroon Pidgin, …), 452 African languages (Cameroon's plus the widely spoken ones: Swahili, Hausa, Yoruba, Lingala, Wolof, Amharic, Zulu, …) and the 184 ISO 639-1 world languages.
+- Ids are ISO 639-3 codes; each entry has `scopes` (`cameroon`, `africa`, `world`), `countries`, `iso6391`, `glottocode` and `aliases`.
+- Sources: Glottolog (CC BY 4.0), ISO 639-3 (SIL), Unicode CLDR, Wikidata (CC0). Built by `data/scripts/build_languages.mjs`.
+
+cameroon-regions
+- `getLanguages({ lang, scope, country })`, `getLanguage(code | tag | name)`, `getLanguageLabel(language, lang, 'name' | 'native' | 'both')`, `searchLanguages(query, options)`; `Language` and `LanguageScope` types; `cameroon-regions/data/languages.json`.
+- Language data is its own module (~19 kB gzipped), only bundled when a language helper is used.
+- `npx cameroon-regions ewondo` also finds languages.
+
+react-cameroon-regions
+- `LanguageSelect`: searchable, alphabetical in the display language, `scope`, `country`, `display` (`name`, `native`, `both`), `preferred` (shown first), `allowCustom`; accepts ISO 639-1 values (`"fr"`) and reports ISO 639-3 codes. ~23 kB gzipped.
+- `useLanguages(options)` hook.
+
+express-cameroon-regions
+- `/languages?scope=&country=&q=&limit=` and `/languages/:id` (code, tag or name), in the OpenAPI document.
+
 ## 0.2.0 (all three packages; data 1.1.0)
 
 Data

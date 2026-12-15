@@ -4,6 +4,7 @@
     { "fileMatch": ["/data/divisions.json"], "url": "./data/schema/divisions.schema.json" },
     { "fileMatch": ["/data/cities.json"], "url": "./data/schema/cities.schema.json" },
     { "fileMatch": ["/data/subdivisions.json"], "url": "./data/schema/subdivisions.schema.json" },
-    { "fileMatch": ["/data/localities.json"], "url": "./data/schema/localities.schema.json" }
+    { "fileMatch": ["/data/localities.json"], "url": "./data/schema/localities.schema.json" },
+    { "fileMatch": ["/data/languages.json"], "url": "./data/schema/languages.schema.json" }
   ]
 }

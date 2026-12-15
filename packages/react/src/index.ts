@@ -5,6 +5,7 @@ export {
   useDivisions,
   useSubdivisions,
   useLocalities,
+  useLanguages,
   useCascade,
   useCameroonSearch,
   EMPTY_CASCADE,
@@ -29,4 +30,5 @@ export {
   type SubdivisionSelectProps,
   type LocalitySelectProps,
 } from './components/selects';
+export { LanguageSelect, type LanguageSelectProps } from './components/LanguageSelect';
 export { CameroonCascade, type CameroonCascadeProps, type CascadePart } from './components/CameroonCascade';

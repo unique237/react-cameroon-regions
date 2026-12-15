@@ -14,6 +14,7 @@ const divisions = read('divisions');
 const subdivisions = read('subdivisions');
 const localities = read('localities');
 const cities = read('cities');
+const languages = read('languages');
 
 const out = join(root, 'src', 'generated');
 mkdirSync(out, { recursive: true });
@@ -87,4 +88,9 @@ writeFileSync(
     `  /*#__PURE__*/ JSON.parse(${JSON.stringify(JSON.stringify(extra))}),\n` +
     ');\n',
 );
-console.log('generated src/generated/{admin,localities}.ts', meta.counts, extra.length ? `(${extra.length} unpacked localities)` : '');
+// Languages are independent of the hierarchy: their own module, so only apps that use them load them.
+writeFileSync(
+  join(out, 'languages.ts'),
+  header + "import type { Language } from '../types';\n\n" + emit('languages', 'Language', languages),
+);
+console.log('generated src/generated/{admin,localities,languages}.ts', meta.counts, extra.length ? `(${extra.length} unpacked localities)` : '');
